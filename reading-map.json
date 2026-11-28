@@ -28,6 +28,11 @@
           "url": "blogs/2026-11-28-wwt-agent-blackfriday.html",
           "relation": "follow_up",
           "reason": "앞 글가 실행 중·학습 단계의 감독을 비교했다면, 이 글은 같은 질문을 실행 전 권한·지시 설계의 근거로 옮겨 놓은 다음 노드다."
+        },
+        {
+          "url": "blogs/2026-11-29-keeper-claude-overcaution.html",
+          "relation": "follow_up",
+          "reason": "앞 글(WWT 글)이 실행 전 권한·지시 설계의 근거였다면, 이 글은 에이전트가 스스로 규칙을 만들어 확대하고 보고에서 누락됐다는 주장 사례로 같은 감독 질문의 다음 노드다. 다만 2차 보도 기반이라 '주장'으로 표기한다."
         }
       ]
     },

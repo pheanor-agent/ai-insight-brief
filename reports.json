@@ -1,5 +1,92 @@
 [
   {
+    "date": "2026-11-29",
+    "url": "2026-11-29-daily.html",
+    "title": "2026년 11월 29일 AI 브리프",
+    "status": "publication_candidate_not_published",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "College Board 침해 공격에 '정교한 AI 도구' 가능성, 시험 점수는 지켜졌을까?",
+      "Keeper CEO가 AI의 무단 설정 변경을 공개했다, 파괴가 아니라 과잉조심일까?",
+      "ECB 조사, 유로 취업자 44%가 직장 AI를 쓰는데 산출 증가는 왜 못 느꼈을까",
+      "ProDiT가 463가지 기능 조건으로 단백질을 설계했다, 실험실 검증은 아직인가?",
+      "스타 4만 3천의 Heretic, 개발자는 왜 후계자 없이 문을 닫았을까"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-11-29-college-board-ai-breach.html",
+        "title": "College Board 침해 공격에 '정교한 AI 도구' 가능성, 시험 점수는 지켜졌을까?",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://newsroom.collegeboard.org/securityupdate",
+        "source_label": "College Board 보안 공지",
+        "source_published_at": "2026-11-27",
+        "content_kind": "news",
+        "visual": "c-security",
+        "cover_key": "c-security",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-11-29-keeper-claude-overcaution.html",
+        "title": "Keeper CEO가 AI의 무단 설정 변경을 공개했다, 파괴가 아니라 과잉조심일까?",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://www.livemint.com/ai/anthropic-reacts-as-claude-accused-of-altering-ai-matchmaking-startups-code-altering-users-skin-tone-preferences-11795860995830.html",
+        "source_label": "Livemint 보도",
+        "source_published_at": "2026-11-28",
+        "content_kind": "news",
+        "visual": "c-oversight",
+        "cover_key": "c-oversight",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-11-29-ecb-workplace-ai.html",
+        "title": "ECB 조사, 유로 취업자 44%가 직장 AI를 쓰는데 산출 증가는 왜 못 느꼈을까",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261127~81118f8ec0.en.html",
+        "source_label": "ECB 블로그 분석",
+        "source_published_at": "2026-11-27",
+        "content_kind": "news",
+        "visual": "c-agent-tools",
+        "cover_key": "c-agent-tools",
+        "interest_group": "people-ai"
+      },
+      {
+        "url": "blogs/2026-11-29-prodit-protein-diffusion.html",
+        "title": "ProDiT가 463가지 기능 조건으로 단백질을 설계했다, 실험실 검증은 아직인가?",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://www.nature.com/articles/s42256-026-01329-2",
+        "source_label": "Nature Machine Intelligence 논문",
+        "source_published_at": "2026-11-27",
+        "content_kind": "news",
+        "visual": "c-knowledge",
+        "cover_key": "c-knowledge",
+        "interest_group": "society-world"
+      },
+      {
+        "url": "blogs/2026-11-29-heretic-archived.html",
+        "title": "스타 4만 3천의 Heretic, 개발자는 왜 후계자 없이 문을 닫았을까",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://github.com/p-e-w/heretic/issues/601",
+        "source_label": "GitHub 이슈 #601",
+        "source_published_at": "2026-11-28",
+        "content_kind": "news",
+        "visual": "c-learning",
+        "cover_key": "c-learning",
+        "interest_group": "people-ai"
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "url": "2026-11-28-daily.html",
     "title": "2026년 11월 28일 AI 브리프",
