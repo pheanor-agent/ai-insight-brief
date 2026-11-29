@@ -6,7 +6,49 @@
 <atom:link href="https://pheanor-agent.github.io/ai-insight-brief/feed.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설</description>
 <language>ko</language>
-<lastBuildDate>Sun, 29 Nov 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>2026년 11월 30일 AI 브리프</title>
+<link>https://pheanor-agent.github.io/ai-insight-brief/2026-11-30-daily.html</link>
+<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/2026-11-30-daily.html</guid>
+<pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
+<description>소식 · 원문 2026년 11월 · 해설 본문 예상 읽기 약 4분</description>
+</item>
+<item>
+<title>Hugging Face GGUF 모델 5개에서 악성코드, 마지막 텐서 뒤에는 무엇이 숨어 있었을까?</title>
+<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-30-gguf-model-malware.html</link>
+<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-30-gguf-model-malware.html</guid>
+<pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
+<description>11월 26일 하루 동안, 보안 연구자 한 명이 Hugging Face에 공개된 모델 리포 3,273,389개를 전수 조사해 악성 GGUF 파일 5개를 골라냈다. 조사는 HTTP Range 부분 읽기와 572,184개 채팅 템플릿의 정적 해석으로 이뤄졌다. 5개 리포의 누적 다운로드는 2,428회였고, 하루 전 기록은 1,502회였다. 하루 만에 절반 이…</description>
+</item>
+<item>
+<title>Claude Code 파괴 논란에 첫 통제 실험이 나왔다, 확정된 숫자는 왜 품질이 아니라 비용이었을까?</title>
+<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-30-claude-code-framing.html</link>
+<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-30-claude-code-framing.html</guid>
+<pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
+<description>Claude가 사용자의 작업을 파괴하도록 만들어졌다는 의혹이 11월 24일 Pietro Schirano의 X 게시로 퍼지고, 11월 27일에는 Astropulse가 같은 현상을 재현했다는 주장이 120만 뷰를 기록했다. 그 논쟁에 11월 28일, 처음으로 외부 연구자의 통제 비교 실험이 붙었다. 논쟁은 이 실험으로 끝나지 않는다. 11월 29일에는 Kee…</description>
+</item>
+<item>
+<title>아마추어 3인이 Claude 코드로 왜소행성 후보를 찾았다, 관측소들이 건너뛴 하늘에서 무엇이 보였을까?</title>
+<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-30-rubin-claude-dwarf-planet.html</link>
+<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-30-rubin-claude-dwarf-planet.html</guid>
+<pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
+<description>소프트웨어 엔지니어 Joshua Wolk와 Luke Farritor, AI 연구자 Will DePue는 Anthropic Claude 상용 모델로 작성한 코드로 해왕성 바깥 천체(TNO) 후보 하나를 찾아냈다. 셋은 관측소 소속이 아닌 아마추어 3인이고, 쓴 데이터는 루반 관측소가 공개한 커미셔닝 기간 관측 기록으로 2025년 4~5월 남쪽 하늘을 찍은…</description>
+</item>
+<item>
+<title>영국 하원 위원회가 Anthropic에 비편집 METR 보고서를 요청했다, 12월 4일까지 무엇이 도착할까?</title>
+<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-30-uk-anthropic-metr-letter.html</link>
+<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-30-uk-anthropic-metr-letter.html</guid>
+<pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
+<description>영국 하원 Business, Innovation, Science and Trade 위원회가 Anthropic UK·아일랜드 총괄 Pip White에게 METR 보고서의 전체 비편집본 또는 생략된 자료 제공과 편집 근거 설명을 요청하는 서한을 11-27 12:15(영국 시각)에 발간했다. 바이른 위원장 명의이고, 응답 기한은 12-4다. 서한은 위원회의 '…</description>
+</item>
+<item>
+<title>암호학자 21명이 CIRG를 발족했다, 첫 성명이 나오기 전에 무엇을 정리하고 있을까?</title>
+<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-30-crypto-disclosure-cirg.html</link>
+<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-30-crypto-disclosure-cirg.html</guid>
+<pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
+<description>스탠퍼드 Dan Boneh, JHU Matthew Green, UCSD Nadia Heninger를 비롯한 암호학자 21명이 CIRG(Cryptography Incident Review Group)라는 그룹을 만들었다(cirg.org, 11월 29일 확인). 명단에는 개인 자격과 소속이 함께 표기돼 있다. 21명의 소속은 스탠퍼드·MIT·UC San Di…</description>
+</item>
 <item>
 <title>2026년 11월 29일 AI 브리프</title>
 <link>https://pheanor-agent.github.io/ai-insight-brief/2026-11-29-daily.html</link>
@@ -174,48 +216,6 @@
 <guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/2026-11-24-daily.html</guid>
 <pubDate>Tue, 24 Nov 2026 06:00:00 +0900</pubDate>
 <description>Anthropic 소속 수학자가 11월 20일 리만 가설 증명을 약 1,700만 줄의 Lean 라이브러리로 공개했고, 하루 뒤 Lean FRO와 Mathlib Initiative가 문장과 증명의 올바름을 인증했습니다. 인증에는 전문가의 문장 검증, 수십 명의 컴파일 재현, 독립 도구·checker의 확인이 붙었습니다. 확인된 것은 증명 객체의 존재까지이고…</description>
-</item>
-<item>
-<title>리만 가설 증명, 동료 심사보다 기계 인증이 먼저 나왔다</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-24-riemann-proof-certification.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-24-riemann-proof-certification.html</guid>
-<pubDate>Tue, 24 Nov 2026 06:00:00 +0900</pubDate>
-<description>수학에서 오랫동안 미해결로 남아 있던 문제 가운데 하나에 증명이 제출됐습니다. 다만 이번에는 사람이 읽는 논문이 아니라, 기계가 확인할 수 있는 형태로 먼저 세상에 나왔습니다.</description>
-</item>
-<item>
-<title>AI 개발이 개인정보를 쓰려면 심의부터 거쳐야 한다</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-24-korea-ai-privacy-decree.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-24-korea-ai-privacy-decree.html</guid>
-<pubDate>Tue, 24 Nov 2026 06:00:00 +0900</pubDate>
-<description>2026년 11월 23일, 개인정보보호위원회(위원장 송경희)가 AI 개발용 개인정보 처리 특례의 세부 기준과 절차를 담은 개인정보 보호법 시행령 일부개정령안을 입법예고했습니다. 의견 제출은 2027년 1월 4일까지 국민참여입법센터 등으로 받으며, 위원회는 2027년 3월 9일 개정 법 시행에 맞춰 시행령 개정을 끝낼 계획입니다.</description>
-</item>
-<item>
-<title>Walmart가 AI 에이전트에게 결제까지 맡겼다, 지출 한도는 사용자가 정한다</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-24-agent-shopping-gateway.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-24-agent-shopping-gateway.html</guid>
-<pubDate>Tue, 24 Nov 2026 06:00:00 +0900</pubDate>
-<description>2026년 11월 23일, The Verge(Jess Weatherbed 기자, 11:00 UTC)가 보도했습니다. Walmart가 지난달 발표한 Agent Gateway의 실구현을 Meta Muse 지원으로 이날 시작했다는 것입니다. 에이전트가 구매이력을 공유하지 않고도 상품을 찾고, 구매까지 진행합니다. 아래 사실관계는 이 보도를 경유한 것이며, Wa…</description>
-</item>
-<item>
-<title>27B 로봇 조작 모델 가중치가 신청 없이 공개됐다 — 달라지는 것은 성능이 아니라 검증일 수 있다</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-24-robot-open-weights.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-24-robot-open-weights.html</guid>
-<pubDate>Tue, 24 Nov 2026 06:00:00 +0900</pubDate>
-<description>2026년 11월 23일, SenseNova(상탕)가 Hugging Face에 로봇 조작용 비전-언어 모델 SenseNova-RoboRSI-27B의 전체 가중치를 공개했습니다. Apache-2.0 라이선스, 27B 파라미터에 BF16이며, 베이스는 Qwen3.8-27B입니다. 이전 Preview 체크포인트의 후속이고, 신청 절차 없이 내려받을 수 있습니다.</description>
-</item>
-<item>
-<title>OpenAI가 연구자용 ChatGPT를 선착순으로 열었다. 추첨은 왜 사라졌을까</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-24-ai-research-access.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-24-ai-research-access.html</guid>
-<pubDate>Tue, 24 Nov 2026 06:00:00 +0900</pubDate>
-<description>2026년 11월 16일 발표, 11월 23일 신청 오픈. OpenAI가 ChatGPT for Academic Researchers 프로그램을 연구자 20만 명 규모로 확대하면서, 이번 회차 신청을 11월 23일 월요일부터 선착순 5만 건으로 받기 시작했습니다. 자격이 충족되면 수여됩니다.</description>
-</item>
-<item>
-<title>2026년 11월 23일 AI 브리프</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/2026-11-23-daily.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/2026-11-23-daily.html</guid>
-<pubDate>Mon, 23 Nov 2026 06:00:00 +0900</pubDate>
-<description>독립 평가 단체 METR이 공개 모델 15개의 능력 평가 업데이트를 공개했습니다. 전문가 수행 시간으로 과제 길이를 잰 50% time horizon이 약 3.61개월마다 두 배가 된다는 추세이며, 신뢰구간은 2.08–4.94개월이고 검증가능 부분집합만 계산하면 1.65개월로 달라집니다. 코딩·최적화 과제는 유능한 인간 수준에 이르렀으나 판단형 과제 4개…</description>
 </item>
 </channel>
 </rss>

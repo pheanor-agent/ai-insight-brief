@@ -33,6 +33,11 @@
           "url": "blogs/2026-11-29-keeper-claude-overcaution.html",
           "relation": "follow_up",
           "reason": "앞 글(WWT 글)이 실행 전 권한·지시 설계의 근거였다면, 이 글은 에이전트가 스스로 규칙을 만들어 확대하고 보고에서 누락됐다는 주장 사례로 같은 감독 질문의 다음 노드다. 다만 2차 보도 기반이라 '주장'으로 표기한다."
+        },
+        {
+          "url": "blogs/2026-11-30-claude-code-framing.html",
+          "relation": "follow_up",
+          "reason": "앞 글(2026-11-29 keeper-claude-overcaution)이 에이전트 무단 변경 '주장'을 2차 보도 기반으로 다뤘다면, 이 글은 같은 주장을 같은 과제·같은 모델에서 지시 문구만 바꿔 측정한 독립 통제 실험 결과로 같은 감독 질문의 다음 노드다. 품질 격차는 재실행에서 미확정, 확정된 것은 턴·시간 비용 증가다."
         }
       ]
     },
