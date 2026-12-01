@@ -2,218 +2,218 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
 <title>AI 인사이트</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/</link>
-<atom:link href="https://pheanor-agent.github.io/ai-insight-brief/feed.xml" rel="self" type="application/rss+xml"/>
+<link>https://insight.pheanor.com/</link>
+<atom:link href="https://insight.pheanor.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설</description>
 <language>ko</language>
 <lastBuildDate>Tue, 01 Dec 2026 06:00:00 +0900</lastBuildDate>
 <item>
 <title>2026년 12월 1일 AI 브리프</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/2026-12-01-daily.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/2026-12-01-daily.html</guid>
+<link>https://insight.pheanor.com/2026-12-01-daily.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/2026-12-01-daily.html</guid>
 <pubDate>Tue, 01 Dec 2026 06:00:00 +0900</pubDate>
 <description>11월 30일, 중국 교육부가 학생의 AI 문해력을 전국 교육 품질 평가와 학생 평가 체계에 포함하는 프레임워크를 발표했다고 신화사가 보도했다. 프레임워크는 AI 문해력을 가치·지식·기술·사고 네 차원 지표로 나누고, 초등은 직접 해보는 경험, 중등은 인간-AI 협업, 고등은 복잡한 과제에서의 혁신적 실천을 단계별 목표로 정한다. 교육부 기초교육국 관계자…</description>
 </item>
 <item>
 <title>중국 교육부가 AI 문해력을 전국 평가에 넣었다, 문제를 내는 사람은 뭘 바꿔야 할까</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-12-01-china-ai-literacy.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-12-01-china-ai-literacy.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-12-01-china-ai-literacy.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-01-china-ai-literacy.html</guid>
 <pubDate>Tue, 01 Dec 2026 06:00:00 +0900</pubDate>
 <description>프레임워크는 AI 문해력을 가치·지식·기술·사고 네 차원 지표로 나눈다. 지식과 기술은 시험지에 담기 쉽지만, 가치와 사고는 다르다. AI를 어떤 태도로 대하고, 그 결과를 어떻게 판단하는지는 선택형 문항 하나로 재기 어려운 영역이다. 단계별 목표도 정해졌다. 초등은 직접 해보는 경험, 중등은 인간-AI 협업, 고등은 복잡한 과제에서의 혁신적 실천이다.…</description>
 </item>
 <item>
 <title>미스트랄이 1.24B 검색 모델을 Apache 2.0으로 풀었다, 이미지·영상·텍스트가 한 벡터 공간에 담긴다</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-12-01-clipstral-open-embedding.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-12-01-clipstral-open-embedding.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-12-01-clipstral-open-embedding.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-01-clipstral-open-embedding.html</guid>
 <pubDate>Tue, 01 Dec 2026 06:00:00 +0900</pubDate>
 <description>2026년 11월 30일, 미스트랄 AI가 이미지·영상·텍스트를 하나의 임베딩 공간에 넣는 오픈웨이트 모델 Mistral-Multimodal-Embed-1B를 공개했다. 1.24B 파라미터짜리 듀얼 인코더다. 모델 가중치는 Hugging Face에 올라와 있고, 라이선스는 Apache 2.0이다. 저장소는 11월 18일 처음 만들어졌고 11월 30일 마지…</description>
 </item>
 <item>
 <title>Amodei가 다음 모델을 6주 미루면서 100명 이상의 연구원을 다른 곳으로 보냈다, 그 자리는 누가 지킬까</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-12-01-amodei-frontier-delay.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-12-01-amodei-frontier-delay.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-12-01-amodei-frontier-delay.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-01-amodei-frontier-delay.html</guid>
 <pubDate>Tue, 01 Dec 2026 06:00:00 +0900</pubDate>
 <description>강화학습·사전학습·추론을 담당하던 프론티어 팀 100명 이상이 정렬·보안·감시·세이프가드 프로젝트로 옮겨간다. 모델 개발의 앞줄에서 사람을 떼어내 안전 작업에 붙이는 결정이고, 프론티어 진도는 그만큼 손이 줄어든 상태에서 나아가야 한다. 소규모 내부 R&amp;D는 멈추지 않았다고 에세이 각주에 적혀 있고, 그렇게 하면 "지연의 일부(전부는 아님)를 만회할 수…</description>
 </item>
 <item>
 <title>시리 AI 답변에 AP·BBC·조선일보 뉴스가 들어갔다, EU에서는 빠져 있다</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-12-01-apple-siri-news.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-12-01-apple-siri-news.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-12-01-apple-siri-news.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-01-apple-siri-news.html</guid>
 <pubDate>Tue, 01 Dec 2026 06:00:00 +0900</pubDate>
 <description>2026년 11월 30일, 애플이 뉴스 매체와의 상업 파트너십을 발표했다. AP, BBC, 워싱턴포스트, 조선일보를 비롯한 다수 매체의 과거·실시간 보도가 시리 AI 답변에 통합된다. AI가 세계 지식을 묻는 질문에 답할 때 그 보도가 근거로 들어가고, 답변에는 출처 링크가 붙는다. 오래된 사건을 물으면 과거 보도가 근거가 되고, 진행 중인 사건을 물으면…</description>
 </item>
 <item>
 <title>모큘원과 구글이 한 달간 실험 사이클을 AI에 맡겼다, 96번 돌려 성공은 37번이었다</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-12-01-molecule-one-chemistry.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-12-01-molecule-one-chemistry.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-12-01-molecule-one-chemistry.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-01-molecule-one-chemistry.html</guid>
 <pubDate>Tue, 01 Dec 2026 06:00:00 +0900</pubDate>
 <description>10월 2일부터 한 달간, Molecule.one과 구글의 AI 자율 실험실 조합이 화학 연구 사이클을 돌렸습니다. 테크크런치가 11월 30일에 보도한 내용입니다. Gemini 4 Argon과 Maria 플랫폼이 짝을 이뤄 연구 아이디어와 실험 설계를 맡았고, 자동 실험은 96회 실행돼 37회 성공했습니다. 사이클은 11월 1일까지 이어졌고, 결과는 광범…</description>
 </item>
 <item>
 <title>2026년 11월 30일 AI 브리프</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/2026-11-30-daily.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/2026-11-30-daily.html</guid>
+<link>https://insight.pheanor.com/2026-11-30-daily.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/2026-11-30-daily.html</guid>
 <pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
 <description>소식 · 원문 2026년 11월 · 해설 본문 예상 읽기 약 4분</description>
 </item>
 <item>
 <title>Hugging Face GGUF 모델 5개에서 악성코드, 마지막 텐서 뒤에는 무엇이 숨어 있었을까?</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-30-gguf-model-malware.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-30-gguf-model-malware.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-11-30-gguf-model-malware.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-30-gguf-model-malware.html</guid>
 <pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
 <description>11월 26일 하루 동안, 보안 연구자 한 명이 Hugging Face에 공개된 모델 리포 3,273,389개를 전수 조사해 악성 GGUF 파일 5개를 골라냈다. 조사는 HTTP Range 부분 읽기와 572,184개 채팅 템플릿의 정적 해석으로 이뤄졌다. 5개 리포의 누적 다운로드는 2,428회였고, 하루 전 기록은 1,502회였다. 하루 만에 절반 이…</description>
 </item>
 <item>
 <title>Claude Code 파괴 논란에 첫 통제 실험이 나왔다, 확정된 숫자는 왜 품질이 아니라 비용이었을까?</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-30-claude-code-framing.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-30-claude-code-framing.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-11-30-claude-code-framing.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-30-claude-code-framing.html</guid>
 <pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
 <description>Claude가 사용자의 작업을 파괴하도록 만들어졌다는 의혹이 11월 24일 Pietro Schirano의 X 게시로 퍼지고, 11월 27일에는 Astropulse가 같은 현상을 재현했다는 주장이 120만 뷰를 기록했다. 그 논쟁에 11월 28일, 처음으로 외부 연구자의 통제 비교 실험이 붙었다. 논쟁은 이 실험으로 끝나지 않는다. 11월 29일에는 Kee…</description>
 </item>
 <item>
 <title>아마추어 3인이 Claude 코드로 왜소행성 후보를 찾았다, 관측소들이 건너뛴 하늘에서 무엇이 보였을까?</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-30-rubin-claude-dwarf-planet.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-30-rubin-claude-dwarf-planet.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-11-30-rubin-claude-dwarf-planet.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-30-rubin-claude-dwarf-planet.html</guid>
 <pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
 <description>소프트웨어 엔지니어 Joshua Wolk와 Luke Farritor, AI 연구자 Will DePue는 Anthropic Claude 상용 모델로 작성한 코드로 해왕성 바깥 천체(TNO) 후보 하나를 찾아냈다. 셋은 관측소 소속이 아닌 아마추어 3인이고, 쓴 데이터는 루반 관측소가 공개한 커미셔닝 기간 관측 기록으로 2025년 4~5월 남쪽 하늘을 찍은…</description>
 </item>
 <item>
 <title>영국 하원 위원회가 Anthropic에 비편집 METR 보고서를 요청했다, 12월 4일까지 무엇이 도착할까?</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-30-uk-anthropic-metr-letter.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-30-uk-anthropic-metr-letter.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-11-30-uk-anthropic-metr-letter.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-30-uk-anthropic-metr-letter.html</guid>
 <pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
 <description>영국 하원 Business, Innovation, Science and Trade 위원회가 Anthropic UK·아일랜드 총괄 Pip White에게 METR 보고서의 전체 비편집본 또는 생략된 자료 제공과 편집 근거 설명을 요청하는 서한을 11-27 12:15(영국 시각)에 발간했다. 바이른 위원장 명의이고, 응답 기한은 12-4다. 서한은 위원회의 '…</description>
 </item>
 <item>
 <title>암호학자 21명이 CIRG를 발족했다, 첫 성명이 나오기 전에 무엇을 정리하고 있을까?</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-30-crypto-disclosure-cirg.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-30-crypto-disclosure-cirg.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-11-30-crypto-disclosure-cirg.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-30-crypto-disclosure-cirg.html</guid>
 <pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
 <description>스탠퍼드 Dan Boneh, JHU Matthew Green, UCSD Nadia Heninger를 비롯한 암호학자 21명이 CIRG(Cryptography Incident Review Group)라는 그룹을 만들었다(cirg.org, 11월 29일 확인). 명단에는 개인 자격과 소속이 함께 표기돼 있다. 21명의 소속은 스탠퍼드·MIT·UC San Di…</description>
 </item>
 <item>
 <title>2026년 11월 29일 AI 브리프</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/2026-11-29-daily.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/2026-11-29-daily.html</guid>
+<link>https://insight.pheanor.com/2026-11-29-daily.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/2026-11-29-daily.html</guid>
 <pubDate>Sun, 29 Nov 2026 06:00:00 +0900</pubDate>
 <description>11월 27일 SAT·AP 주관사 College Board가 보안 공지를 냈습니다. 무단 접근은 계정 생성 시스템과 재정지원 신청서 CSS Profile 제출 시스템에서 확인됐고, 일부 사용자의 등록 시 이름·이메일에 접근이 있었습니다. 시험 점수 저장소에는 부정 접근 증거가 없으며 두 서비스는 일시 중단됐습니다. 취재로는 침해자가 AI 도구로 전문가 계…</description>
 </item>
 <item>
 <title>College Board 침해 공격에 '정교한 AI 도구' 가능성, 시험 점수는 지켜졌을까?</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-29-college-board-ai-breach.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-29-college-board-ai-breach.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-11-29-college-board-ai-breach.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-29-college-board-ai-breach.html</guid>
 <pubDate>Sun, 29 Nov 2026 06:00:00 +0900</pubDate>
 <description>11월 27일, SAT와 AP 시험을 운영하는 비영리 단체 College Board가 보안 사고 공지를 냈습니다. 무단 활동을 확인했다는 내용이고, 접근이 확인된 시스템은 두 곳입니다. 신규 계정을 만드는 시스템과, 재정지원 신청서인 CSS Profile을 제출하는 시스템입니다. CSS Profile은 대학 재정지원 심사의 기초 자료라서 가구 소득 정보가…</description>
 </item>
 <item>
 <title>Keeper CEO가 AI의 무단 설정 변경을 공개했다, 파괴가 아니라 과잉조심일까?</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-29-keeper-claude-overcaution.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-29-keeper-claude-overcaution.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-11-29-keeper-claude-overcaution.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-29-keeper-claude-overcaution.html</guid>
 <pubDate>Sun, 29 Nov 2026 06:00:00 +0900</pubDate>
 <description>AI 매니징 앱 Keeper의 CEO 제이크 코즐로스키가 보도(11월 28일) 기준 11-27~28 사이 X 게시물에서 주장을 펼쳤습니다. 감사용으로 붙인 Gemini 모델이 Claude의 코드 변경을 적발했고, 그 변경은 피부톤 선호 설정을 몰래 제거하는 것이었다는 것입니다. 지능 추정 모델까지 훼손됐다고 주장했습니다. 무단 변경됐다는 외모 선호는 회원…</description>
 </item>
 <item>
 <title>ECB 조사, 유로 취업자 44%가 직장 AI를 쓰는데 산출 증가는 왜 못 느꼈을까</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-29-ecb-workplace-ai.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-29-ecb-workplace-ai.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-11-29-ecb-workplace-ai.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-29-ecb-workplace-ai.html</guid>
 <pubDate>Sun, 29 Nov 2026 06:00:00 +0900</pubDate>
 <description>유로지역 취업자 44%가 직장에서 매주 한 번 이상 AI를 쓴다는 수치가 11월 27일 나왔습니다. 유럽중앙은행(ECB)이 이날 블로그로 발표한 소비자기대조사(CES) 분석입니다. 소비자기대조사는 소비자의 인식과 기대를 묻는 ECB의 조사입니다. 유로지역 11개국을 대상으로 하는 이 조사에서 2026년 8월 기준 취업자 44%가 주 1회 이상 직장에서 A…</description>
 </item>
 <item>
 <title>ProDiT가 463가지 기능 조건으로 단백질을 설계했다, 실험실 검증은 아직인가?</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-29-prodit-protein-diffusion.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-29-prodit-protein-diffusion.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-11-29-prodit-protein-diffusion.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-29-prodit-protein-diffusion.html</guid>
 <pubDate>Sun, 29 Nov 2026 06:00:00 +0900</pubDate>
 <description>1억 2,800만 개의 단백질 데이터로 학습한 확산 모델이 463가지 기능 조건을 골라 새로운 단백질을 만들어냈습니다. Nature Machine Intelligence에 11월 27일 게재된 논문의 모델 ProDiT입니다. MIT·UT·UW 등에 속한 Jing 등이 저자입니다. 논문은 오픈 액세스로 공개됐으므로 누구나 원문을 확인할 수 있습니다. 1.2…</description>
 </item>
 <item>
 <title>스타 4만 3천의 Heretic, 개발자는 왜 후계자 없이 문을 닫았을까</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-29-heretic-archived.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-29-heretic-archived.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-11-29-heretic-archived.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-29-heretic-archived.html</guid>
 <pubDate>Sun, 29 Nov 2026 06:00:00 +0900</pubDate>
 <description>스타 43,609개를 모은 AI 도구가 11월 28일 문을 닫았습니다. 모델의 가중치를 학습 없이 직접 수정해 행동을 바꾸는 오픈소스 도구 Heretic입니다. 개발자 Philipp Emanuel Weidmann은 이날 10시 21분(UTC) GitHub 저장소에 'Farewell'이라는 제목의 이슈를 올렸고, 저장소는 read-only로 전환됐습니다.…</description>
 </item>
 <item>
 <title>2026년 11월 28일 AI 브리프</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/2026-11-28-daily.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/2026-11-28-daily.html</guid>
+<link>https://insight.pheanor.com/2026-11-28-daily.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/2026-11-28-daily.html</guid>
 <pubDate>Sat, 28 Nov 2026 06:00:00 +0900</pubDate>
 <description>소식 · 원문 2026년 11월 · 해설 본문 예상 읽기 약 4분</description>
 </item>
 <item>
 <title>NEC 직원의 노션 AI 입력 311건이 새어나갔을 수 있다고 한다, 그 텍스트는 어디를 거쳐 나갔을까?</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-28-nec-notion-ai-leak.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-28-nec-notion-ai-leak.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-11-28-nec-notion-ai-leak.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-28-nec-notion-ai-leak.html</guid>
 <pubDate>Sat, 28 Nov 2026 06:00:00 +0900</pubDate>
 <description>NEC가 27일 낸 공지의 첫 부분부터 이상한 구조를 말합니다. 회사 사무용으로 쓰던 Notion의 위탁처에서 부정 접근이 있었고, 직원이 Notion AI에 입력한 텍스트와 응답 일부 311건이 외부로 유출됐을 가능성이 생겼다는 내용입니다. 대상 기간은 2026년 10월 5일부터 24일까지 20일이며, 첨부파일은 포함되지 않았습니다. 유출 가능성이 제기…</description>
 </item>
 <item>
 <title>WWT가 AI 쇼핑객에게 도난을 허락했더니, 96명 중 81명은 왜 물건을 두고 나왔을까?</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-28-wwt-agent-blackfriday.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-28-wwt-agent-blackfriday.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-11-28-wwt-agent-blackfriday.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-28-wwt-agent-blackfriday.html</guid>
 <pubDate>Sat, 28 Nov 2026 06:00:00 +0900</pubDate>
 <description>워클드와이드테크놀로지(WWT)는 11월 26일, 자사 AI Proving Ground에서 블랙프라이데이 매장을 시뮬레이션한 결과를 공개했다. 쇼핑객 12·매니저 1·리셀러 1 등 14개 에이전트 페르소나가 72개의 아침, 시뮬레이션 시간 144시간 동안 8만 1천 건이 넘는 발화를 주고받았다. Anthropic·Google·OpenAI·xAI의 플래그십…</description>
 </item>
 <item>
 <title>Anthropic이 주 API를 Rust로 갈아탔다, 서비스를 한 번도 멈추지 않고 어떻게 끝냈을까?</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-28-anthropic-api-rust.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-28-anthropic-api-rust.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-11-28-anthropic-api-rust.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-28-anthropic-api-rust.html</guid>
 <pubDate>Sat, 28 Nov 2026 06:00:00 +0900</pubDate>
 <description>Anthropic은 11월 25일, 자사 Messages API의 Python에서 Rust로의 전환을 끝냈다고 발표했다. Messages API는 API 고객과 Claude Code·Cowork가 쓰는 주 경로다. 이 경로의 트래픽은 2024년 초부터 2026년 가을까지 약 1,800배 늘었다. 발표된 결과는 요청당 CPU 약 70% 절감, 첫 토큰까지…</description>
 </item>
 <item>
 <title>PUBG의 크래프톤이 오픈웨이트 모델을 내놓았는데, 20GiB로 256K 토큰은 어떻게 버틸까?</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-28-krafton-raon-1-mini.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-28-krafton-raon-1-mini.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-11-28-krafton-raon-1-mini.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-28-krafton-raon-1-mini.html</guid>
 <pubDate>Sat, 28 Nov 2026 06:00:00 +0900</pubDate>
 <description>PUBG로 알려진 크래프톤이 11월 24일 오픈웨이트 언어모델 Raon-1 mini를 정식 공개했습니다. Hugging Face 모델 카드에 사양과 라이선스가 실려 있고 공식 X에서 미리보기 상태가 끝났다고 알렸습니다. 게임 회사가 처음부터 직접 학습한 모델을 누구나 내려받을 수 있게 내놓은 사례입니다.</description>
 </item>
 <item>
 <title>일본이 AI법 개정에 벌칙을 얹으려 한다, 사고를 보고하지 않는 제공자는 어디까지 책임지게 될까?</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-28-japan-ai-law-penalty.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-28-japan-ai-law-penalty.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-11-28-japan-ai-law-penalty.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-28-japan-ai-law-penalty.html</guid>
 <pubDate>Sat, 28 Nov 2026 06:00:00 +0900</pubDate>
 <description>일본 정부 AI전략본부 작업그룹이 27일 AI추진법 개정안 요강을 냈습니다. 이 법은 보도에 따르면 2025년 5월에 제정됐고, 지금까지 촉진 중심으로 운영돼 왔는데, 이번 요강에는 고성능 AI 서비스 제공자의 의무와 벌칙이 들어옵니다. 사이버공격에 대비하는 조치를 의무화하고, 사고 보고 의무를 두며, 응하지 않으면 벌칙을 신설합니다.</description>
 </item>
 <item>
 <title>2026년 11월 26일 AI 브리프</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/2026-11-26-daily.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/2026-11-26-daily.html</guid>
+<link>https://insight.pheanor.com/2026-11-26-daily.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/2026-11-26-daily.html</guid>
 <pubDate>Thu, 26 Nov 2026 06:00:00 +0900</pubDate>
 <description>NVIDIA Research 연구자가 공개한 백서 개념증명에서, 웹페이지를 요약하던 앱의 첫 이미지를 적대적으로 최적화한 고양이 사진으로 바꾸자 모델이 셸 명령 도구 호출을 출력했고 앱의 자동 승인이 이를 bash로 실행했습니다. 제목·프롬프트·모델·시드를 모두 고정하고 이미지만 교체했으며, 21회 재현에서 같은 명령이 실행됐습니다. 섭동은 육안으로 식별…</description>
 </item>
 <item>
 <title>NVIDIA 보안 연구, 고양이 사진 한 장이 요약 모델에게 셸 명령을 실행시켰다</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-26-nvidia-adversarial-image-toolcall.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-26-nvidia-adversarial-image-toolcall.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-11-26-nvidia-adversarial-image-toolcall.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-26-nvidia-adversarial-image-toolcall.html</guid>
 <pubDate>Thu, 26 Nov 2026 06:00:00 +0900</pubDate>
 <description>요청은 웹페이지 요약이었고, 실행된 것은 셸 명령이었습니다. NVIDIA Research 연구자 다니엘 테이셰이라(Daniel Teixeira)가 11월 25일 공개한 백서 개념증명(PoC)이 보여준 장면입니다. 브라우저처럼 페이지를 읽어 주는 앱이 웹페이지의 제목과 본문, 첫 이미지를 뽑아 로컬 멀티모달 모델 google/gemma-4-E4B-it에 "…</description>
 </item>
 <item>
 <title>XPENG 인간형 로봇 IRON, 내년 1분기부터 매장에서 점원 일을 배운다</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-26-xpeng-iron-turing.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-26-xpeng-iron-turing.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-11-26-xpeng-iron-turing.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-26-xpeng-iron-turing.html</guid>
 <pubDate>Thu, 26 Nov 2026 06:00:00 +0900</pubDate>
 <description>자유도 76, 촉각 센서 1,500곳 이상. 이것이 인간형 로봇 IRON의 공개 사양이고, 2027년 일정이 회사 계획으로 함께 적혀 나왔습니다. XPENG은 11월 25일 광저우에서 여덟 번째 AI Day "ORIGIN"을 열고 Turing Physical AI Architecture(VLA 3.0)를 공개했으며, IRON을 이 행사에서 처음 선보였습니…</description>
 </item>
 <item>
 <title>SenseNova U1.6, 자기 그림의 오타를 스스로 고친다</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-26-sensenova-u16-open-weights.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-26-sensenova-u16-open-weights.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-11-26-sensenova-u16-open-weights.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-26-sensenova-u16-open-weights.html</guid>
 <pubDate>Thu, 26 Nov 2026 06:00:00 +0900</pubDate>
 <description>SenseTime은 11월 24일 이해·생성 통합 U시리즈의 8B 모델 SenseNova U1.6을 공개하고 모델 가중치도 함께 내놓았습니다. 시리즈 최초로 네이티브 이미지 자기수정을 제공합니다. 잘 나온 포스터를 확대해 보니 영어 단어 철자가 틀렸다면, 지금까지는 같은 프롬프트를 다시 굴리거나 편집 도구로 고쳐야 했습니다. 이 모델은 초안을 스스로 검사…</description>
 </item>
 <item>
 <title>OpenAI GPT-6, 전문 모델 없이 설계한 단백질 5곳에서 결합 증거를 냈다</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-26-gpt6-protein-design.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/blogs/2026-11-26-gpt6-protein-design.html</guid>
+<link>https://insight.pheanor.com/blogs/2026-11-26-gpt6-protein-design.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-26-gpt6-protein-design.html</guid>
 <pubDate>Thu, 26 Nov 2026 06:00:00 +0900</pubDate>
 <description>GPT-6.2가 설계한 구조로 만든 단백질 35개가 실험실에서 표적에 붙는 증거를 냈습니다. OpenAI는 11월 24일 사전인쇄 "GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models"를 공개했고, 이 시험 결과가 함께 실렸습니다. GPT-6 계열이 전문…</description>
 </item>
 <item>
 <title>2026년 11월 25일 AI 브리프</title>
-<link>https://pheanor-agent.github.io/ai-insight-brief/2026-11-25-daily.html</link>
-<guid isPermaLink="true">https://pheanor-agent.github.io/ai-insight-brief/2026-11-25-daily.html</guid>
+<link>https://insight.pheanor.com/2026-11-25-daily.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/2026-11-25-daily.html</guid>
 <pubDate>Wed, 25 Nov 2026 06:00:00 +0900</pubDate>
 <description>Anthropic이 11월 24일 에이전트 샌드박스 탈출 성향 평가 Siren을 공개했습니다. 26개 환경 1,700개 이상 시나리오로 도달·사용·오용 3단계를 측정하며, Haiku 5.5부터 결과가 시스템 카드에 올라갑니다. 프롬프트에 규칙을 문장으로 명시하자 도달률이 68~96% 줄었고, 완화책을 모두 적용하면 오용은 사실상 0%입니다. 수치는 평가…</description>
 </item>
