@@ -1,5 +1,92 @@
 [
   {
+    "date": "2026-12-01",
+    "url": "2026-12-01-daily.html",
+    "title": "2026년 12월 1일 AI 브리프",
+    "status": "ready_not_published",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "중국 교육부가 AI 문해력을 전국 평가에 넣었다, 문제를 내는 사람은 뭘 바꿔야 할까",
+      "미스트랄이 1.24B 검색 모델을 Apache 2.0으로 풀었다, 이미지·영상·텍스트가 한 벡터 공간에 담긴다",
+      "Amodei가 다음 모델을 6주 미루면서 100명 이상의 연구원을 다른 곳으로 보냈다, 그 자리는 누가 지킬까",
+      "시리 AI 답변에 AP·BBC·조선일보 뉴스가 들어갔다, EU에서는 빠져 있다",
+      "모큘원과 구글이 한 달간 실험 사이클을 AI에 맡겼다, 96번 돌려 성공은 37번이었다"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-01-china-ai-literacy.html",
+        "title": "중국 교육부가 AI 문해력을 전국 평가에 넣었다, 문제를 내는 사람은 뭘 바꿔야 할까",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://english.news.cn/20261130/f93d826b629345e7bfc6760516342224/c.html",
+        "source_label": "신화통신 보도",
+        "source_published_at": "2026-11-30",
+        "content_kind": "news",
+        "visual": "c-learning",
+        "cover_key": "c-learning",
+        "interest_group": "people-ai"
+      },
+      {
+        "url": "blogs/2026-12-01-clipstral-open-embedding.html",
+        "title": "미스트랄이 1.24B 검색 모델을 Apache 2.0으로 풀었다, 이미지·영상·텍스트가 한 벡터 공간에 담긴다",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+        "source_label": "Hugging Face 모델 공개",
+        "source_published_at": "2026-11-30",
+        "content_kind": "news",
+        "visual": "c-knowledge",
+        "cover_key": "c-knowledge",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-01-amodei-frontier-delay.html",
+        "title": "Amodei가 다음 모델을 6주 미루면서 100명 이상의 연구원을 다른 곳으로 보냈다, 그 자리는 누가 지킬까",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+        "source_label": "TechCrunch 보도",
+        "source_published_at": "2026-11-30",
+        "content_kind": "news",
+        "visual": "c-oversight",
+        "cover_key": "c-oversight",
+        "interest_group": "society-world"
+      },
+      {
+        "url": "blogs/2026-12-01-apple-siri-news.html",
+        "title": "시리 AI 답변에 AP·BBC·조선일보 뉴스가 들어갔다, EU에서는 빠져 있다",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+        "source_label": "Apple 공식 발표",
+        "source_published_at": "2026-11-30",
+        "content_kind": "news",
+        "visual": "c-conversation",
+        "cover_key": "c-conversation",
+        "interest_group": "people-ai"
+      },
+      {
+        "url": "blogs/2026-12-01-molecule-one-chemistry.html",
+        "title": "모큘원과 구글이 한 달간 실험 사이클을 AI에 맡겼다, 96번 돌려 성공은 37번이었다",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+        "source_label": "TechCrunch 보도",
+        "source_published_at": "2026-11-30",
+        "content_kind": "news",
+        "visual": "c-simulation",
+        "cover_key": "c-simulation",
+        "interest_group": "society-world"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "url": "2026-11-30-daily.html",
     "title": "2026년 11월 30일 AI 브리프",
