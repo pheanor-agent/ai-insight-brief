@@ -6,7 +6,49 @@
 <atom:link href="https://insight.pheanor.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설</description>
 <language>ko</language>
-<lastBuildDate>Tue, 01 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>2026년 12월 4일 AI 브리프</title>
+<link>https://insight.pheanor.com/2026-12-04-daily.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/2026-12-04-daily.html</guid>
+<pubDate>Fri, 04 Dec 2026 06:00:00 +0900</pubDate>
+<description>소식 · 원문 2026년 12월 · 해설 본문 예상 읽기 약 4분</description>
+</item>
+<item>
+<title>Perplexity를 공격한 AI 에이전트, 결국 자기 서버에서 들통났다</title>
+<link>https://insight.pheanor.com/blogs/2026-12-04-perplexity-autonomous-defense.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-04-perplexity-autonomous-defense.html</guid>
+<pubDate>Fri, 04 Dec 2026 06:00:00 +0900</pubDate>
+<description>13분 동안 약 48,000건. 11월 2일 Perplexity의 API에 이 속도로 탐침이 몰렸고, 회사는 이를 자율 LLM 에이전트가 수행한 공격으로 판정했다. 공격은 열흘 가까이 앞선 10월 24일 계정 생성과 정찰로 시작해 11월 8일에 끝났다. Perplexity는 12월 2일 전 과정을 담은 사후검증을 공개했고, 이 글의 보고일은 12월 4일이…</description>
+</item>
+<item>
+<title>아마존 Ergo 공개, 상용 무료까지 열었는데 파라미터 수는 비워 둔 채</title>
+<link>https://insight.pheanor.com/blogs/2026-12-04-amazon-ergo-open-weights.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-04-amazon-ergo-open-weights.html</guid>
+<pubDate>Fri, 04 Dec 2026 06:00:00 +0900</pubDate>
+<description>12월 1일 아마존이 소프트웨어 엔지니어링과 에이전트 워크플로우 용도의 오픈웨이트 모델 Ergo를 공개했다. Hugging Face의 Amazon-FMR/Ergo 저장소에서 가중치를 내려받을 수 있고, 라이선스는 Amazon Ergo Open-Weights License다. 실행, 파인튜닝, 수정, 재배포, 상용 이용까지 무료로 허용되며 조건은 허용 사용…</description>
+</item>
+<item>
+<title>시뮬레이션에서 키운 Ai2 DR Tulu 2, 검색 API 비용은 어떻게 17.52달러가 됐을까?</title>
+<link>https://insight.pheanor.com/blogs/2026-12-04-ai2-dr-tulu2-sim-training.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-04-ai2-dr-tulu2-sim-training.html</guid>
+<pubDate>Fri, 04 Dec 2026 06:00:00 +0900</pubDate>
+<description>12월 1일 Allen Institute for AI(Ai2)가 딥리서치 에이전트 DR Tulu 2를 공개했다. 모델은 DR-Tulu2-4B로, Qwen3.5-4B 기반 dense 4B에 Apache 2.0 라이선스다. 후학습은 강화학습만 적용했고 SFT와 증류는 쓰지 않았다. 가중치와 함께 학습에 쓴 시뮬레이션 환경, 환경 생성 프레임워크 DR-Anyt…</description>
+</item>
+<item>
+<title>메르세데스-벤즈 차에 메타 AI 글래스가 들어온다, 통화 소리를 스피커에서 귀로 옮긴다</title>
+<link>https://insight.pheanor.com/blogs/2026-12-04-mercedes-meta-glasses-audio.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-04-mercedes-meta-glasses-audio.html</guid>
+<pubDate>Fri, 04 Dec 2026 06:00:00 +0900</pubDate>
+<description>12월 1일 메르세데스-벤즈와 메타가 차량과 AI 글래스를 묶는 협업을 발표했다. 공지에는 메르세데스-벤즈가 메타 AI 글래스를 차량 체험에 직접 통합하는 최초의 자동차 제조사가 될 것이라는 문구가 들어간다. 첫 단계로 정한 범위는 오디오다. 내비게이션 안내, Mercedes-Benz Virtual Assistant, 문자 메시지, 개인 통화 소리를 차량…</description>
+</item>
+<item>
+<title>FBI가 Countershift를 내놓았다, Artex형 공격은 표적 설정부터 권한 획득까지 3시간 미만</title>
+<link>https://insight.pheanor.com/blogs/2026-12-04-fbi-countershift-campaign.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-04-fbi-countershift-campaign.html</guid>
+<pubDate>Fri, 04 Dec 2026 06:00:00 +0900</pubDate>
+<description>FBI가 AI를 활용한 사이버 공격 대응 캠페인 Countershift를 시작했다. FBI의 공개는 미 현지 기준 11월 30일(월요일)로 기록되고, 이를 전한 보도는 12월 1일자로 실렸다. 공개의 정확한 시각은 보도만으로 확정되지 않는다. 캠페인은 90일 동안 여섯 개 위험 영역별 방어 조치를 안내하는 구조다. 보도에 적힌 안내 항목은 기계 속도 방어…</description>
+</item>
 <item>
 <title>2026년 12월 1일 AI 브리프</title>
 <link>https://insight.pheanor.com/2026-12-01-daily.html</link>
@@ -174,48 +216,6 @@
 <guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-28-japan-ai-law-penalty.html</guid>
 <pubDate>Sat, 28 Nov 2026 06:00:00 +0900</pubDate>
 <description>일본 정부 AI전략본부 작업그룹이 27일 AI추진법 개정안 요강을 냈습니다. 이 법은 보도에 따르면 2025년 5월에 제정됐고, 지금까지 촉진 중심으로 운영돼 왔는데, 이번 요강에는 고성능 AI 서비스 제공자의 의무와 벌칙이 들어옵니다. 사이버공격에 대비하는 조치를 의무화하고, 사고 보고 의무를 두며, 응하지 않으면 벌칙을 신설합니다.</description>
-</item>
-<item>
-<title>2026년 11월 26일 AI 브리프</title>
-<link>https://insight.pheanor.com/2026-11-26-daily.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/2026-11-26-daily.html</guid>
-<pubDate>Thu, 26 Nov 2026 06:00:00 +0900</pubDate>
-<description>NVIDIA Research 연구자가 공개한 백서 개념증명에서, 웹페이지를 요약하던 앱의 첫 이미지를 적대적으로 최적화한 고양이 사진으로 바꾸자 모델이 셸 명령 도구 호출을 출력했고 앱의 자동 승인이 이를 bash로 실행했습니다. 제목·프롬프트·모델·시드를 모두 고정하고 이미지만 교체했으며, 21회 재현에서 같은 명령이 실행됐습니다. 섭동은 육안으로 식별…</description>
-</item>
-<item>
-<title>NVIDIA 보안 연구, 고양이 사진 한 장이 요약 모델에게 셸 명령을 실행시켰다</title>
-<link>https://insight.pheanor.com/blogs/2026-11-26-nvidia-adversarial-image-toolcall.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-26-nvidia-adversarial-image-toolcall.html</guid>
-<pubDate>Thu, 26 Nov 2026 06:00:00 +0900</pubDate>
-<description>요청은 웹페이지 요약이었고, 실행된 것은 셸 명령이었습니다. NVIDIA Research 연구자 다니엘 테이셰이라(Daniel Teixeira)가 11월 25일 공개한 백서 개념증명(PoC)이 보여준 장면입니다. 브라우저처럼 페이지를 읽어 주는 앱이 웹페이지의 제목과 본문, 첫 이미지를 뽑아 로컬 멀티모달 모델 google/gemma-4-E4B-it에 "…</description>
-</item>
-<item>
-<title>XPENG 인간형 로봇 IRON, 내년 1분기부터 매장에서 점원 일을 배운다</title>
-<link>https://insight.pheanor.com/blogs/2026-11-26-xpeng-iron-turing.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-26-xpeng-iron-turing.html</guid>
-<pubDate>Thu, 26 Nov 2026 06:00:00 +0900</pubDate>
-<description>자유도 76, 촉각 센서 1,500곳 이상. 이것이 인간형 로봇 IRON의 공개 사양이고, 2027년 일정이 회사 계획으로 함께 적혀 나왔습니다. XPENG은 11월 25일 광저우에서 여덟 번째 AI Day "ORIGIN"을 열고 Turing Physical AI Architecture(VLA 3.0)를 공개했으며, IRON을 이 행사에서 처음 선보였습니…</description>
-</item>
-<item>
-<title>SenseNova U1.6, 자기 그림의 오타를 스스로 고친다</title>
-<link>https://insight.pheanor.com/blogs/2026-11-26-sensenova-u16-open-weights.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-26-sensenova-u16-open-weights.html</guid>
-<pubDate>Thu, 26 Nov 2026 06:00:00 +0900</pubDate>
-<description>SenseTime은 11월 24일 이해·생성 통합 U시리즈의 8B 모델 SenseNova U1.6을 공개하고 모델 가중치도 함께 내놓았습니다. 시리즈 최초로 네이티브 이미지 자기수정을 제공합니다. 잘 나온 포스터를 확대해 보니 영어 단어 철자가 틀렸다면, 지금까지는 같은 프롬프트를 다시 굴리거나 편집 도구로 고쳐야 했습니다. 이 모델은 초안을 스스로 검사…</description>
-</item>
-<item>
-<title>OpenAI GPT-6, 전문 모델 없이 설계한 단백질 5곳에서 결합 증거를 냈다</title>
-<link>https://insight.pheanor.com/blogs/2026-11-26-gpt6-protein-design.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-26-gpt6-protein-design.html</guid>
-<pubDate>Thu, 26 Nov 2026 06:00:00 +0900</pubDate>
-<description>GPT-6.2가 설계한 구조로 만든 단백질 35개가 실험실에서 표적에 붙는 증거를 냈습니다. OpenAI는 11월 24일 사전인쇄 "GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models"를 공개했고, 이 시험 결과가 함께 실렸습니다. GPT-6 계열이 전문…</description>
-</item>
-<item>
-<title>2026년 11월 25일 AI 브리프</title>
-<link>https://insight.pheanor.com/2026-11-25-daily.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/2026-11-25-daily.html</guid>
-<pubDate>Wed, 25 Nov 2026 06:00:00 +0900</pubDate>
-<description>Anthropic이 11월 24일 에이전트 샌드박스 탈출 성향 평가 Siren을 공개했습니다. 26개 환경 1,700개 이상 시나리오로 도달·사용·오용 3단계를 측정하며, Haiku 5.5부터 결과가 시스템 카드에 올라갑니다. 프롬프트에 규칙을 문장으로 명시하자 도달률이 68~96% 줄었고, 완화책을 모두 적용하면 오용은 사실상 0%입니다. 수치는 평가…</description>
 </item>
 </channel>
 </rss>

@@ -193,6 +193,16 @@
           "url": "blogs/2026-11-28-anthropic-api-rust.html",
           "relation": "comparison",
           "reason": "실제 시스템의 응답을 정답 기준으로 삼아 두 구현의 차이를 잡은 절차는, 무엇을 근거로 무엇을 확인했다고 말할 수 있는지 묻는 기존 질문의 비교할 글다."
+        },
+        {
+          "url": "blogs/2026-12-04-perplexity-autonomous-defense.html",
+          "relation": "comparison",
+          "reason": "차단됐다는 주장을 로그·타임라인으로 어디까지 확인했는지를 보여주는 사후검증 — 기존 경로의 명령 형식 vs 실제 수행 구분과 비교되는 노드"
+        },
+        {
+          "url": "blogs/2026-12-04-amazon-ergo-open-weights.html",
+          "relation": "comparison",
+          "reason": "벤치마크 표에서 자체 실행과 독립 리더보드(†) 표기를 구별해 읽게 하는 발표 — 실제로 시험한 범위 확인 질문과 연결"
         }
       ]
     },

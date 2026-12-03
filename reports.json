@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-04",
+    "url": "2026-12-04-daily.html",
+    "title": "2026년 12월 4일 AI 브리프",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "Perplexity를 공격한 AI 에이전트, 결국 자기 서버에서 들통났다",
+      "아마존 Ergo 공개, 상용 무료까지 열었는데 파라미터 수는 비워 둔 채",
+      "시뮬레이션에서 키운 Ai2 DR Tulu 2, 검색 API 비용은 어떻게 17.52달러가 됐을까?",
+      "메르세데스-벤즈 차에 메타 AI 글래스가 들어온다, 통화 소리를 스피커에서 귀로 옮긴다",
+      "FBI가 Countershift를 내놓았다, Artex형 공격은 표적 설정부터 권한 획득까지 3시간 미만"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-04-perplexity-autonomous-defense.html",
+        "title": "Perplexity를 공격한 AI 에이전트, 결국 자기 서버에서 들통났다",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+        "source_label": "Perplexity 공식 사후검증",
+        "source_published_at": "2026-12-02",
+        "content_kind": "news",
+        "visual": "c-security",
+        "cover_key": "c-security",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-04-amazon-ergo-open-weights.html",
+        "title": "아마존 Ergo 공개, 상용 무료까지 열었는데 파라미터 수는 비워 둔 채",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://www.aboutamazon.com/amazon-ergo",
+        "source_label": "Amazon 공식 발표",
+        "source_published_at": "2026-12-01",
+        "content_kind": "news",
+        "visual": "c-agent-tools",
+        "cover_key": "c-agent-tools",
+        "interest_group": "society-world"
+      },
+      {
+        "url": "blogs/2026-12-04-ai2-dr-tulu2-sim-training.html",
+        "title": "시뮬레이션에서 키운 Ai2 DR Tulu 2, 검색 API 비용은 어떻게 17.52달러가 됐을까?",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://allenai.org/blog/dr-tulu2",
+        "source_label": "Ai2 공식 발표",
+        "source_published_at": "2026-12-01",
+        "content_kind": "news",
+        "visual": "c-learning",
+        "cover_key": "c-learning",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-04-mercedes-meta-glasses-audio.html",
+        "title": "메르세데스-벤즈 차에 메타 AI 글래스가 들어온다, 통화 소리를 스피커에서 귀로 옮긴다",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://group.mercedes-benz.com/technology/innovation/collaboration/ai-glasses.html",
+        "source_label": "Mercedes-Benz 공식 발표",
+        "source_published_at": "2026-12-01",
+        "content_kind": "news",
+        "visual": "c-interface",
+        "cover_key": "c-interface",
+        "interest_group": "people-ai"
+      },
+      {
+        "url": "blogs/2026-12-04-fbi-countershift-campaign.html",
+        "title": "FBI가 Countershift를 내놓았다, Artex형 공격은 표적 설정부터 권한 획득까지 3시간 미만",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://www.cybersecuritydive.com/news/fbi-countershift-program-surge-ai-enabled-attacks/875996",
+        "source_label": "CybersecurityDive 보도",
+        "source_published_at": "2026-12-01",
+        "content_kind": "news",
+        "visual": "c-oversight",
+        "cover_key": "c-oversight",
+        "interest_group": "society-world"
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "url": "2026-12-01-daily.html",
     "title": "2026년 12월 1일 AI 브리프",
