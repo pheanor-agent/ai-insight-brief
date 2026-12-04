@@ -22,7 +22,7 @@
         "source_published_at": "2026-12-01",
         "content_kind": "news",
         "visual": "c-oversight",
-        "cover_key": "c-oversight",
+        "cover_key": "a-2026-12-05-aws-greenlight-agents",
         "interest_group": "agents-execution"
       },
       {
@@ -36,7 +36,7 @@
         "source_published_at": "2026-12-03",
         "content_kind": "news",
         "visual": "c-agent-tools",
-        "cover_key": "c-agent-tools",
+        "cover_key": "a-2026-12-05-qwen4-35b-open-weights",
         "interest_group": "agents-execution"
       },
       {
@@ -50,7 +50,7 @@
         "source_published_at": "2026-12-04",
         "content_kind": "news",
         "visual": "c-knowledge",
-        "cover_key": "c-knowledge",
+        "cover_key": "a-2026-12-05-ditchley-ai-principles",
         "interest_group": "society-world"
       }
     ]
