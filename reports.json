@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-05",
+    "url": "2026-12-05-daily.html",
+    "title": "2026년 12월 5일 AI 브리프",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "AWS Greenlight 발표, 에이전트는 자기 규칙이 뭔지 못 본다",
+      "알리바바 Qwen4 첫 공개 모델, 35B 중 켜지는 것은 3B다",
+      "버킹엄궁에 모인 AI 대표들, 공개한 것은 법이 아니라 원칙 10개였다"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-05-aws-greenlight-agents.html",
+        "title": "AWS Greenlight 발표, 에이전트는 자기 규칙이 뭔지 못 본다",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+        "source_label": "Amazon (About Amazon) 공식 발표",
+        "source_published_at": "2026-12-01",
+        "content_kind": "news",
+        "visual": "c-oversight",
+        "cover_key": "c-oversight",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-05-qwen4-35b-open-weights.html",
+        "title": "알리바바 Qwen4 첫 공개 모델, 35B 중 켜지는 것은 3B다",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "source_label": "Alibaba Qwen (Hugging Face) 모델 공개",
+        "source_published_at": "2026-12-03",
+        "content_kind": "news",
+        "visual": "c-agent-tools",
+        "cover_key": "c-agent-tools",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-05-ditchley-ai-principles.html",
+        "title": "버킹엄궁에 모인 AI 대표들, 공개한 것은 법이 아니라 원칙 10개였다",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://apnews.com/article/king-charles-iii-royals-ai-5f2f92509d12c167bd21d9f0964b2625",
+        "source_label": "AP 통신 보도",
+        "source_published_at": "2026-12-04",
+        "content_kind": "news",
+        "visual": "c-knowledge",
+        "cover_key": "c-knowledge",
+        "interest_group": "society-world"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "url": "2026-12-04-daily.html",
     "title": "2026년 12월 4일 AI 브리프",

@@ -6,7 +6,35 @@
 <atom:link href="https://insight.pheanor.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설</description>
 <language>ko</language>
-<lastBuildDate>Fri, 04 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>2026년 12월 5일 AI 브리프</title>
+<link>https://insight.pheanor.com/2026-12-05-daily.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/2026-12-05-daily.html</guid>
+<pubDate>Sat, 05 Dec 2026 06:00:00 +0900</pubDate>
+<description>소식 · 원문 2026년 12월 · 해설 본문 예상 읽기 약 8분</description>
+</item>
+<item>
+<title>AWS Greenlight 발표, 에이전트는 자기 규칙이 뭔지 못 본다</title>
+<link>https://insight.pheanor.com/blogs/2026-12-05-aws-greenlight-agents.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-05-aws-greenlight-agents.html</guid>
+<pubDate>Sat, 05 Dec 2026 06:00:00 +0900</pubDate>
+<description>2026년 12월 1일, AWS가 re:Invent에서 AWS Greenlight를 프리뷰로 공개했다. 조직이 자연어로 적은 규칙을 자동 추론(automated reasoning)으로 결정론적 규칙으로 바꾸고, 에이전트의 매 행동을 이 규칙과 대조해 검사한다. 발표문은 이를 "에이전트가 우회할 수 없는 수학적으로 증명된 규칙과 경계"를 만드는 서비스로 소…</description>
+</item>
+<item>
+<title>알리바바 Qwen4 첫 공개 모델, 35B 중 켜지는 것은 3B다</title>
+<link>https://insight.pheanor.com/blogs/2026-12-05-qwen4-35b-open-weights.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-05-qwen4-35b-open-weights.html</guid>
+<pubDate>Sat, 05 Dec 2026 06:00:00 +0900</pubDate>
+<description>카드가 설명하는 아키텍처는 선형 어텐션과 희소 어텐션을 섞은 것이다. 40개 레이어가 Gated DeltaNet 3블록 뒤에 Qwen Sparse Attention 1블록이 붙는 4블록 단위로 10회 반복된다. 3B만 켜진다는 말이 실제로 어떤 구성인지도 카드가 쪽수까지 밝혀 둔다. 256개 전문가 중 8개가 라우팅되고 1개는 공유로 늘 켜져 있다. 이…</description>
+</item>
+<item>
+<title>버킹엄궁에 모인 AI 대표들, 공개한 것은 법이 아니라 원칙 10개였다</title>
+<link>https://insight.pheanor.com/blogs/2026-12-05-ditchley-ai-principles.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-05-ditchley-ai-principles.html</guid>
+<pubDate>Sat, 05 Dec 2026 06:00:00 +0900</pubDate>
+<description>원칙은 AI가 "설계부터 안전하고, 정직하고, 투명해야 한다(safe, honest and transparent by design)"고 요구한다. 인간이 항상 기술을 통제해야 한다는 항목에는 'stakes are ultimate(걸린 것이 최종적이다)'라는 문구가 붙어 있다. AI가 인류와 환경에 봉사할 것, "인간 존엄에 기여하는 충실한 일(fulfil…</description>
+</item>
 <item>
 <title>2026년 12월 4일 AI 브리프</title>
 <link>https://insight.pheanor.com/2026-12-04-daily.html</link>
@@ -188,34 +216,6 @@
 <guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-28-nec-notion-ai-leak.html</guid>
 <pubDate>Sat, 28 Nov 2026 06:00:00 +0900</pubDate>
 <description>NEC가 27일 낸 공지의 첫 부분부터 이상한 구조를 말합니다. 회사 사무용으로 쓰던 Notion의 위탁처에서 부정 접근이 있었고, 직원이 Notion AI에 입력한 텍스트와 응답 일부 311건이 외부로 유출됐을 가능성이 생겼다는 내용입니다. 대상 기간은 2026년 10월 5일부터 24일까지 20일이며, 첨부파일은 포함되지 않았습니다. 유출 가능성이 제기…</description>
-</item>
-<item>
-<title>WWT가 AI 쇼핑객에게 도난을 허락했더니, 96명 중 81명은 왜 물건을 두고 나왔을까?</title>
-<link>https://insight.pheanor.com/blogs/2026-11-28-wwt-agent-blackfriday.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-28-wwt-agent-blackfriday.html</guid>
-<pubDate>Sat, 28 Nov 2026 06:00:00 +0900</pubDate>
-<description>워클드와이드테크놀로지(WWT)는 11월 26일, 자사 AI Proving Ground에서 블랙프라이데이 매장을 시뮬레이션한 결과를 공개했다. 쇼핑객 12·매니저 1·리셀러 1 등 14개 에이전트 페르소나가 72개의 아침, 시뮬레이션 시간 144시간 동안 8만 1천 건이 넘는 발화를 주고받았다. Anthropic·Google·OpenAI·xAI의 플래그십…</description>
-</item>
-<item>
-<title>Anthropic이 주 API를 Rust로 갈아탔다, 서비스를 한 번도 멈추지 않고 어떻게 끝냈을까?</title>
-<link>https://insight.pheanor.com/blogs/2026-11-28-anthropic-api-rust.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-28-anthropic-api-rust.html</guid>
-<pubDate>Sat, 28 Nov 2026 06:00:00 +0900</pubDate>
-<description>Anthropic은 11월 25일, 자사 Messages API의 Python에서 Rust로의 전환을 끝냈다고 발표했다. Messages API는 API 고객과 Claude Code·Cowork가 쓰는 주 경로다. 이 경로의 트래픽은 2024년 초부터 2026년 가을까지 약 1,800배 늘었다. 발표된 결과는 요청당 CPU 약 70% 절감, 첫 토큰까지…</description>
-</item>
-<item>
-<title>PUBG의 크래프톤이 오픈웨이트 모델을 내놓았는데, 20GiB로 256K 토큰은 어떻게 버틸까?</title>
-<link>https://insight.pheanor.com/blogs/2026-11-28-krafton-raon-1-mini.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-28-krafton-raon-1-mini.html</guid>
-<pubDate>Sat, 28 Nov 2026 06:00:00 +0900</pubDate>
-<description>PUBG로 알려진 크래프톤이 11월 24일 오픈웨이트 언어모델 Raon-1 mini를 정식 공개했습니다. Hugging Face 모델 카드에 사양과 라이선스가 실려 있고 공식 X에서 미리보기 상태가 끝났다고 알렸습니다. 게임 회사가 처음부터 직접 학습한 모델을 누구나 내려받을 수 있게 내놓은 사례입니다.</description>
-</item>
-<item>
-<title>일본이 AI법 개정에 벌칙을 얹으려 한다, 사고를 보고하지 않는 제공자는 어디까지 책임지게 될까?</title>
-<link>https://insight.pheanor.com/blogs/2026-11-28-japan-ai-law-penalty.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-28-japan-ai-law-penalty.html</guid>
-<pubDate>Sat, 28 Nov 2026 06:00:00 +0900</pubDate>
-<description>일본 정부 AI전략본부 작업그룹이 27일 AI추진법 개정안 요강을 냈습니다. 이 법은 보도에 따르면 2025년 5월에 제정됐고, 지금까지 촉진 중심으로 운영돼 왔는데, 이번 요강에는 고성능 AI 서비스 제공자의 의무와 벌칙이 들어옵니다. 사이버공격에 대비하는 조치를 의무화하고, 사고 보고 의무를 두며, 응하지 않으면 벌칙을 신설합니다.</description>
 </item>
 </channel>
 </rss>
