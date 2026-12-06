@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-06",
+    "url": "2026-12-06-daily.html",
+    "title": "2026년 12월 6일 AI 인사이트",
+    "status": "publication_candidate_not_published",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "DoorDash 침해 사건 공개, 비밀번호와 결제카드는 나가지 않았다",
+      "OpenAI가 4차원 푸앵카레 반증 원고를 공개했다, 12월 5일까지 이름 밝힌 위상수학자 평가는 없다",
+      "SGLang 1.0 공개, 16GB GPU와 62GB RAM으로 167GB 모델을 돌린다",
+      "MAI-Transcribe-2.5, 음성 1시간을 6초 미만으로 0.10달러에 처리하다"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-06-doordash-ai-tools-breach.html",
+        "title": "DoorDash 침해 사건 공개, 비밀번호와 결제카드는 나가지 않았다",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+        "source_label": "DoorDash Help Center",
+        "source_published_at": "2026-12-03",
+        "content_kind": "news",
+        "visual": "c-agent-tools",
+        "cover_key": "c-agent-tools"
+      },
+      {
+        "url": "blogs/2026-12-06-openai-poincare-claim.html",
+        "title": "OpenAI가 4차원 푸앵카레 반증 원고를 공개했다, 12월 5일까지 이름 밝힌 위상수학자 평가는 없다",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://github.com/openai/math",
+        "source_label": "OpenAI GitHub 공개 저장소",
+        "source_published_at": "2026-12-05",
+        "content_kind": "news",
+        "visual": "c-agent-tools",
+        "cover_key": "c-agent-tools"
+      },
+      {
+        "url": "blogs/2026-12-06-sglang-1-0-release.html",
+        "title": "SGLang 1.0 공개, 16GB GPU와 62GB RAM으로 167GB 모델을 돌린다",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+        "source_label": "SGLang GitHub 릴리스",
+        "source_published_at": "2026-12-04",
+        "content_kind": "news",
+        "visual": "c-agent-tools",
+        "cover_key": "c-agent-tools"
+      },
+      {
+        "url": "blogs/2026-12-06-mai-transcribe-2-5.html",
+        "title": "MAI-Transcribe-2.5, 음성 1시간을 6초 미만으로 0.10달러에 처리하다",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746",
+        "source_label": "Microsoft Foundry 블로그",
+        "source_published_at": "2026-12-03",
+        "content_kind": "news",
+        "visual": "c-agent-tools",
+        "cover_key": "c-agent-tools"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "url": "2026-12-05-daily.html",
     "title": "2026년 12월 5일 AI 브리프",
