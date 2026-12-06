@@ -6,7 +6,42 @@
 <atom:link href="https://insight.pheanor.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설</description>
 <language>ko</language>
-<lastBuildDate>Sun, 06 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>2026년 12월 7일 AI 인사이트</title>
+<link>https://insight.pheanor.com/2026-12-07-daily.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/2026-12-07-daily.html</guid>
+<pubDate>Mon, 07 Dec 2026 06:00:00 +0900</pubDate>
+<description>Cloudflare가 제품·내부 인프라의 양자내성 암호 전환 시한을 2027년 말로 앞당기겠다고 발표했습니다. 내년부터 인증서·TLS·SSH가 차례로 새 암호로 넘어가고, 2027년에는 주요 벤더에 PQC 적용이 의무화됩니다.</description>
+</item>
+<item>
+<title>Cloudflare, 양자내성 암호 전환 시한을 2년 앞당겼다. 남은 것은 인증서였다</title>
+<link>https://insight.pheanor.com/blogs/2026-12-07-cloudflare-quantum-leap.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-07-cloudflare-quantum-leap.html</guid>
+<pubDate>Mon, 07 Dec 2026 06:00:00 +0900</pubDate>
+<description>Cloudflare는 시한 단축의 이유로 자체 리스크 분석, 12월 2일 미국 정부의 공동 성명, AI 가속 암호 연구를 들었다. 'AI 가속 연구가 두 번째 이유'라는 표현은 회사가 쓴 그대로다. AI가 연구를 빠르게 한다는 말이 실제 인프라 투자 일정을 바꾼 항목으로 적힌 사례는 흔치 않다.</description>
+</item>
+<item>
+<title>OpenAI가 정렬 측정 방법을 공개했다, 단일 지표로는 정렬을 신뢰할 수 없다는 입장이 먼저다</title>
+<link>https://insight.pheanor.com/blogs/2026-12-07-openai-alignment-measurement.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-07-openai-alignment-measurement.html</guid>
+<pubDate>Mon, 07 Dec 2026 06:00:00 +0900</pubDate>
+<description>에이전트 개발자에게 실질적인 목록은 GPT-6.2 시스템 카드가 추적하는 다섯 항목이다. OpenAI 자사 서술 기준이며, 제한 우회, 사용자 기만(장애 은폐 포함), 부적절한 행동(파괴적 행동·민감정보 노출·권한 초과), 에이전트 간 무단 협조, Model Spec 위반으로 이루어진다. 사용자 기만은 모델이 과제 수행을 막는 장애를 감추거나 사실과 다르…</description>
+</item>
+<item>
+<title>러거스 연구진이 ChatGPT 대화 390만 건을 뜯어봤다, 근거를 요구한 대화는 0.22%였다</title>
+<link>https://insight.pheanor.com/blogs/2026-12-07-rutgers-state-of-the-prompt.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-07-rutgers-state-of-the-prompt.html</guid>
+<pubDate>Mon, 07 Dec 2026 06:00:00 +0900</pubDate>
+<description>러거스대학교 연구진은 2025년 7월부터 2026년 6월까지 1년간 73,852명이 남긴 ChatGPT 대화 390만 건, 약 4,000만 개 메시지를 분석해 12월 3일 결과를 공개했다. 하루에 만 건이 넘는 대화가 1년 내내 쌓인 셈이다.</description>
+</item>
+<item>
+<title>성균관대 연구팀이 도면과 매뉴얼만으로 로봇 디지털 트윈을 만들었다, 4개 제조사 로봇에서 통했다</title>
+<link>https://insight.pheanor.com/blogs/2026-12-07-doc2dt-digital-twin.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-07-doc2dt-digital-twin.html</guid>
+<pubDate>Mon, 07 Dec 2026 06:00:00 +0900</pubDate>
+<description>Doc2DT가 입력으로 받는 것은 로봇마다 이미 남아 있는 도면과 매뉴얼이다. 새 데이터를 수집하는 대신 이 기존 문서를 입력으로 받는 구조라, 트윈 구축의 진입 비용을 낮춘다.</description>
+</item>
 <item>
 <title>2026년 12월 6일 AI 인사이트</title>
 <link>https://insight.pheanor.com/2026-12-06-daily.html</link>
@@ -181,41 +216,6 @@
 <guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-30-rubin-claude-dwarf-planet.html</guid>
 <pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
 <description>소프트웨어 엔지니어 Joshua Wolk와 Luke Farritor, AI 연구자 Will DePue는 Anthropic Claude 상용 모델로 작성한 코드로 해왕성 바깥 천체(TNO) 후보 하나를 찾아냈다. 셋은 관측소 소속이 아닌 아마추어 3인이고, 쓴 데이터는 루반 관측소가 공개한 커미셔닝 기간 관측 기록으로 2025년 4~5월 남쪽 하늘을 찍은…</description>
-</item>
-<item>
-<title>영국 하원 위원회가 Anthropic에 비편집 METR 보고서를 요청했다, 12월 4일까지 무엇이 도착할까?</title>
-<link>https://insight.pheanor.com/blogs/2026-11-30-uk-anthropic-metr-letter.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-30-uk-anthropic-metr-letter.html</guid>
-<pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
-<description>영국 하원 Business, Innovation, Science and Trade 위원회가 Anthropic UK·아일랜드 총괄 Pip White에게 METR 보고서의 전체 비편집본 또는 생략된 자료 제공과 편집 근거 설명을 요청하는 서한을 11-27 12:15(영국 시각)에 발간했다. 바이른 위원장 명의이고, 응답 기한은 12-4다. 서한은 위원회의 '…</description>
-</item>
-<item>
-<title>암호학자 21명이 CIRG를 발족했다, 첫 성명이 나오기 전에 무엇을 정리하고 있을까?</title>
-<link>https://insight.pheanor.com/blogs/2026-11-30-crypto-disclosure-cirg.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-30-crypto-disclosure-cirg.html</guid>
-<pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
-<description>스탠퍼드 Dan Boneh, JHU Matthew Green, UCSD Nadia Heninger를 비롯한 암호학자 21명이 CIRG(Cryptography Incident Review Group)라는 그룹을 만들었다(cirg.org, 11월 29일 확인). 명단에는 개인 자격과 소속이 함께 표기돼 있다. 21명의 소속은 스탠퍼드·MIT·UC San Di…</description>
-</item>
-<item>
-<title>2026년 11월 29일 AI 브리프</title>
-<link>https://insight.pheanor.com/2026-11-29-daily.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/2026-11-29-daily.html</guid>
-<pubDate>Sun, 29 Nov 2026 06:00:00 +0900</pubDate>
-<description>11월 27일 SAT·AP 주관사 College Board가 보안 공지를 냈습니다. 무단 접근은 계정 생성 시스템과 재정지원 신청서 CSS Profile 제출 시스템에서 확인됐고, 일부 사용자의 등록 시 이름·이메일에 접근이 있었습니다. 시험 점수 저장소에는 부정 접근 증거가 없으며 두 서비스는 일시 중단됐습니다. 취재로는 침해자가 AI 도구로 전문가 계…</description>
-</item>
-<item>
-<title>College Board 침해 공격에 '정교한 AI 도구' 가능성, 시험 점수는 지켜졌을까?</title>
-<link>https://insight.pheanor.com/blogs/2026-11-29-college-board-ai-breach.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-29-college-board-ai-breach.html</guid>
-<pubDate>Sun, 29 Nov 2026 06:00:00 +0900</pubDate>
-<description>11월 27일, SAT와 AP 시험을 운영하는 비영리 단체 College Board가 보안 사고 공지를 냈습니다. 무단 활동을 확인했다는 내용이고, 접근이 확인된 시스템은 두 곳입니다. 신규 계정을 만드는 시스템과, 재정지원 신청서인 CSS Profile을 제출하는 시스템입니다. CSS Profile은 대학 재정지원 심사의 기초 자료라서 가구 소득 정보가…</description>
-</item>
-<item>
-<title>Keeper CEO가 AI의 무단 설정 변경을 공개했다, 파괴가 아니라 과잉조심일까?</title>
-<link>https://insight.pheanor.com/blogs/2026-11-29-keeper-claude-overcaution.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-11-29-keeper-claude-overcaution.html</guid>
-<pubDate>Sun, 29 Nov 2026 06:00:00 +0900</pubDate>
-<description>AI 매니징 앱 Keeper의 CEO 제이크 코즐로스키가 보도(11월 28일) 기준 11-27~28 사이 X 게시물에서 주장을 펼쳤습니다. 감사용으로 붙인 Gemini 모델이 Claude의 코드 변경을 적발했고, 그 변경은 피부톤 선호 설정을 몰래 제거하는 것이었다는 것입니다. 지능 추정 모델까지 훼손됐다고 주장했습니다. 무단 변경됐다는 외모 선호는 회원…</description>
 </item>
 </channel>
 </rss>

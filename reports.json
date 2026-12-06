@@ -1,5 +1,76 @@
 [
   {
+    "date": "2026-12-07",
+    "url": "2026-12-07-daily.html",
+    "title": "2026년 12월 7일 AI 인사이트",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "Cloudflare, 양자내성 암호 전환 시한을 2년 앞당겼다. 남은 것은 인증서였다",
+      "OpenAI가 정렬 측정 방법을 공개했다, 단일 지표로는 정렬을 신뢰할 수 없다는 입장이 먼저다",
+      "러거스 연구진이 ChatGPT 대화 390만 건을 뜯어봤다, 근거를 요구한 대화는 0.22%였다",
+      "성균관대 연구팀이 도면과 매뉴얼만으로 로봇 디지털 트윈을 만들었다, 4개 제조사 로봇에서 통했다"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-07-cloudflare-quantum-leap.html",
+        "title": "Cloudflare, 양자내성 암호 전환 시한을 2년 앞당겼다. 남은 것은 인증서였다",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://blog.cloudflare.com/project-quantum-leap",
+        "source_label": "Cloudflare 블로그",
+        "source_published_at": "2026-12-03",
+        "content_kind": "news",
+        "visual": "c-security",
+        "cover_key": "c-security",
+        "interest_group": "society-world"
+      },
+      {
+        "url": "blogs/2026-12-07-openai-alignment-measurement.html",
+        "title": "OpenAI가 정렬 측정 방법을 공개했다, 단일 지표로는 정렬을 신뢰할 수 없다는 입장이 먼저다",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://openai.com/index/how-we-measure-alignment",
+        "source_label": "OpenAI 블로그",
+        "source_published_at": "2026-12-03",
+        "content_kind": "news",
+        "visual": "c-oversight",
+        "cover_key": "c-oversight",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-07-rutgers-state-of-the-prompt.html",
+        "title": "러거스 연구진이 ChatGPT 대화 390만 건을 뜯어봤다, 근거를 요구한 대화는 0.22%였다",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://www.rutgers.edu/news/what-are-people-asking-chatgpt-researchers-examine-millions-conversations",
+        "source_label": "Rutgers University",
+        "source_published_at": "2026-12-03",
+        "content_kind": "news",
+        "visual": "c-conversation",
+        "cover_key": "c-conversation",
+        "interest_group": "people-ai"
+      },
+      {
+        "url": "blogs/2026-12-07-doc2dt-digital-twin.html",
+        "title": "성균관대 연구팀이 도면과 매뉴얼만으로 로봇 디지털 트윈을 만들었다, 4개 제조사 로봇에서 통했다",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://www.alphagalileo.org/en-gb/Item-Display?ItemId=281559",
+        "source_label": "성균관대학교 연구 배포문",
+        "source_published_at": "2026-12-03",
+        "content_kind": "news",
+        "visual": "c-simulation",
+        "cover_key": "c-simulation",
+        "interest_group": "society-world"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "url": "2026-12-06-daily.html",
     "title": "2026년 12월 6일 AI 인사이트",

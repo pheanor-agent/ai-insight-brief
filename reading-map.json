@@ -283,6 +283,11 @@
           "url": "blogs/2026-11-28-nec-notion-ai-leak.html",
           "relation": "follow_up",
           "reason": "AI 어시스턴트에 무엇을 입력해도 되는지 묻던 기존 노드에, 입력이 서비스 회사 바깥의 위탁 계층까지 거친다는 실제 사고 근거를 더하는 다음 노드다."
+        },
+        {
+          "url": "blogs/2026-12-07-rutgers-state-of-the-prompt.html",
+          "relation": "follow_up",
+          "reason": "이용·지출과 입력 유출을 다룬 기존 경로에, 답변을 거의 검증하지 않는다는 출력 수용 측면의 실측 근거를 더한다"
         }
       ]
     }
