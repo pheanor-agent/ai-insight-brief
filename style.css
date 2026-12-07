@@ -636,3 +636,9 @@ details.meeting-archive>summary{min-height:44px;display:flex;align-items:center;
 @media(max-width:700px){.report-shell article.story:first-of-type>figure.story-visual{aspect-ratio:16/9;max-height:220px!important}.check-status{padding:16px 18px}}
 .report-page > header.masthead .brand{font-size:1rem;letter-spacing:0}
 .meeting-status-guide{color:var(--muted);font-size:.88rem}
+
+/* 해설 끝 검색 태그 */
+.search-tags{margin-top:1.5rem}
+.search-tags h2{font-size:.85rem;color:var(--muted,#666);font-weight:500;margin:0 0 .4rem}
+.search-tags p{display:flex;flex-wrap:wrap;gap:.35rem .5rem;margin:0}
+.search-tags .tag{font-size:.85rem;color:var(--muted,#666)}

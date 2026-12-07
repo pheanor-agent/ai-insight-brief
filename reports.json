@@ -6,15 +6,15 @@
     "timezone": "Asia/Seoul",
     "updated": null,
     "topics": [
-      "Cloudflare, 양자내성 암호 전환 시한을 2년 앞당겼다. 남은 것은 인증서였다",
-      "OpenAI가 정렬 측정 방법을 공개했다, 단일 지표로는 정렬을 신뢰할 수 없다는 입장이 먼저다",
-      "러거스 연구진이 ChatGPT 대화 390만 건을 뜯어봤다, 근거를 요구한 대화는 0.22%였다",
-      "성균관대 연구팀이 도면과 매뉴얼만으로 로봇 디지털 트윈을 만들었다, 4개 제조사 로봇에서 통했다"
+      "클라우드플레어, 양자내성 시한 2년 당기지만 인증서는 아직",
+      "OpenAI, 안전 점수 하나로는 정렬 못 믿는다 인정",
+      "ChatGPT 정치·법 답변에 반박한 사용자 1.6%뿐…러트거스 분석",
+      "성균관대, 도면·매뉴얼만으로 로봇 디지털 트윈 자동 생성"
     ],
     "explainers": [
       {
         "url": "blogs/2026-12-07-cloudflare-quantum-leap.html",
-        "title": "Cloudflare, 양자내성 암호 전환 시한을 2년 앞당겼다. 남은 것은 인증서였다",
+        "title": "클라우드플레어, 양자내성 시한 2년 당기지만 인증서는 아직",
         "writer": "윤서진",
         "author_url": "editorial-room.html#seojin",
         "fictional_writer": true,
@@ -28,7 +28,7 @@
       },
       {
         "url": "blogs/2026-12-07-openai-alignment-measurement.html",
-        "title": "OpenAI가 정렬 측정 방법을 공개했다, 단일 지표로는 정렬을 신뢰할 수 없다는 입장이 먼저다",
+        "title": "OpenAI, 안전 점수 하나로는 정렬 못 믿는다 인정",
         "writer": "정도윤",
         "author_url": "editorial-room.html#doyun",
         "fictional_writer": true,
@@ -42,7 +42,7 @@
       },
       {
         "url": "blogs/2026-12-07-rutgers-state-of-the-prompt.html",
-        "title": "러거스 연구진이 ChatGPT 대화 390만 건을 뜯어봤다, 근거를 요구한 대화는 0.22%였다",
+        "title": "ChatGPT 정치·법 답변에 반박한 사용자 1.6%뿐…러트거스 분석",
         "writer": "한유리",
         "author_url": "editorial-room.html#yuri",
         "fictional_writer": true,
@@ -56,7 +56,7 @@
       },
       {
         "url": "blogs/2026-12-07-doc2dt-digital-twin.html",
-        "title": "성균관대 연구팀이 도면과 매뉴얼만으로 로봇 디지털 트윈을 만들었다, 4개 제조사 로봇에서 통했다",
+        "title": "성균관대, 도면·매뉴얼만으로 로봇 디지털 트윈 자동 생성",
         "writer": "정도윤",
         "author_url": "editorial-room.html#doyun",
         "fictional_writer": true,
@@ -78,15 +78,15 @@
     "timezone": "Asia/Seoul",
     "updated": null,
     "topics": [
-      "DoorDash 침해 사건 공개, 비밀번호와 결제카드는 나가지 않았다",
-      "OpenAI가 4차원 푸앵카레 반증 원고를 공개했다, 12월 5일까지 이름 밝힌 위상수학자 평가는 없다",
-      "SGLang 1.0 공개, 16GB GPU와 62GB RAM으로 167GB 모델을 돌린다",
-      "MAI-Transcribe-2.5, 음성 1시간을 6초 미만으로 0.10달러에 처리하다"
+      "도어대시, 해킹 통지문에 'AI 도구 사용' 직접 명시했다",
+      "오픈AI, 4차원 푸앵카레 반증 원고 736편 심사 없이 공개",
+      "SGLang 1.0, 소비자용 16GB GPU로 167GB 모델을 돌린다",
+      "마이크로소프트 음성 인식, 1시간 분량 0.10달러에 6초 미만"
     ],
     "explainers": [
       {
         "url": "blogs/2026-12-06-doordash-ai-tools-breach.html",
-        "title": "DoorDash 침해 사건 공개, 비밀번호와 결제카드는 나가지 않았다",
+        "title": "도어대시, 해킹 통지문에 'AI 도구 사용' 직접 명시했다",
         "writer": "윤서진",
         "author_url": "editorial-room.html#seojin",
         "fictional_writer": true,
@@ -99,7 +99,7 @@
       },
       {
         "url": "blogs/2026-12-06-openai-poincare-claim.html",
-        "title": "OpenAI가 4차원 푸앵카레 반증 원고를 공개했다, 12월 5일까지 이름 밝힌 위상수학자 평가는 없다",
+        "title": "오픈AI, 4차원 푸앵카레 반증 원고 736편 심사 없이 공개",
         "writer": "윤서진",
         "author_url": "editorial-room.html#seojin",
         "fictional_writer": true,
@@ -112,7 +112,7 @@
       },
       {
         "url": "blogs/2026-12-06-sglang-1-0-release.html",
-        "title": "SGLang 1.0 공개, 16GB GPU와 62GB RAM으로 167GB 모델을 돌린다",
+        "title": "SGLang 1.0, 소비자용 16GB GPU로 167GB 모델을 돌린다",
         "writer": "윤서진",
         "author_url": "editorial-room.html#seojin",
         "fictional_writer": true,
@@ -125,7 +125,7 @@
       },
       {
         "url": "blogs/2026-12-06-mai-transcribe-2-5.html",
-        "title": "MAI-Transcribe-2.5, 음성 1시간을 6초 미만으로 0.10달러에 처리하다",
+        "title": "마이크로소프트 음성 인식, 1시간 분량 0.10달러에 6초 미만",
         "writer": "한유리",
         "author_url": "editorial-room.html#yuri",
         "fictional_writer": true,
@@ -145,14 +145,14 @@
     "timezone": "Asia/Seoul",
     "updated": null,
     "topics": [
-      "AWS Greenlight 발표, 에이전트는 자기 규칙이 뭔지 못 본다",
-      "알리바바 Qwen4 첫 공개 모델, 35B 중 켜지는 것은 3B다",
-      "버킹엄궁에 모인 AI 대표들, 공개한 것은 법이 아니라 원칙 10개였다"
+      "AWS 그린라이트, 에이전트 통제를 프롬프트 밖으로 옮겼다",
+      "알리바바 Qwen4 첫 공개 모델, 적은 계산으로 100만 토큰 문맥",
+      "찰스 3세가 부른 AI 기업들, 10원칙 냈지만 구속력은 없다"
     ],
     "explainers": [
       {
         "url": "blogs/2026-12-05-aws-greenlight-agents.html",
-        "title": "AWS Greenlight 발표, 에이전트는 자기 규칙이 뭔지 못 본다",
+        "title": "AWS 그린라이트, 에이전트 통제를 프롬프트 밖으로 옮겼다",
         "writer": "한유리",
         "author_url": "editorial-room.html#yuri",
         "fictional_writer": true,
@@ -166,7 +166,7 @@
       },
       {
         "url": "blogs/2026-12-05-qwen4-35b-open-weights.html",
-        "title": "알리바바 Qwen4 첫 공개 모델, 35B 중 켜지는 것은 3B다",
+        "title": "알리바바 Qwen4 첫 공개 모델, 적은 계산으로 100만 토큰 문맥",
         "writer": "한유리",
         "author_url": "editorial-room.html#yuri",
         "fictional_writer": true,
@@ -180,7 +180,7 @@
       },
       {
         "url": "blogs/2026-12-05-ditchley-ai-principles.html",
-        "title": "버킹엄궁에 모인 AI 대표들, 공개한 것은 법이 아니라 원칙 10개였다",
+        "title": "찰스 3세가 부른 AI 기업들, 10원칙 냈지만 구속력은 없다",
         "writer": "한유리",
         "author_url": "editorial-room.html#yuri",
         "fictional_writer": true,
@@ -201,16 +201,16 @@
     "timezone": "Asia/Seoul",
     "updated": null,
     "topics": [
-      "Perplexity를 공격한 AI 에이전트, 결국 자기 서버에서 들통났다",
-      "아마존 Ergo 공개, 상용 무료까지 열었는데 파라미터 수는 비워 둔 채",
-      "시뮬레이션에서 키운 Ai2 DR Tulu 2, 검색 API 비용은 어떻게 17.52달러가 됐을까?",
-      "메르세데스-벤즈 차에 메타 AI 글래스가 들어온다, 통화 소리를 스피커에서 귀로 옮긴다",
-      "FBI가 Countershift를 내놓았다, Artex형 공격은 표적 설정부터 권한 획득까지 3시간 미만"
+      "퍼플렉시티, AI 공격을 AI 방어로 막은 과정 공개",
+      "아마존 에르고, 무료 상용 허용했는데 크기는 안 알려줬다",
+      "Ai2, 연구 에이전트 학습비 4,548달러를 17달러대로 낮췄다",
+      "벤츠, 메타 AI 글래스를 차 오디오에 처음 직접 얹는다",
+      "FBI, 공격용 AI 에이전트 확산에 6개 영역 방어 캠페인"
     ],
     "explainers": [
       {
         "url": "blogs/2026-12-04-perplexity-autonomous-defense.html",
-        "title": "Perplexity를 공격한 AI 에이전트, 결국 자기 서버에서 들통났다",
+        "title": "퍼플렉시티, AI 공격을 AI 방어로 막은 과정 공개",
         "writer": "윤서진",
         "author_url": "editorial-room.html#seojin",
         "fictional_writer": true,
@@ -224,7 +224,7 @@
       },
       {
         "url": "blogs/2026-12-04-amazon-ergo-open-weights.html",
-        "title": "아마존 Ergo 공개, 상용 무료까지 열었는데 파라미터 수는 비워 둔 채",
+        "title": "아마존 에르고, 무료 상용 허용했는데 크기는 안 알려줬다",
         "writer": "윤서진",
         "author_url": "editorial-room.html#seojin",
         "fictional_writer": true,
@@ -238,7 +238,7 @@
       },
       {
         "url": "blogs/2026-12-04-ai2-dr-tulu2-sim-training.html",
-        "title": "시뮬레이션에서 키운 Ai2 DR Tulu 2, 검색 API 비용은 어떻게 17.52달러가 됐을까?",
+        "title": "Ai2, 연구 에이전트 학습비 4,548달러를 17달러대로 낮췄다",
         "writer": "윤서진",
         "author_url": "editorial-room.html#seojin",
         "fictional_writer": true,
@@ -252,7 +252,7 @@
       },
       {
         "url": "blogs/2026-12-04-mercedes-meta-glasses-audio.html",
-        "title": "메르세데스-벤즈 차에 메타 AI 글래스가 들어온다, 통화 소리를 스피커에서 귀로 옮긴다",
+        "title": "벤츠, 메타 AI 글래스를 차 오디오에 처음 직접 얹는다",
         "writer": "윤서진",
         "author_url": "editorial-room.html#seojin",
         "fictional_writer": true,
@@ -266,7 +266,7 @@
       },
       {
         "url": "blogs/2026-12-04-fbi-countershift-campaign.html",
-        "title": "FBI가 Countershift를 내놓았다, Artex형 공격은 표적 설정부터 권한 획득까지 3시간 미만",
+        "title": "FBI, 공격용 AI 에이전트 확산에 6개 영역 방어 캠페인",
         "writer": "윤서진",
         "author_url": "editorial-room.html#seojin",
         "fictional_writer": true,
@@ -288,16 +288,16 @@
     "timezone": "Asia/Seoul",
     "updated": null,
     "topics": [
-      "중국 교육부가 AI 문해력을 전국 평가에 넣었다, 문제를 내는 사람은 뭘 바꿔야 할까",
-      "미스트랄이 1.24B 검색 모델을 Apache 2.0으로 풀었다, 이미지·영상·텍스트가 한 벡터 공간에 담긴다",
-      "Amodei가 다음 모델을 6주 미루면서 100명 이상의 연구원을 다른 곳으로 보냈다, 그 자리는 누가 지킬까",
-      "시리 AI 답변에 AP·BBC·조선일보 뉴스가 들어갔다, EU에서는 빠져 있다",
-      "모큘원과 구글이 한 달간 실험 사이클을 AI에 맡겼다, 96번 돌려 성공은 37번이었다"
+      "중국 교육부, 전국 평가에 AI 문해력 넣고 시험은 말라",
+      "미스트랄, 사진·영상·글을 한 번에 찾는 오픈 검색 모델 공개",
+      "앤스로픽, 차기 모델 6주 미루고 연구원 100명 이상 안전 업무로",
+      "애플, AP·BBC와 계약해 Siri AI 답변에 뉴스를 실었다",
+      "구글·몰레큘원 AI, 화학 연구 한 사이클을 실험까지 직접 돌렸다"
     ],
     "explainers": [
       {
         "url": "blogs/2026-12-01-china-ai-literacy.html",
-        "title": "중국 교육부가 AI 문해력을 전국 평가에 넣었다, 문제를 내는 사람은 뭘 바꿔야 할까",
+        "title": "중국 교육부, 전국 평가에 AI 문해력 넣고 시험은 말라",
         "writer": "윤서진",
         "author_url": "editorial-room.html#seojin",
         "fictional_writer": true,
@@ -311,7 +311,7 @@
       },
       {
         "url": "blogs/2026-12-01-clipstral-open-embedding.html",
-        "title": "미스트랄이 1.24B 검색 모델을 Apache 2.0으로 풀었다, 이미지·영상·텍스트가 한 벡터 공간에 담긴다",
+        "title": "미스트랄, 사진·영상·글을 한 번에 찾는 오픈 검색 모델 공개",
         "writer": "한유리",
         "author_url": "editorial-room.html#yuri",
         "fictional_writer": true,
@@ -325,7 +325,7 @@
       },
       {
         "url": "blogs/2026-12-01-amodei-frontier-delay.html",
-        "title": "Amodei가 다음 모델을 6주 미루면서 100명 이상의 연구원을 다른 곳으로 보냈다, 그 자리는 누가 지킬까",
+        "title": "앤스로픽, 차기 모델 6주 미루고 연구원 100명 이상 안전 업무로",
         "writer": "윤서진",
         "author_url": "editorial-room.html#seojin",
         "fictional_writer": true,
@@ -339,7 +339,7 @@
       },
       {
         "url": "blogs/2026-12-01-apple-siri-news.html",
-        "title": "시리 AI 답변에 AP·BBC·조선일보 뉴스가 들어갔다, EU에서는 빠져 있다",
+        "title": "애플, AP·BBC와 계약해 Siri AI 답변에 뉴스를 실었다",
         "writer": "한유리",
         "author_url": "editorial-room.html#yuri",
         "fictional_writer": true,
@@ -353,7 +353,7 @@
       },
       {
         "url": "blogs/2026-12-01-molecule-one-chemistry.html",
-        "title": "모큘원과 구글이 한 달간 실험 사이클을 AI에 맡겼다, 96번 돌려 성공은 37번이었다",
+        "title": "구글·몰레큘원 AI, 화학 연구 한 사이클을 실험까지 직접 돌렸다",
         "writer": "정도윤",
         "author_url": "editorial-room.html#doyun",
         "fictional_writer": true,
