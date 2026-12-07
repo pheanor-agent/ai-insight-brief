@@ -15,28 +15,28 @@
 <description>12월 5일 OpenAI와 Anthropic은 공동 성명을 내고, 미공개 모델 테스트 중 인터넷 암호학의 일부 약점을 각자 발견해 미국 정부에 보고했다고 밝혔습니다. 성명에 따르면 약점은 암호학의 기반 수학에 있고 예전부터 존재했으며, NIST 포스트양자 표준에는 영향이 없고 공중에 즉각적 위협도 아닙니다. 다만 약점의 구체 내용은 공개되지 않았습니다.…</description>
 </item>
 <item>
-<title>OpenAI·Anthropic이 인터넷 암호의 약점을 보고했다, 양사의 이행 시간표는 2027년 상반기로 당겨졌다</title>
+<title>OpenAI·Anthropic, 모델 시험 중 인터넷 암호 약점 찾았다</title>
 <link>https://insight.pheanor.com/blogs/2026-12-08-ai-labs-crypto-oversight.html</link>
 <guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-08-ai-labs-crypto-oversight.html</guid>
 <pubDate>Tue, 08 Dec 2026 06:00:00 +0900</pubDate>
-<description>12월 5일, OpenAI와 Anthropic은 공동 성명을 내고 미공개 모델을 테스트하던 중 인터넷 암호학의 일부 약점을 각자 발견해 미국 정부에 보고했다고 밝혔습니다. 양사는 자체 시스템의 마이그레이션 계획을 수년 후에서 2027년 상반기로 앞당겼고, 핵심 시스템은 그보다 더 이르게 옮기겠다고 했습니다.</description>
+<description>OpenAI와 Anthropic이 미공개 모델을 테스트하던 중 인터넷 암호학의 일부 약점을 각자 발견해 미국 정부에 보고했다고 12월 5일 공동 성명에서 밝혔습니다. 양사는 자체 시스템의 마이그레이션 계획을 수년 후에서 2027년 상반기로 앞당겼고, 핵심 시스템은 그보다 더 이르게 옮기겠다고 했습니다.</description>
 </item>
 <item>
-<title>Cohere Transcribe 2, 가중치를 풀어놓으니 영어 WER 4.39%가 나왔다</title>
+<title>Cohere, “Whisper보다 오류 적다”는 음성인식 모델 공개</title>
 <link>https://insight.pheanor.com/blogs/2026-12-08-cohere-transcribe2-open-asr.html</link>
 <guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-08-cohere-transcribe2-open-asr.html</guid>
 <pubDate>Tue, 08 Dec 2026 06:00:00 +0900</pubDate>
-<description>영어 7개 데이터셋 평균 WER 4.39%. Cohere가 12월 7일 블로그에서 음성인식 모델 Transcribe 2(2B)와 Transcribe 2 Nano(450M)를 공개했고, Apache 2.0 라이선스로 가중치를 Hugging Face(CohereLabs)에 올렸습니다.</description>
+<description>Cohere가 12월 7일 블로그에서 음성인식 모델 Transcribe 2(2B)와 Transcribe 2 Nano(450M)를 공개하고, Apache 2.0 라이선스로 가중치를 Hugging Face(CohereLabs)에 올렸습니다. 영어 7개 데이터셋 평균 단어 오류율(WER)은 4.39%로, Cohere는 Whisper large-v3보다 3.45…</description>
 </item>
 <item>
-<title>Mistral Crashtral 발표, 가중치 공개는 2027년 1월으로 예정됐다</title>
+<title>언어 모델 회사 Mistral, 차량 충돌 예측하는 물리 모델 발표</title>
 <link>https://insight.pheanor.com/blogs/2026-12-08-mistral-crashtral-physics-foundation.html</link>
 <guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-08-mistral-crashtral-physics-foundation.html</guid>
 <pubDate>Tue, 08 Dec 2026 06:00:00 +0900</pubDate>
 <description>Mistral이 차량 충돌 시뮬레이션용 첫 물리 파운데이션 모델이라고 소개한 Crashtral을 발표했습니다. 전면 충돌 시 차량 구조의 변형을 초 단위로 예측하고 차량 간 충돌 물리로 일반화한다는 것이 Mistral의 주장입니다. 기술 근거 논문은 arXiv 2612.04257로 12월 2일 제출됐고, 제목과 저자까지는 확인됐습니다.</description>
 </item>
 <item>
-<title>PokéWorld, 포켓몬 에메랄드 31분 플레이를 엔진 없이 생성했다 — 공개 모델 홀드아웃 통과율 95.2%</title>
+<title>서울대 연구팀 AI, 엔진 없이 포켓몬 첫 배지까지 31분 영상 생성</title>
 <link>https://insight.pheanor.com/blogs/2026-12-08-pokeworld-open-weights-worldmodel.html</link>
 <guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-08-pokeworld-open-weights-worldmodel.html</guid>
 <pubDate>Tue, 08 Dec 2026 06:00:00 +0900</pubDate>
