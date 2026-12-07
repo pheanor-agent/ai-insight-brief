@@ -258,6 +258,11 @@
           "url": "blogs/2026-12-01-amodei-frontier-delay.html",
           "relation": "follow_up",
           "reason": "앞 글(일본 AI 법제 페널티 논의)이 정부 차원의 규제·제재를 다뤘다면, 이 글은 개발 기업이 스스로 속도를 늦추는 실험과 입법 제안을 같은 '약속 vs 이행 수단' 질문의 다음 노드로 연결한다. 자발 조치의 검증 가능성은 에세이 원문·후속 공개에 달려 있어 아직 모름이다."
+        },
+        {
+          "url": "blogs/2026-12-08-ai-labs-crypto-oversight.html",
+          "relation": "comparison",
+          "reason": "2026-12-01 자발적 속도 조절 약속(Amodei)과 비교해, 12/5 성명은 랩이 정부와 공개 시점을 정하고 정부 감독을 전제하는 사례다."
         }
       ]
     },

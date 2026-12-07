@@ -1,5 +1,76 @@
 [
   {
+    "date": "2026-12-08",
+    "url": "2026-12-08-daily.html",
+    "title": "2026년 12월 8일 AI 인사이트",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "OpenAI·Anthropic이 인터넷 암호의 약점을 보고했다, 양사의 이행 시간표는 2027년 상반기로 당겨졌다",
+      "Cohere Transcribe 2, 가중치를 풀어놓으니 영어 WER 4.39%가 나왔다",
+      "Mistral Crashtral 발표, 가중치 공개는 2027년 1월으로 예정됐다",
+      "PokéWorld, 포켓몬 에메랄드 31분 플레이를 엔진 없이 생성했다 — 공개 모델 홀드아웃 통과율 95.2%"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-08-ai-labs-crypto-oversight.html",
+        "title": "OpenAI·Anthropic이 인터넷 암호의 약점을 보고했다, 양사의 이행 시간표는 2027년 상반기로 당겨졌다",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+        "source_label": "OpenAI·Anthropic 공동 성명",
+        "source_published_at": "2026-12-05",
+        "content_kind": "follow_up",
+        "visual": "c-security",
+        "cover_key": "c-security",
+        "interest_group": "society-world"
+      },
+      {
+        "url": "blogs/2026-12-08-cohere-transcribe2-open-asr.html",
+        "title": "Cohere Transcribe 2, 가중치를 풀어놓으니 영어 WER 4.39%가 나왔다",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://cohere.com/blog/transcribe-2",
+        "source_label": "Cohere 블로그",
+        "source_published_at": "2026-12-07",
+        "content_kind": "news",
+        "visual": "c-interface",
+        "cover_key": "c-interface",
+        "interest_group": "people-ai"
+      },
+      {
+        "url": "blogs/2026-12-08-mistral-crashtral-physics-foundation.html",
+        "title": "Mistral Crashtral 발표, 가중치 공개는 2027년 1월으로 예정됐다",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://mistral.ai/news/mistral-crash-dynamics/",
+        "source_label": "Mistral AI 발표",
+        "source_published_at": "2026-12-07",
+        "content_kind": "news",
+        "visual": "c-simulation",
+        "cover_key": "c-simulation",
+        "interest_group": "society-world"
+      },
+      {
+        "url": "blogs/2026-12-08-pokeworld-open-weights-worldmodel.html",
+        "title": "PokéWorld, 포켓몬 에메랄드 31분 플레이를 엔진 없이 생성했다 — 공개 모델 홀드아웃 통과율 95.2%",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://huggingface.co/sisyphm/pokeworld",
+        "source_label": "Hugging Face 저장소",
+        "source_published_at": "2026-12-07",
+        "content_kind": "news",
+        "visual": "c-creative",
+        "cover_key": "c-creative",
+        "interest_group": "society-world"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "url": "2026-12-07-daily.html",
     "title": "2026년 12월 7일 AI 인사이트",
