@@ -208,6 +208,11 @@
           "url": "blogs/2026-12-04-amazon-ergo-open-weights.html",
           "relation": "comparison",
           "reason": "벤치마크 표에서 자체 실행과 독립 리더보드(†) 표기를 구별해 읽게 하는 발표 — 실제로 시험한 범위 확인 질문과 연결"
+        },
+        {
+          "url": "blogs/2026-12-09-frontierexperiment-benchmark.html",
+          "relation": "comparison",
+          "reason": "앞 글인 Ergo 모델 카드의 자기 한계 명시와 나란히 읽으면, '발표가 실제로 시험한 범위'를 확인하는 두 방식(자기 명시 vs 제3자 실측 벤치마크)이 대조됩니다."
         }
       ]
     },

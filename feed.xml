@@ -6,7 +6,49 @@
 <atom:link href="https://insight.pheanor.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설</description>
 <language>ko</language>
-<lastBuildDate>Tue, 08 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>2026년 12월 9일 AI 인사이트</title>
+<link>https://insight.pheanor.com/2026-12-09-daily.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/2026-12-09-daily.html</guid>
+<pubDate>Wed, 09 Dec 2026 06:00:00 +0900</pubDate>
+<description>소식 · 원문 2026년 12월 · 해설 본문 예상 읽기 약 5분</description>
+</item>
+<item>
+<title>마이크로소프트가 규제를 요청한다, 다섯 단계는 누구를 묶나</title>
+<link>https://insight.pheanor.com/blogs/2026-12-09-microsoft-ai-safety-whitepaper.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-09-microsoft-ai-safety-whitepaper.html</guid>
+<pubDate>Wed, 09 Dec 2026 06:00:00 +0900</pubDate>
+<description>마이크로소프트가 12월 8일 공식 블로그에 "AI safety can't wait"라는 제목의 글과 백서를 내놓고, 미 의회에 2027년 상반기까지 초당적 종합 AI 안전 입법을 요청했습니다. 규제 대상으로 지목돼 온 프론티어 연구소 소속 기업이 규제 제정을 공개적으로 청한 일이고, 워싱턴 DC 컨퍼런스까지 동반했다는 점에서 청원의 무게를 늘리려는 형태입…</description>
+</item>
+<item>
+<title>실험 통과 28%의 AI 에이전트, 점수를 매긴 것도 AI였다</title>
+<link>https://insight.pheanor.com/blogs/2026-12-09-frontierexperiment-benchmark.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-09-frontierexperiment-benchmark.html</guid>
+<pubDate>Wed, 09 Dec 2026 06:00:00 +0900</pubDate>
+<description>AI 에이전트가 실험실 일을 어디까지 해내는지 재었을 때 가장 높은 평균 통과율은 28%였고, 그 점수를 매긴 것 역시 AI였습니다. 딥 프린시플이 공개한 FrontierExperiment 벤치마크의 결과인데, 채점 주체를 먼저 말한 까닭은 이 글에 나오는 모든 점수가 'AI 보조 채점'이라는 하나의 체계를 통과한 값이기 때문입니다. 이 체계가 사람의 눈…</description>
+</item>
+<item>
+<title>메타 뮤즈 EU 출시, 에이전트 데이터는 광고 학습 밖</title>
+<link>https://insight.pheanor.com/blogs/2026-12-09-meta-muse-eu-launch.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-09-meta-muse-eu-launch.html</guid>
+<pubDate>Wed, 09 Dec 2026 06:00:00 +0900</pubDate>
+<description>메타가 12월 7일 개인 AI 에이전트 '뮤즈(Muse)'를 EU에 출시했습니다. 영국 출시 2주 뒤입니다. 메일·캘린더 같은 계정 권한을 갖고 이용자를 대신해 움직이는 개인 에이전트가 규제가 엄격한 시장에 들어왔고, 출시 설명에는 데이터 분리 조항이 명시돼 있습니다.</description>
+</item>
+<item>
+<title>오픈AI 반증, 커널 3개 통과에 사람 검토는 남았다</title>
+<link>https://insight.pheanor.com/blogs/2026-12-09-gcy-poincare-audit.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-09-gcy-poincare-audit.html</guid>
+<pubDate>Wed, 09 Dec 2026 06:00:00 +0900</pubDate>
+<description>오픈AI가 12월 4–5일 6편의 논문과 Lean 형식화로 내놓은 매끈한 4차원 푸앵카레 반증의 감사 기록을 독립 검증 단체 GCY(Go Check Yourself)가 갱신해, 형식 명제가 3개 독립 커널 체커의 재검증을 통과했다고 밝혔습니다. 인간 수학자 검토는 여전히 OPEN으로 남아 있습니다. 12/6 보도에서 '심사 없이 공개된 원고'였던 묶음이…</description>
+</item>
+<item>
+<title>에이전트 맥락 이동 공약 4개사, 대화 이력과 기억은 목록 밖</title>
+<link>https://insight.pheanor.com/blogs/2026-12-09-interoperable-context-letter.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-09-interoperable-context-letter.html</guid>
+<pubDate>Wed, 09 Dec 2026 06:00:00 +0900</pubDate>
+<description>에이전트를 다른 도구로 바꿀 때 업무 맥락까지 함께 가져가자는 공동 서한이 4개사 서명으로 나왔습니다. 지식·스킬·문서·아티팩트를 공통 형식과 프로토콜로 주고받게 하겠다는 '상호운용 가능한 컨텍스트' 확대 공약입니다. 서한에는 게재일이 적혀 있지 않습니다. 시점을 잡는 보조 근거는 The Verge의 12월 7일 보도입니다.</description>
+</item>
 <item>
 <title>2026년 12월 8일 AI 인사이트</title>
 <link>https://insight.pheanor.com/2026-12-08-daily.html</link>
@@ -174,48 +216,6 @@
 <guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-04-mercedes-meta-glasses-audio.html</guid>
 <pubDate>Fri, 04 Dec 2026 06:00:00 +0900</pubDate>
 <description>메타의 AI 글래스를 쓰는 운전자는 내비게이션 안내나 개인 통화 음성을 차량 스피커 대신 글래스로 받을 수 있게 됩니다. Mercedes-Benz가 Meta와 함께 차량과 운전자의 AI 글래스 사이에서 오디오를 주고받는 협업을 발표했고, 2027년 초부터 MB.OS 기반 차종에 적용될 예정입니다. 회사에 따르면 메타 AI 글래스를 차량에 직접 통합하는 자…</description>
-</item>
-<item>
-<title>FBI, 공격용 AI 에이전트 확산에 6개 영역 방어 캠페인</title>
-<link>https://insight.pheanor.com/blogs/2026-12-04-fbi-countershift-campaign.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-04-fbi-countershift-campaign.html</guid>
-<pubDate>Fri, 04 Dec 2026 06:00:00 +0900</pubDate>
-<description>FBI가 공격용 오픈소스 에이전틱 프레임워크(AOF)의 확산에 맞서 90일간 6개 위험 영역별 방어 조치를 안내하는 국가 방어 캠페인 'Countershift'를 시작했습니다. FBI가 11월 경고에서 밝힌 "표적 설정부터 권한 획득까지 3시간 미만"이라는 공격 속도에 대한 제도적 응답으로 볼 여지가 있습니다. CISA의 분석에 따르면 AOF는 공격 기법…</description>
-</item>
-<item>
-<title>2026년 12월 1일 AI 브리프</title>
-<link>https://insight.pheanor.com/2026-12-01-daily.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/2026-12-01-daily.html</guid>
-<pubDate>Tue, 01 Dec 2026 06:00:00 +0900</pubDate>
-<description>11월 30일, 중국 교육부가 학생의 AI 문해력을 전국 교육 품질 평가와 학생 평가 체계에 포함하는 프레임워크를 발표했다고 신화사가 보도했다. 프레임워크는 AI 문해력을 가치·지식·기술·사고 네 차원 지표로 나누고, 초등은 직접 해보는 경험, 중등은 인간-AI 협업, 고등은 복잡한 과제에서의 혁신적 실천을 단계별 목표로 정한다. 교육부 기초교육국 관계자…</description>
-</item>
-<item>
-<title>중국 교육부, 전국 평가에 AI 문해력 넣고 시험은 말라</title>
-<link>https://insight.pheanor.com/blogs/2026-12-01-china-ai-literacy.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-01-china-ai-literacy.html</guid>
-<pubDate>Tue, 01 Dec 2026 06:00:00 +0900</pubDate>
-<description>중국 교육부가 학생의 AI 문해력을 전국 교육 품질 평가와 학생 평가 체계에 포함하는 프레임워크를 발표하면서, 동시에 이를 시험 중심의 새 부담으로 만들지 말라고 경고했습니다. 국가 단위 평가에 역량을 올리는 일과 시험 과목화하는 일을 분리하려는 발표라는 점에서, AI 문해력이 교과 밖의 선택 역량이 아니라 전국 단위 평가의 대상이 되는 방향을 보여줍니다…</description>
-</item>
-<item>
-<title>미스트랄, 사진·영상·글을 한 번에 찾는 오픈 검색 모델 공개</title>
-<link>https://insight.pheanor.com/blogs/2026-12-01-clipstral-open-embedding.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-01-clipstral-open-embedding.html</guid>
-<pubDate>Tue, 01 Dec 2026 06:00:00 +0900</pubDate>
-<description>미스트랄이 이미지·영상·다국어 텍스트를 하나의 임베딩 공간에 넣는 오픈웨이트 모델 Mistral-Multimodal-Embed-1B를 공개했습니다. 이 모델은 글자나 그림을 만들어내는 생성형 모델이 아니라, 검색과 임베딩을 위한 인코더라는 점에서 개발자의 검색 인프라에 바로 쓸 수 있는 성격이 다릅니다. 가중치와 추론 코드는 Apache 2.0 라이선스로…</description>
-</item>
-<item>
-<title>앤스로픽, 차기 모델 6주 미루고 연구원 100명 이상 안전 업무로</title>
-<link>https://insight.pheanor.com/blogs/2026-12-01-amodei-frontier-delay.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-01-amodei-frontier-delay.html</guid>
-<pubDate>Tue, 01 Dec 2026 06:00:00 +0900</pubDate>
-<description>앤스로픽의 다음 프론티어 모델 출시가 늦어집니다. 회사는 다음 모델의 사전학습을 11월에서 1월로 최소 6주 미루기로 했고, 강화학습·사전학습·추론을 맡던 프론티어 팀의 기술 직원 100명 이상을 정렬·보안·감시·세이프가드 프로젝트로 옮겼습니다. 안전 작업이 부진할 경우 이 지연이 더 길어질 수 있다고 밝혔습니다. 이 결정은 CEO 다리오 아모데이가 20…</description>
-</item>
-<item>
-<title>애플, AP·BBC와 계약해 Siri AI 답변에 뉴스를 실었다</title>
-<link>https://insight.pheanor.com/blogs/2026-12-01-apple-siri-news.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-01-apple-siri-news.html</guid>
-<pubDate>Tue, 01 Dec 2026 06:00:00 +0900</pubDate>
-<description>애플이 AP, BBC, 워싱턴포스트, 조선일보 등 여러 뉴스 매체와 상업 계약을 맺고, 그 보도를 Siri AI 답변에 통합한다고 밝혔습니다. AI가 세계 지식에 답할 때 매체의 기사를 재료로 쓰되, 계약과 출처 링크를 전제로 한다는 점에서 뉴스를 무단 긁어 쓰던 방식과 다른 길을 공식화한 셈입니다. 발표는 2026년 11월 30일 자사 뉴스룸을 통해 나…</description>
 </item>
 </channel>
 </rss>

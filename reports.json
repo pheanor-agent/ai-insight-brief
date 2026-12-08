@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-09",
+    "url": "2026-12-09-daily.html",
+    "title": "2026년 12월 9일 AI 인사이트",
+    "status": "publication_candidate_not_published",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "마이크로소프트가 규제를 요청한다, 다섯 단계는 누구를 묶나",
+      "실험 통과 28%의 AI 에이전트, 점수를 매긴 것도 AI였다",
+      "메타 뮤즈 EU 출시, 에이전트 데이터는 광고 학습 밖",
+      "오픈AI 반증, 커널 3개 통과에 사람 검토는 남았다",
+      "에이전트 맥락 이동 공약 4개사, 대화 이력과 기억은 목록 밖"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-09-microsoft-ai-safety-whitepaper.html",
+        "title": "마이크로소프트가 규제를 요청한다, 다섯 단계는 누구를 묶나",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+        "source_label": "Microsoft 공식 블로그",
+        "source_published_at": "2026-12-08",
+        "content_kind": "news",
+        "visual": "c-oversight",
+        "cover_key": "c-oversight",
+        "interest_group": "society-world"
+      },
+      {
+        "url": "blogs/2026-12-09-frontierexperiment-benchmark.html",
+        "title": "실험 통과 28%의 AI 에이전트, 점수를 매긴 것도 AI였다",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://blog.deepprinciple.com/introducing-frontierexperiment/",
+        "source_label": "Deep Principle 연구 블로그",
+        "source_published_at": "2026-12-07",
+        "content_kind": "news",
+        "visual": "c-agent-tools",
+        "cover_key": "c-agent-tools",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-09-meta-muse-eu-launch.html",
+        "title": "메타 뮤즈 EU 출시, 에이전트 데이터는 광고 학습 밖",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+        "source_label": "Meta 뉴룸",
+        "source_published_at": "2026-12-07",
+        "content_kind": "news",
+        "visual": "c-conversation",
+        "cover_key": "c-conversation",
+        "interest_group": "people-ai"
+      },
+      {
+        "url": "blogs/2026-12-09-gcy-poincare-audit.html",
+        "title": "오픈AI 반증, 커널 3개 통과에 사람 검토는 남았다",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://gocheckyourself.org/open-problems/poincare/gcy-audit/",
+        "source_label": "Go Check Yourself 감사 기록",
+        "source_published_at": "2026-12-06",
+        "content_kind": "follow_up",
+        "visual": "c-knowledge",
+        "cover_key": "c-knowledge",
+        "interest_group": "society-world"
+      },
+      {
+        "url": "blogs/2026-12-09-interoperable-context-letter.html",
+        "title": "에이전트 맥락 이동 공약 4개사, 대화 이력과 기억은 목록 밖",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://interoperable-context.org/letter",
+        "source_label": "Interoperable Context 공동 서한",
+        "content_kind": "news",
+        "visual": "c-interface",
+        "cover_key": "c-interface",
+        "interest_group": "agents-execution"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "url": "2026-12-08-daily.html",
     "title": "2026년 12월 8일 AI 인사이트",
