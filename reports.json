@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-10",
+    "url": "2026-12-10-daily.html",
+    "title": "2026년 12월 10일 AI 인사이트",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "Anthropic, 암호 깨기 금지를 사용정책 장치로 만들다",
+      "FBI, ARTEX 공격 흔적 102개 IP 목록을 공개하다",
+      "구글 Nano Banana 3, 이미지 편집에 레이어를 넣다",
+      "fal의 HappyWan, 영상 45초를 한 번에 만들다",
+      "CIA가 AI 기업에 기밀을 나눠준다, 성명은 아직 없다"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-10-anthropic-crypto-safeguards.html",
+        "title": "Anthropic, 암호 깨기 금지를 사용정책 장치로 만들다",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+        "source_label": "Claude changelog (Anthropic)",
+        "source_published_at": "2026-12-08",
+        "content_kind": "news",
+        "visual": "c-security",
+        "cover_key": "c-security",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-10-fbi-artex-psa.html",
+        "title": "FBI, ARTEX 공격 흔적 102개 IP 목록을 공개하다",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://www.ic3.gov/PSA/2026/PSA261205",
+        "source_label": "FBI IC3 공공 권고(PSA)",
+        "source_published_at": "2026-12-05",
+        "content_kind": "news",
+        "visual": "c-oversight",
+        "cover_key": "c-oversight",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-10-nano-banana-3-layers.html",
+        "title": "구글 Nano Banana 3, 이미지 편집에 레이어를 넣다",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "source_label": "Google 공식 블로그",
+        "source_published_at": "2026-12-08",
+        "content_kind": "news",
+        "visual": "c-creative",
+        "cover_key": "c-creative",
+        "interest_group": "people-ai"
+      },
+      {
+        "url": "blogs/2026-12-10-happywan-video-45s.html",
+        "title": "fal의 HappyWan, 영상 45초를 한 번에 만들다",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://www.prnewswire.com/news-releases/fal-launches-alibabas-happywan-ai-video-model-302959545.html",
+        "source_label": "fal 보도자료 (PR Newswire)",
+        "source_published_at": "2026-12-07",
+        "content_kind": "news",
+        "visual": "c-simulation",
+        "cover_key": "c-simulation",
+        "interest_group": "people-ai"
+      },
+      {
+        "url": "blogs/2026-12-10-cia-ai-intel-sharing.html",
+        "title": "CIA가 AI 기업에 기밀을 나눠준다, 성명은 아직 없다",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+        "source_label": "The Washington Post 보도",
+        "source_published_at": "2026-12-08",
+        "content_kind": "news",
+        "visual": "c-knowledge",
+        "cover_key": "c-knowledge",
+        "interest_group": "society-world"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "url": "2026-12-09-daily.html",
     "title": "2026년 12월 9일 AI 인사이트",

@@ -268,6 +268,11 @@
           "url": "blogs/2026-12-08-ai-labs-crypto-oversight.html",
           "relation": "comparison",
           "reason": "2026-12-01 자발적 속도 조절 약속(Amodei)과 비교해, 12/5 성명은 랩이 정부와 공개 시점을 정하고 정부 감독을 전제하는 사례다."
+        },
+        {
+          "url": "blogs/2026-12-10-anthropic-crypto-safeguards.html",
+          "relation": "follow_up",
+          "reason": "앞 글인 2026-12-08-ai-labs-crypto-oversight가 12/5 공동 성명을 '약속 vs 이행 수단'으로 다뤘습니다. 12/8 changelog는 같은 약속에 판정·적용 장치가 붙은 단계라, 약속이 실제 시행으로 옮겨지는 과정을 나란히 읽을 수 있습니다."
         }
       ]
     },
