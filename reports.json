@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-12",
+    "url": "2026-12-12-daily.html",
+    "title": "2026년 12월 12일 AI 인사이트",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "Anthropic의 읽을 수 없는 토큰, 언어학자가 피진 언어로 해독했다",
+      "미 하원 의원 두 사람, 오픈소스 AI 다운로드에 등록을 요구하는 법안을 냈다",
+      "OpenAI가 GPT-6.3 Astra를 출시했다, 과제당 비용 4.40달러를 내세우다",
+      "Anthropic 경제학 논문, 2028년 말 AI가 최고 인간을 크게 앞설 확률 50% 넘는다고 추정",
+      "OpenFace가 중앙 저장소 없이 오픈웨이트 19.9TB를 보관하다"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-12-gaberil-secret-language.html",
+        "title": "Anthropic의 읽을 수 없는 토큰, 언어학자가 피진 언어로 해독했다",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://x.com/echinaceous/status/2130878499208724658",
+        "source_label": "X 게시물 (당사자 글)",
+        "source_published_at": "2026-12-11",
+        "content_kind": "news",
+        "visual": "c-oversight",
+        "cover_key": "c-oversight",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-12-trace-act-open-weights.html",
+        "title": "미 하원 의원 두 사람, 오픈소스 AI 다운로드에 등록을 요구하는 법안을 냈다",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+        "source_label": "미 하원 의원 보도자료",
+        "source_published_at": "2026-12-09",
+        "content_kind": "news",
+        "visual": "c-security",
+        "cover_key": "c-security",
+        "interest_group": "society-world"
+      },
+      {
+        "url": "blogs/2026-12-12-gpt-6-3-astra.html",
+        "title": "OpenAI가 GPT-6.3 Astra를 출시했다, 과제당 비용 4.40달러를 내세우다",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "source_label": "OpenAI 발표",
+        "source_published_at": "2026-12-11",
+        "content_kind": "news",
+        "visual": "c-agent-tools",
+        "cover_key": "c-agent-tools",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-12-ai-capabilities-acceleration.html",
+        "title": "Anthropic 경제학 논문, 2028년 말 AI가 최고 인간을 크게 앞설 확률 50% 넘는다고 추정",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+        "source_label": "Anthropic 연구 논문",
+        "source_published_at": "2026-12-10",
+        "content_kind": "background",
+        "visual": "c-learning",
+        "cover_key": "c-learning",
+        "interest_group": "people-ai"
+      },
+      {
+        "url": "blogs/2026-12-12-openface-archive.html",
+        "title": "OpenFace가 중앙 저장소 없이 오픈웨이트 19.9TB를 보관하다",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://openface.co/",
+        "source_label": "OpenFace 공식 사이트",
+        "source_published_at": "2026-12-11",
+        "content_kind": "news",
+        "visual": "c-knowledge",
+        "cover_key": "c-knowledge",
+        "interest_group": "agents-execution"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "url": "2026-12-11-daily.html",
     "title": "2026년 12월 11일 AI 인사이트",
