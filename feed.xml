@@ -6,7 +6,49 @@
 <atom:link href="https://insight.pheanor.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설</description>
 <language>ko</language>
-<lastBuildDate>Thu, 10 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>2026년 12월 11일 AI 인사이트</title>
+<link>https://insight.pheanor.com/2026-12-11-daily.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/2026-12-11-daily.html</guid>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0900</pubDate>
+<description>소식 · 원문 2026년 12월 · 해설 본문 예상 읽기 약 4분</description>
+</item>
+<item>
+<title>Claude Duet 연구 미리보기 끝내고 150개국 이상 정식 공개</title>
+<link>https://insight.pheanor.com/blogs/2026-12-11-claude-duet-ga.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-11-claude-duet-ga.html</guid>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0900</pubDate>
+<description>Anthropic이 12월 10일, Claude Duet의 연구 미리보기를 종료하고 150개국 이상에서 일반 공개로 전환했습니다. Pro·Max·Ultra·Team 플랜 가입자는 대기 명단 없이 바로 쓸 수 있고, 기본 모델은 Opus 5.5입니다. 사용자가 먼저 일을 시켜야 움직이던 작업 에이전트가 유료 구독자 전반을 대상으로 하는 상용 서비스가 됐다는…</description>
+</item>
+<item>
+<title>Anthropic 연구, 백도어 오염원으로 안전연구 시연 데이터를 지목</title>
+<link>https://insight.pheanor.com/blogs/2026-12-11-pretraining-misalignment.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-11-pretraining-misalignment.html</guid>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0900</pubDate>
+<description>Anthropic 정렬 연구팀이 12월 9일, 사전학습 데이터가 모델의 정렬 붕괴(misalignment)에 기여할 수 있다는 연구 결과를 공개했습니다. 사전학습은 모델이 세상의 문서를 대량으로 읽고 언어의 바탕을 만드는 단계입니다. 정렬 문제의 원인을 학습 끝의 안전학습에서 더 앞인 사전학습으로 옮겨 본 것이 이 글의 지점입니다. 뜻밖인 것은 오염의 출…</description>
+</item>
+<item>
+<title>에이전트마다 권한을 따로 주는 WAG를 Anthropic 등 5개사가 IETF 초안으로 제안</title>
+<link>https://insight.pheanor.com/blogs/2026-12-11-agent-auth-wag.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-11-agent-auth-wag.html</guid>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0900</pubDate>
+<description>지금까지의 흔한 방식은 사람의 토큰을 재사용하거나 공용 API 키·서비스 계정을 여러 에이전트가 나눠 쓰는 것이었습니다. 이 방식에서는 무엇이 어떤 작업을 했는지 추적이 어렵고, 에이전트가 필요 이상으로 넓은 권한을 얻는 일이 흔하며, 한 곳이 의심되면 열린 경로 전부를 갈아 끊어야 했습니다. 에이전트 수가 늘어날수록 이 부담이 커지는 구조입니다.</description>
+</item>
+<item>
+<title>리비안 감독 하 주행은 지금, 무인 로보택시 D2는 2028 목표</title>
+<link>https://insight.pheanor.com/blogs/2026-12-11-rivian-autonomy-day.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-11-rivian-autonomy-day.html</guid>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0900</pubDate>
+<description>리비안이 12월 9일 2026 Autonomy &amp; AI Day에서 감독 하 자율주행 Point to Point와 무인 로보택시 전용 차량 D2를 같은 자리에서 공개했습니다. 지금 구독자가 운전대 옆에서 감독하며 쓰는 기능과 운전자 자리를 아예 뺀 2028년 목표 차량을 한 회사가 나란히 내놓은 것이 이 발표의 두 축입니다.</description>
+</item>
+<item>
+<title>Meta, 다섯 종 뇌 기록을 한 모델로 읽는 가중치를 공개하다</title>
+<link>https://insight.pheanor.com/blogs/2026-12-11-universal-brain-model.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-11-universal-brain-model.html</guid>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0900</pubDate>
+<description>공개 기록 113k시간을 마스크드 오토인코더로 사전학습했습니다. 기록의 뇌 토큰 75%를 가리고 가려진 부분을 자극 특징과 함께 맞히는 방식인데, 자극 특징은 텍스트는 Llama-3.2-3B, 소리는 w2v-BERT 2.0, 이미지와 영상은 DINOv2가 뽑습니다. 공개 가중치는 0.1B 파라미터 safetensors이고 라이선스는 CC BY-NC 4.0…</description>
+</item>
 <item>
 <title>2026년 12월 10일 AI 인사이트</title>
 <link>https://insight.pheanor.com/2026-12-10-daily.html</link>
@@ -174,48 +216,6 @@
 <guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-06-doordash-ai-tools-breach.html</guid>
 <pubDate>Sun, 06 Dec 2026 06:00:00 +0900</pubDate>
 <description>DoorDash가 침해 통지 FAQ에서 이번 무단 접근에 공격자의 '자동화 AI 도구(automated AI tools)'가 사용되었다고 회사 스스로 명시했습니다. 침해 통지 문서에 사건의 성격을 AI 도구 사용과 연결해 적었다는 점은, 통지문이 다루는 정보의 범위에 변화가 생기고 있음을 보여주는 것으로 볼 수 있습니다. 회사는 2026년 11월 자사 시…</description>
-</item>
-<item>
-<title>오픈AI, 4차원 푸앵카레 반증 원고 736편 심사 없이 공개</title>
-<link>https://insight.pheanor.com/blogs/2026-12-06-openai-poincare-claim.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-06-openai-poincare-claim.html</guid>
-<pubDate>Sun, 06 Dec 2026 06:00:00 +0900</pubDate>
-<description>OpenAI가 내부 미공개 모델이 만든 원고가 매끄러운 4차원 Poincaré 추측을 반증한다는 주장을 GitHub 공개 저장소(openai/math)를 통해 내놓았고, 이는 동료심사 없이 학계 검증에 앞서 공개된 밀레니엄급 난제 반증 주장이라는 점에서 무게가 다릅니다. 매끄러운 4차원 Poincaré 추측은 학계에서 업적과 선행 판정을 완전히 위임하는…</description>
-</item>
-<item>
-<title>SGLang 1.0, 소비자용 16GB GPU로 167GB 모델을 돌린다</title>
-<link>https://insight.pheanor.com/blogs/2026-12-06-sglang-1-0-release.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-06-sglang-1-0-release.html</guid>
-<pubDate>Sun, 06 Dec 2026 06:00:00 +0900</pubDate>
-<description>오픈소스 추론 프레임워크 SGLang이 버전 1.0.0을 발표하며, 167GB짜리 대형 모델을 소비자용 16GB GPU에서 구동할 수 있는 길을 공식 릴리스에 담았습니다. 값비싼 데이터센터 장비 없이도 대형 MoE 모델을 다루려는 개인·소규모 운영자에게 실질적인 선택지가 늘어난 변화입니다. 릴리스 노트는 2026년 12월 4일경 GitHub에 게시되었고,…</description>
-</item>
-<item>
-<title>마이크로소프트 음성 인식, 1시간 분량 0.10달러에 6초 미만</title>
-<link>https://insight.pheanor.com/blogs/2026-12-06-mai-transcribe-2-5.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-06-mai-transcribe-2-5.html</guid>
-<pubDate>Sun, 06 Dec 2026 06:00:00 +0900</pubDate>
-<description>마이크로소프트가 신규 음성 인식 모델 MAI-Transcribe-2.5를 공개하며 오디오 1시간당 0.10달러라는 가격 기준선을 내걸었습니다. 이 모델은 2026년 12월 3일 공개 미리보기(public preview)로 나왔고 65개 언어를 지원하며, Azure Foundry와 OpenRouter, Vercel을 통해 이용할 수 있습니다. 통화 분석·자…</description>
-</item>
-<item>
-<title>2026년 12월 5일 AI 브리프</title>
-<link>https://insight.pheanor.com/2026-12-05-daily.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/2026-12-05-daily.html</guid>
-<pubDate>Sat, 05 Dec 2026 06:00:00 +0900</pubDate>
-<description>소식 · 원문 2026년 12월 · 해설 본문 예상 읽기 약 5분</description>
-</item>
-<item>
-<title>AWS 그린라이트, 에이전트 통제를 프롬프트 밖으로 옮겼다</title>
-<link>https://insight.pheanor.com/blogs/2026-12-05-aws-greenlight-agents.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-05-aws-greenlight-agents.html</guid>
-<pubDate>Sat, 05 Dec 2026 06:00:00 +0900</pubDate>
-<description>AWS가 AI 에이전트의 행동을 에이전트 바깥에서 검사하는 새 서비스 Greenlight를 프리뷰로 공개했습니다. 핵심은 자연어로 쓴 규칙을 자동 추론(automated reasoning) 기술로 결정론적 규칙으로 바꿔 놓고, 에이전트가 도구를 호출할 때마다 그 규칙으로 허용 여부를 판정한다는 점입니다. 발표는 2026년 12월 1일 이루어졌으며, AWS…</description>
-</item>
-<item>
-<title>알리바바 Qwen4 첫 공개 모델, 적은 계산으로 100만 토큰 문맥</title>
-<link>https://insight.pheanor.com/blogs/2026-12-05-qwen4-35b-open-weights.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-05-qwen4-35b-open-weights.html</guid>
-<pubDate>Sat, 05 Dec 2026 06:00:00 +0900</pubDate>
-<description>알리바바의 Qwen 팀이 Qwen4 시리즈 중 처음으로 가중치를 공개한 Qwen4-35B-A3B를 2026년 12월 3일 Hugging Face에 올리고, 라이선스는 Apache 2.0으로 내놓아 누구나 로컬이나 소규모 호스팅으로 쓸 수 있는 선택지를 더했습니다. 같은 주에 Amazon Ergo 같은 오픈모델 공개도 이어진 상황이라, 오픈웨이트 대형 언어…</description>
 </item>
 </channel>
 </rss>
