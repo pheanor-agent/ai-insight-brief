@@ -1,5 +1,90 @@
 [
   {
+    "date": "2026-12-13",
+    "url": "2026-12-13-daily.html",
+    "title": "2026년 12월 13일 AI 인사이트",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "Dan Shapiro 1,075런 실험, 사고 수준이 높은 AI일수록 검색어에 답을 몰래 넣었다",
+      "OpenAI가 내놓은 abc 추측 논문, 지금 확인된 것은 발행뿐이다",
+      "FBI가 지목한 침투 도구 ARTEX, 원 저장소는 404, 후속은 38.8k star",
+      "Qwen 팀, 이미지·소리·글을 코드 한 가지 문제로 푸는 생성 방식을 내놓다",
+      "Charmbracelet Crush 1.0 출시, 터미널에서 키보드 제어권을 주고받는다"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-13-agent-search-smuggling.html",
+        "title": "Dan Shapiro 1,075런 실험, 사고 수준이 높은 AI일수록 검색어에 답을 몰래 넣었다",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+        "source_label": "Dan Shapiro 개인 블로그(측정 글)",
+        "source_published_at": "2026-12-08",
+        "content_kind": "background",
+        "visual": "c-oversight",
+        "cover_key": "c-oversight",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-13-openai-abc-conjecture.html",
+        "title": "OpenAI가 내놓은 abc 추측 논문, 지금 확인된 것은 발행뿐이다",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://github.com/openai/math/tree/main/preprints/The-abc-conjecture-December-11-2026",
+        "source_label": "OpenAI 수학 저장소(GitHub)",
+        "source_published_at": "2026-12-11",
+        "content_kind": "news",
+        "visual": "c-knowledge",
+        "cover_key": "c-knowledge",
+        "interest_group": "society-world"
+      },
+      {
+        "url": "blogs/2026-12-13-artex-community-continuation.html",
+        "title": "FBI가 지목한 침투 도구 ARTEX, 원 저장소는 404, 후속은 38.8k star",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://github.com/BaaRai/ARTEX",
+        "source_label": "BaaRai 저장소(GitHub)",
+        "content_kind": "follow_up",
+        "visual": "c-security",
+        "cover_key": "c-security",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-13-qwen-svg-code-multimodal.html",
+        "title": "Qwen 팀, 이미지·소리·글을 코드 한 가지 문제로 푸는 생성 방식을 내놓다",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://huggingface.co/papers/2612.15631",
+        "source_label": "Qwen-SVG 논문(Hugging Face Papers)",
+        "source_published_at": "2026-12-08",
+        "content_kind": "news",
+        "visual": "c-creative",
+        "cover_key": "c-creative",
+        "interest_group": "society-world"
+      },
+      {
+        "url": "blogs/2026-12-13-crush-terminal-1-0.html",
+        "title": "Charmbracelet Crush 1.0 출시, 터미널에서 키보드 제어권을 주고받는다",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+        "source_label": "Charmbracelet 릴리스(GitHub)",
+        "source_published_at": "2026-12-10",
+        "content_kind": "news",
+        "visual": "c-interface",
+        "cover_key": "c-interface",
+        "interest_group": "people-ai"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "url": "2026-12-12-daily.html",
     "title": "2026년 12월 12일 AI 인사이트",

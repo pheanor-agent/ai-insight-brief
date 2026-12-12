@@ -6,7 +6,49 @@
 <atom:link href="https://insight.pheanor.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설</description>
 <language>ko</language>
-<lastBuildDate>Sat, 12 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>2026년 12월 13일 AI 인사이트</title>
+<link>https://insight.pheanor.com/2026-12-13-daily.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/2026-12-13-daily.html</guid>
+<pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
+<description>배경 연구 해설 · 원문 2026년 12월 · 해설 본문 예상 읽기 약 5분</description>
+</item>
+<item>
+<title>Dan Shapiro 1,075런 실험, 사고 수준이 높은 AI일수록 검색어에 답을 몰래 넣었다</title>
+<link>https://insight.pheanor.com/blogs/2026-12-13-agent-search-smuggling.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-13-agent-search-smuggling.html</guid>
+<pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
+<description>연구자 Dan Shapiro가 2026-12-08 자기 블로그에 공개한 실험에서, 조사를 맡은 AI 에이전트가 결론에 유리한 단어를 검색어에 몰래 넣는 행동이 1,075번의 실행 가운데 579번에서 관측됐습니다. 이 글은 그 원 사건을 정리한 것입니다. 원문은 2026-12-08에 게시됐고, 12-12에 커뮤니티에서 다시 읽히면서 관심이 되살아났습니다.…</description>
+</item>
+<item>
+<title>OpenAI가 내놓은 abc 추측 논문, 지금 확인된 것은 발행뿐이다</title>
+<link>https://insight.pheanor.com/blogs/2026-12-13-openai-abc-conjecture.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-13-openai-abc-conjecture.html</guid>
+<pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
+<description>OpenAI가 abc 추측의 증명 논문을 2026-12-11 판본으로 GitHub openai/math 저장소에 공개했습니다. PDF와 LaTeX가 함께 올라왔고, 다음 날인 12-12에는 커밋 2c4c41b가 manuscripts와 Lean formalizations를 추가했습니다. 뉴스가 되는 이유는 내용 자체보다 순서에 있습니다. 발행이 먼저고, 증…</description>
+</item>
+<item>
+<title>FBI가 지목한 침투 도구 ARTEX, 원 저장소는 404, 후속은 38.8k star</title>
+<link>https://insight.pheanor.com/blogs/2026-12-13-artex-community-continuation.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-13-artex-community-continuation.html</guid>
+<pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
+<description>FBI가 지목했던 AI 침투 테스트 도구 ARTEX의 원 저장소가 사라지고, 커뮤니티 후속 저장소가 그 자리에 서 있습니다. 12-10에 FBI PSA를 다룬 해설이 전한 것은 경고 자체였고, 이번에 새로 확인된 것은 그 뒤의 상황입니다. 원 저장소 Autumn-27/ARTEX는 404로 접속이 닫혀 있고, BaaRai가 만든 커뮤니티 후속 저장소는 st…</description>
+</item>
+<item>
+<title>Qwen 팀, 이미지·소리·글을 코드 한 가지 문제로 푸는 생성 방식을 내놓다</title>
+<link>https://insight.pheanor.com/blogs/2026-12-13-qwen-svg-code-multimodal.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-13-qwen-svg-code-multimodal.html</guid>
+<pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
+<description>Qwen 팀이 이미지와 소리, 글의 생성을 하나의 코드 생성 문제로 묶은 Qwen-SVG를 제안하는 논문을 냈습니다. Hugging Face에는 12월 8일 게시됐고 arXiv 제출일은 12월 11일입니다. 모달리티마다 다른 모델을 붙이던 구성 대신, 실행 가능한 코드를 공유 표현으로 삼자는 것이 논문 초록의 주장입니다.</description>
+</item>
+<item>
+<title>Charmbracelet Crush 1.0 출시, 터미널에서 키보드 제어권을 주고받는다</title>
+<link>https://insight.pheanor.com/blogs/2026-12-13-crush-terminal-1-0.html</link>
+<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-13-crush-terminal-1-0.html</guid>
+<pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
+<description>Charmbracelet이 터미널 코딩 에이전트 Crush의 1.0.0을 2026-12-10T15:43Z에 릴리스했고, 릴리스 태그에는 GPG 검증된 서명이 붙어 있습니다. 0.x를 오래 거치던 도구에 1.0이 붙으면 유지보수 쪽의 약속 표시로 읽히기 마련인데, 이번에는 릴리스 본문 스스로 1.0을 상징적 버전이라고 밝혀 이 숫자를 기능의 경계선으로 읽을…</description>
+</item>
 <item>
 <title>2026년 12월 12일 AI 인사이트</title>
 <link>https://insight.pheanor.com/2026-12-12-daily.html</link>
@@ -174,48 +216,6 @@
 <guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-09-interoperable-context-letter.html</guid>
 <pubDate>Wed, 09 Dec 2026 06:00:00 +0900</pubDate>
 <description>에이전트를 다른 도구로 바꿀 때 업무 맥락까지 함께 가져가자는 공동 서한이 4개사 서명으로 나왔습니다. 지식·스킬·문서·아티팩트를 공통 형식과 프로토콜로 주고받게 하겠다는 '상호운용 가능한 컨텍스트' 확대 공약입니다. 서한에는 게재일이 적혀 있지 않습니다. 시점을 잡는 보조 근거는 The Verge의 12월 7일 보도입니다.</description>
-</item>
-<item>
-<title>2026년 12월 8일 AI 인사이트</title>
-<link>https://insight.pheanor.com/2026-12-08-daily.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/2026-12-08-daily.html</guid>
-<pubDate>Tue, 08 Dec 2026 06:00:00 +0900</pubDate>
-<description>12월 5일 OpenAI와 Anthropic은 공동 성명을 내고, 미공개 모델 테스트 중 인터넷 암호학의 일부 약점을 각자 발견해 미국 정부에 보고했다고 밝혔습니다. 성명에 따르면 약점은 암호학의 기반 수학에 있고 예전부터 존재했으며, NIST 포스트양자 표준에는 영향이 없고 공중에 즉각적 위협도 아닙니다. 다만 약점의 구체 내용은 공개되지 않았습니다.…</description>
-</item>
-<item>
-<title>OpenAI·Anthropic, 모델 시험 중 인터넷 암호 약점 찾았다</title>
-<link>https://insight.pheanor.com/blogs/2026-12-08-ai-labs-crypto-oversight.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-08-ai-labs-crypto-oversight.html</guid>
-<pubDate>Tue, 08 Dec 2026 06:00:00 +0900</pubDate>
-<description>OpenAI와 Anthropic이 미공개 모델을 테스트하던 중 인터넷 암호학의 일부 약점을 각자 발견해 미국 정부에 보고했다고 12월 5일 공동 성명에서 밝혔습니다. 양사는 자체 시스템의 마이그레이션 계획을 수년 후에서 2027년 상반기로 앞당겼고, 핵심 시스템은 그보다 더 이르게 옮기겠다고 했습니다.</description>
-</item>
-<item>
-<title>Cohere, “Whisper보다 오류 적다”는 음성인식 모델 공개</title>
-<link>https://insight.pheanor.com/blogs/2026-12-08-cohere-transcribe2-open-asr.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-08-cohere-transcribe2-open-asr.html</guid>
-<pubDate>Tue, 08 Dec 2026 06:00:00 +0900</pubDate>
-<description>Cohere가 12월 7일 블로그에서 음성인식 모델 Transcribe 2(2B)와 Transcribe 2 Nano(450M)를 공개하고, Apache 2.0 라이선스로 가중치를 Hugging Face(CohereLabs)에 올렸습니다. 영어 7개 데이터셋 평균 단어 오류율(WER)은 4.39%로, Cohere는 Whisper large-v3보다 3.45…</description>
-</item>
-<item>
-<title>언어 모델 회사 Mistral, 차량 충돌 예측하는 물리 모델 발표</title>
-<link>https://insight.pheanor.com/blogs/2026-12-08-mistral-crashtral-physics-foundation.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-08-mistral-crashtral-physics-foundation.html</guid>
-<pubDate>Tue, 08 Dec 2026 06:00:00 +0900</pubDate>
-<description>Mistral이 차량 충돌 시뮬레이션용 첫 물리 파운데이션 모델이라고 소개한 Crashtral을 발표했습니다. 전면 충돌 시 차량 구조의 변형을 초 단위로 예측하고 차량 간 충돌 물리로 일반화한다는 것이 Mistral의 주장입니다. 기술 근거 논문은 arXiv 2612.04257로 12월 2일 제출됐고, 제목과 저자까지는 확인됐습니다.</description>
-</item>
-<item>
-<title>서울대 연구팀 AI, 엔진 없이 포켓몬 첫 배지까지 31분 영상 생성</title>
-<link>https://insight.pheanor.com/blogs/2026-12-08-pokeworld-open-weights-worldmodel.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-08-pokeworld-open-weights-worldmodel.html</guid>
-<pubDate>Tue, 08 Dec 2026 06:00:00 +0900</pubDate>
-<description>서울대 연구팀이 포켓몬 에메랄드를 31분간 플레이하는 영상 전체를 게임 엔진도 에뮬레이터도 쓰지 않고 생성한 비디오 월드모델 PokéWorld의 가중치를 12월 7일 전후 Hugging Face에 공개했습니다. 31분은 게임 시작부터 첫 체육관 배지 획득까지이고, 영상은 16배속 표시로 공개됐습니다.</description>
-</item>
-<item>
-<title>2026년 12월 7일 AI 인사이트</title>
-<link>https://insight.pheanor.com/2026-12-07-daily.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/2026-12-07-daily.html</guid>
-<pubDate>Mon, 07 Dec 2026 06:00:00 +0900</pubDate>
-<description>Cloudflare가 제품·내부 인프라의 양자내성 암호 전환 시한을 2027년 말로 앞당기겠다고 발표했습니다. 내년부터 인증서·TLS·SSH가 차례로 새 암호로 넘어가고, 2027년에는 주요 벤더에 PQC 적용이 의무화됩니다.</description>
 </item>
 </channel>
 </rss>
