@@ -1,5 +1,92 @@
 [
   {
+    "date": "2026-12-14",
+    "url": "2026-12-14-daily.html",
+    "title": "2026년 12월 14일 AI 인사이트",
+    "status": "ready_not_published",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "WSJ가 본 OpenAI 내부 자료, 11월 매출 +3%에 대형 고객 지출 95% 감소",
+      "pirateface가 내놓은 패킹 규격 v1, 같은 모델은 같은 infohash로",
+      "폴란드 개발자, 10년 된 Echo Dot에 말 걸어 144km² 고향을 게임으로",
+      "PKU DAGroup의 27B 로봇 에이전트, 사고연쇄를 줄여 토큰을 18~45배 아끼다",
+      "마이크로소프트 12월 패치 1,541개, 역대 최대에 제로데이 2개 악용 중"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-14-openai-november-financials.html",
+        "title": "WSJ가 본 OpenAI 내부 자료, 11월 매출 +3%에 대형 고객 지출 95% 감소",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://archive.is/fFd9y",
+        "source_label": "WSJ 보도(archive.today 보존본 경유)",
+        "source_published_at": "2026-12-11",
+        "content_kind": "news",
+        "visual": "c-agent-tools",
+        "cover_key": "c-agent-tools",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-14-owm-torrent-packing-standard.html",
+        "title": "pirateface가 내놓은 패킹 규격 v1, 같은 모델은 같은 infohash로",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+        "source_label": "커뮤니티 규격 문서(pirateface PACKING_SPEC)",
+        "source_published_at": "2026-12-13",
+        "content_kind": "news",
+        "visual": "c-knowledge",
+        "cover_key": "c-knowledge",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-14-echo-dot-hometown-openworld.html",
+        "title": "폴란드 개발자, 10년 된 Echo Dot에 말 걸어 144km² 고향을 게임으로",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+        "source_label": "당사자 기술 블로그(quesma)",
+        "source_published_at": "2026-12-10",
+        "content_kind": "background",
+        "visual": "c-creative",
+        "cover_key": "c-creative",
+        "interest_group": "people-ai"
+      },
+      {
+        "url": "blogs/2026-12-14-pyrua-coder-robot-agent.html",
+        "title": "PKU DAGroup의 27B 로봇 에이전트, 사고연쇄를 줄여 토큰을 18~45배 아끼다",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://huggingface.co/papers/2612.17172",
+        "source_label": "연구 논문(PKU, HF papers)",
+        "source_published_at": "2026-12-09",
+        "content_kind": "background",
+        "visual": "c-simulation",
+        "cover_key": "c-simulation",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-14-ms-patch-tuesday-roundup.html",
+        "title": "마이크로소프트 12월 패치 1,541개, 역대 최대에 제로데이 2개 악용 중",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+        "source_label": "BleepingComputer 집계 보도",
+        "source_published_at": "2026-12-08",
+        "content_kind": "follow_up",
+        "visual": "c-security",
+        "cover_key": "c-security",
+        "interest_group": "society-world"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "url": "2026-12-13-daily.html",
     "title": "2026년 12월 13일 AI 인사이트",
