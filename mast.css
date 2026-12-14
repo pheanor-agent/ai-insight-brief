@@ -29,10 +29,11 @@ header.top nav a{font-size:inherit;letter-spacing:0;text-transform:none}
 header.top .svc{font-size:1rem}header.top .sub{font-size:.9375rem}
 header.top svg{flex:none}
 
-/* 옛 쪽은 밝은 화면 전용이라 다크 토큰을 여기서 밝은 값으로 되돌린다.
+/* 옛 쪽의 옛 색 이름을 새 토큰에 잇는다. 어두운 화면은 legacy-dark.css(생성 파일)가 고정 색을 토큰으로 바꾼다.
    옛 인사이트 쪽(일일 리포트·해설·질문별·지난 리포트)을 새 바탕에 맞추는 덧씌움.
    mast.css = ai-base.css + 이 파일. 옛 style.css 뒤에 읽혀 토큰과 몇 부품만 바꾼다. */
-:root{color-scheme:light;--bg:#FAFAF8;--surface-2:#EFEFEC;--line-soft:#DEDDD8;--line-strong:#8A8984;--link:#2B4FAA;--focus:#2B4FAA;--paper:#FAFAF8;--surface:#FFFFFF;--ink:#111111;--muted:#5A5A57;--green:#2B4FAA;--selected:#EFEFEC;--rust:#B5520F;--line:#BDBDB8;--night:#FAFAF8;--signal:#111111;--rust-soft:#EFEFEC}
+:root{color-scheme:light dark;--paper:var(--bg);--green:var(--link);--selected:var(--surface-2);--rust:#B5520F;--night:var(--bg);--signal:var(--ink);--rust-soft:var(--surface-2)}
+@media (prefers-color-scheme:dark){:root{--rust:#E08A55}}
 body{background:var(--bg)!important;color:var(--ink)}
 /* 날짜 머리: 검은 띠 대신 종이 바탕 제목 */
 .issue-band{background:transparent!important;color:var(--ink)!important;min-height:0!important;padding-top:48px!important;padding-bottom:16px!important;border-bottom:1px solid var(--line)}
@@ -67,3 +68,81 @@ details.all-list>summary{cursor:pointer;padding:16px 0;font-weight:700}
 .q-back{display:inline-block;margin:8px 0 16px;font-weight:650}
 .route-steps li,.route-steps>li>article{background:transparent!important;border:0!important;border-top:2px solid var(--ink)!important;border-radius:0!important;box-shadow:none!important}
 [tabindex="-1"]:focus:not(:focus-visible){outline:none}
+/* 작은 안내 글도 본문 대비 4.5 이상 */
+.fiction-disclosure,.fiction-disclosure a,.issue-meta,.editorial-room main p{color:var(--muted)!important;opacity:1!important}
+.editorial-room main p:not([class]){color:var(--ink)!important}
+
+/* 생성 파일: design/tools/make_legacy_dark.py — 손으로 고치지 않는다. */
+@media (prefers-color-scheme:dark){
+.summary{color:var(--ink)!important}
+.summary h2{color:var(--ink)!important}
+.toc a{background:var(--surface)!important}
+article{background:var(--surface)!important}
+.takeaway{background:var(--surface-2)!important}
+details{color:var(--muted)!important}
+summary{color:var(--ink)!important}
+article .opening{color:var(--muted)!important}
+.keypoint{color:var(--ink)!important;border-left-color:var(--line)!important}
+article h3{color:var(--muted)!important}
+.caution{color:var(--muted)!important;background:var(--surface-2)!important}
+.editor-note{background:var(--surface-2)!important;border-color:var(--line)!important;border-left-color:var(--line)!important;color:var(--ink)!important}
+.fiction-note{border-left-color:var(--line)!important;background:var(--surface-2)!important}
+.report-page .summary{background:var(--surface)!important}
+.report-page .report-shell > article .keypoint{background:var(--surface-2)!important}
+a:focus-visible,summary:focus-visible{outline:var(--line)!important}
+.related-reading{background:var(--surface)!important}
+.topic-index .topic-card{background:var(--surface)!important}
+.home-depth-reading{background:var(--surface)!important}
+.research-toggle-all{background:var(--surface)!important}
+.research-toggle-all:focus-visible{outline:var(--line)!important}
+.research-panel{background:var(--surface)!important}
+.meeting-status{background:var(--surface)!important;color:var(--ink)!important}
+.meeting-room section{background:var(--surface)!important}
+.skip-link{background:var(--surface)!important;color:var(--ink)!important;border-color:var(--line)!important}
+.skip-link:focus{outline:var(--line)!important}
+.meeting-index a{background:var(--surface)!important}
+.meeting-page .meeting-card{background:var(--surface)!important}
+.meeting-page .status-implemented{background:var(--surface-2)!important;color:var(--link)!important}
+.meeting-page .status-adopted{background:var(--surface-2)!important;color:var(--link)!important}
+.meeting-page .status-proposed{background:var(--surface-2)!important;color:var(--ink)!important}
+.question-list label{border-color:var(--line)!important;background:var(--surface)!important}
+.js-ready .question-list label:has(input:checked){background:var(--surface-2)!important}
+.route-line{stroke:var(--link)!important}
+.route-article circle{fill:var(--link)!important}
+.route-question{border-color:var(--line)!important;background:var(--surface)!important}
+.route-row circle{fill:var(--link)!important}
+.question-all{border-color:var(--line)!important;background:var(--surface)!important}
+.js-ready .question-all:has(input:checked){background:var(--surface-2)!important}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:var(--line)!important}
+.interest-links a{background:var(--surface)!important}
+.home-news h3 a:visited{color:var(--ink)!important}
+.topic-jump a{border-color:var(--line)!important;background:var(--surface)!important}
+.report-cta{background:var(--surface-2)!important;color:var(--ink)!important}
+.report-cta:visited{color:var(--ink)!important}
+.report-cta:hover{background:var(--surface-2)!important}
+.report-cta:focus-visible{outline:var(--line)!important}
+.masthead nav a{color:var(--ink)!important}
+.issue-band .meta{color:var(--ink)!important}
+.topic-jump a{background:var(--surface-2)!important}
+.meeting-room .meeting-dialogue p:nth-child(even){background:var(--surface)!important}
+.fiction-disclosure{color:var(--ink)!important}
+.topic-group li:hover{box-shadow:none!important}
+.topic-group li:focus-within{outline:var(--line)!important;box-shadow:none!important}
+.topic-group li>a:focus-visible,.related-reading a:focus-visible{outline:var(--line)!important}
+.topic-group li>span{background:var(--surface-2)!important;color:var(--link)!important}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline-color:var(--line)!important}
+.reading-estimate-note{color:var(--ink)!important}
+.reading-estimate-note .reading-estimate-detail{color:var(--ink)!important}
+.room .fiction-note{background:var(--surface-2)!important}
+.topic-filters input,.topic-filters select,.topic-filters button{border-color:var(--line)!important;background:var(--surface)!important}
+.route-steps li{background:var(--surface)!important}
+.route-graph{background:var(--surface)!important}
+.issue-band .reading-estimate-note summary{color:var(--ink)!important}
+.issue-band .reading-estimate-note summary:focus-visible{outline:var(--line)!important}
+.issue-band .reading-estimate-note>p{color:var(--ink)!important}
+.issue-band .reading-estimate-detail{color:var(--ink)!important}
+.site-intro{color:var(--ink)!important}
+#archive-search{border-color:var(--line)!important}
+.search-tags h2{color:var(--muted)!important}
+.search-tags .tag{color:var(--muted)!important}
+}
