@@ -51,3 +51,17 @@ body{background:var(--bg)!important;color:var(--ink)}
 .question-card,.topic-entry,.reading-route{background:transparent!important;box-shadow:none!important;border-radius:0!important;border:0!important;border-top:1px solid var(--line)!important}
 main a{color:var(--ink)}
 main a:hover{color:var(--link)}
+/* 지난 리포트: 장식 시간선·점 없이 날짜와 제목 목록 */
+.archive-page main:before,.archive-page article:before{display:none!important;content:none!important}
+.archive-page main article{border-bottom:1px solid var(--line-soft,#DEDDD8)!important}
+/* 질문별 읽기: 질문 목록이 입구, 경로는 고른 질문만 */
+.question-route-nav ul{list-style:none;padding:0;margin:0;border-top:2px solid var(--ink)}
+.question-card{padding:16px 0!important;border-top:0!important;border-bottom:1px solid var(--line)!important}
+.question-card a{font-weight:700;font-size:1.125rem;text-decoration:none}
+.question-card p{color:var(--muted);margin:4px 0!important}
+.question-count{font-size:.875rem;color:var(--muted)}
+details.all-list{margin-top:40px;border-top:1px solid var(--line)}
+details.all-list>summary{cursor:pointer;padding:16px 0;font-weight:700}
+.q-back{display:inline-block;margin:8px 0 16px;font-weight:650}
+.route-steps li,.route-steps>li>article{background:transparent!important;border:0!important;border-top:2px solid var(--ink)!important;border-radius:0!important;box-shadow:none!important}
+[tabindex="-1"]:focus:not(:focus-visible){outline:none}
