@@ -48,6 +48,11 @@
           "url": "blogs/2026-12-13-crush-terminal-1-0.html",
           "relation": "comparison",
           "reason": "앞 글(2026-12-05-aws-greenlight-agents, 에이전트 밖 장치로 통제 강제)과 비교해, 편집기 안에서 사용자와 에이전트가 키보드 제어권을 주고받는 감독 지점의 다른 구현"
+        },
+        {
+          "url": "blogs/2026-12-15-gemini-agent-rollout.html",
+          "relation": "comparison",
+          "reason": "map 앞 글 2026-12-13-crush-terminal-1-0이 편집기 안 제어권 교환이라면, 이 글은 같은 감독 질문을 소비자 제품의 확인 게이트(전송·예약·결제 전 사용자 확인)로 구현한 비교할 글"
         }
       ]
     },

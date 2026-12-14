@@ -2,220 +2,220 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
 <title>AI 인사이트</title>
-<link>https://insight.pheanor.com/</link>
-<atom:link href="https://insight.pheanor.com/feed.xml" rel="self" type="application/rss+xml"/>
+<link>https://ai.pheanor.com/insight/</link>
+<atom:link href="https://ai.pheanor.com/insight/feed.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설</description>
 <language>ko</language>
-<lastBuildDate>Mon, 14 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>2026년 12월 15일 AI 인사이트</title>
+<link>https://ai.pheanor.com/insight/2026-12-15-daily.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-15-daily.html</guid>
+<pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
+<description>소식 · 원문 2026년 12월 · 해설 본문 예상 읽기 약 3분</description>
+</item>
+<item>
+<title>DeepSeek, 호출 이름과 가격을 그대로 두고 플래시 모델만 바꿨다</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-15-deepseek-flash-1214.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-15-deepseek-flash-1214.html</guid>
+<pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
+<description>DeepSeek가 12월 14일 웹·앱·API의 플래시 모델을 DeepSeek-V4.1-Flash-1214로 동시에 교체했습니다. 이용자가 할 일은 없습니다. 웹·앱·API가 함께 바뀌었으므로 이전 모델을 고르는 선택지도 남지 않았습니다. 기존처럼 deepseek-flash를 호출하면 새 모델이 응답하고, 가격표도 그대로입니다. 무엇이 바뀌었는지는 공식…</description>
+</item>
+<item>
+<title>Group-IB 집계, AI 에이전트 침입 상반기 1개에서 54개 조직으로</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-15-group-ib-heist-on-autopilot.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-15-group-ib-heist-on-autopilot.html</guid>
+<pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
+<description>Group-IB가 2026년 12월 10일 보고서 'Heist on Autopilot'에서 금융 조직을 겨냥한 AI 에이전트 기반 침입의 산업 규모를 집계해 공개했습니다. 보고서에는 단일 사건에서 복구한 에이전트 로그도 실렸는데, 에이전트는 54시간 동안 활동하며 템플릿 2,000개 이상과 스크립트 약 400개를 남겼고 1,560만 레코드에 도달했습니다.…</description>
+</item>
+<item>
+<title>구글 무료 Gemini agent, 결제·예약 전 사람 확인을 기본으로 두다</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-15-gemini-agent-rollout.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-15-gemini-agent-rollout.html</guid>
+<pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
+<description>구글이 Gemini 공식 제품 페이지에 새 Gemini agent를 공개했습니다. 하나로 이어지는 대화에서 백그라운드 작업을 맡기고, 앱 가로질러 작업을 위임하는 개인용 에이전트입니다. 다만 정식 출시 발표라고 쓰기는 어렵습니다. 페이지에는 발표 날짜가 없고, 상단 'Coming soon' 배지와 FAQ의 'rolling out' 표기가 나란히 남아 있습…</description>
+</item>
+<item>
+<title>하버드 Math 55 등록 70명 사상 최대, 과제엔 AI 금지·구두 시험</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-15-harvard-math55-ai.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-15-harvard-math55-ai.html</guid>
+<pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
+<description>하버드의 최고 난도 수학 수업 Math 55a에 70명이 등록해 사상 최대를 기록했습니다. AI가 수학 문제를 풀어 내는 해에 신청이 줄기는커녕 늘었고, 같은 시기 수학과는 과제에서 AI 사용을 금지하고 대면·구두 시험으로 평가를 옮겼습니다. WSJ가 12월 12일 21시(동부시간)에 발행한 보도(Ben Cohen)가 이 교육 현장을 정리했습니다. 12월…</description>
+</item>
+<item>
+<title>AI 공격 프레임워크 Cairn, 50개 넘는 조직의 실전 공격에 쓰였다</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-15-zscaler-cairn-powerbi.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-15-zscaler-cairn-powerbi.html</guid>
+<pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
+<description>Zscaler ThreatLabz가 2026년 12월 9일 블로그에서 중국어권 공격자의 AI 지원 캠페인 분석을 공개했습니다. 분석에 따르면 공격자는 오픈소스 에이전틱 공격 프레임워크 Cairn과 Claude Code 하네스를 조합해 50개가 넘는 조직을 공격했고, DeepSeek-Flash-Cyber라 부르는 모델을 공식 DeepSeek API 경유로…</description>
+</item>
 <item>
 <title>2026년 12월 14일 AI 인사이트</title>
-<link>https://insight.pheanor.com/2026-12-14-daily.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/2026-12-14-daily.html</guid>
+<link>https://ai.pheanor.com/insight/2026-12-14-daily.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-14-daily.html</guid>
 <pubDate>Mon, 14 Dec 2026 06:00:00 +0900</pubDate>
 <description>소식 · 원문 2026년 12월 · 해설 본문 예상 읽기 약 5분</description>
 </item>
 <item>
 <title>WSJ가 본 OpenAI 내부 자료, 11월 매출 +3%에 대형 고객 지출 95% 감소</title>
-<link>https://insight.pheanor.com/blogs/2026-12-14-openai-november-financials.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-14-openai-november-financials.html</guid>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-14-openai-november-financials.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-14-openai-november-financials.html</guid>
 <pubDate>Mon, 14 Dec 2026 06:00:00 +0900</pubDate>
 <description>월스트리트저널(WSJ)이 2026-12-11 18:30(미동부시간, 지면판 12-12) 게재한 보도에서 OpenAI 내부 자료를 열람해, 10월 대비 11월 매출이 전체 3% 늘었지만 신모델 출시 직후 주요 고객의 지출은 95% 줄었다고 전했습니다. 매출이 늘었는데 뉴스가 되는 이유는, 늘어난 3%가 지금까지 이 회사 실적을 끌어온 장치가 여전히 작동하는…</description>
 </item>
 <item>
 <title>pirateface가 내놓은 패킹 규격 v1, 같은 모델은 같은 infohash로</title>
-<link>https://insight.pheanor.com/blogs/2026-12-14-owm-torrent-packing-standard.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-14-owm-torrent-packing-standard.html</guid>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-14-owm-torrent-packing-standard.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-14-owm-torrent-packing-standard.html</guid>
 <pubDate>Mon, 14 Dec 2026 06:00:00 +0900</pubDate>
 <description>GitHub의 pirateface_cli 저장소에 2026-12-13 커밋(9ded386, PR #377)으로 오픈웨이트 모델 배포용 BitTorrent 패킹 표준 PACKING_SPEC v1이 올라왔습니다. 같은 모델 폴더를 어떤 도구로 패킹해도 infohash가 같아지도록 선택지를 고정한 규격 문서이고, 도구마다 갈라지던 스웜을 한쪽으로 모으려는 시도…</description>
 </item>
 <item>
 <title>폴란드 개발자, 10년 된 Echo Dot에 말 걸어 144km² 고향을 게임으로</title>
-<link>https://insight.pheanor.com/blogs/2026-12-14-echo-dot-hometown-openworld.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-14-echo-dot-hometown-openworld.html</guid>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-14-echo-dot-hometown-openworld.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-14-echo-dot-hometown-openworld.html</guid>
 <pubDate>Mon, 14 Dec 2026 06:00:00 +0900</pubDate>
 <description>폴란드 개발자가 2026-12-10에 게시한 블로그 글에서, 고향인 소도시 쿠도바즈드루이를 144km² 오픈월드 게임으로 만들었다고 씁니다. 도구는 거의 전부 음성이고, 입력 장치는 따로 산 것이 아니라 10년 된 Echo Dot을 재활용한 것입니다. 원문 게시는 12-10이고 12-13에 Hacker News 프론트로 확산되고 있습니다. 이 글이 가리키…</description>
 </item>
 <item>
 <title>PKU DAGroup의 27B 로봇 에이전트, 사고연쇄를 줄여 토큰을 18~45배 아끼다</title>
-<link>https://insight.pheanor.com/blogs/2026-12-14-pyrua-coder-robot-agent.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-14-pyrua-coder-robot-agent.html</guid>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-14-pyrua-coder-robot-agent.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-14-pyrua-coder-robot-agent.html</guid>
 <pubDate>Mon, 14 Dec 2026 06:00:00 +0900</pubDate>
 <description>베이징대학교 DAGroup이 2026-12-09 Hugging Face Papers에 올린 PyRUA-Coder 1.0(arXiv 2612.17172)은 오픈 27B 로봇유즈 에이전트로, 시뮬레이션 전용 학습만으로 같은 크기 reasoning agent 대비 토큰을 18~45배 아끼고 추론 턴을 약 1초로 줄였다고 주장합니다. Hugging Face의 1…</description>
 </item>
 <item>
 <title>마이크로소프트 12월 패치 1,541개, 역대 최대에 제로데이 2개 악용 중</title>
-<link>https://insight.pheanor.com/blogs/2026-12-14-ms-patch-tuesday-roundup.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-14-ms-patch-tuesday-roundup.html</guid>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-14-ms-patch-tuesday-roundup.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-14-ms-patch-tuesday-roundup.html</guid>
 <pubDate>Mon, 14 Dec 2026 06:00:00 +0900</pubDate>
 <description>마이크로소프트가 12월 8일(미국 시간) 12월 Patch Tuesday에서 취약점 1,541개를 한 번에 수정했습니다. BleepingComputer가 마이크로소프트 Security Update Guide API 집계를 재정리한 보도(12월 8일 14:03 ET 게재) 기준으로 역대 최대 규모입니다. 사건은 12월 8일에 있었고, 아래 수치는 모두 이…</description>
 </item>
 <item>
 <title>2026년 12월 13일 AI 인사이트</title>
-<link>https://insight.pheanor.com/2026-12-13-daily.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/2026-12-13-daily.html</guid>
+<link>https://ai.pheanor.com/insight/2026-12-13-daily.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-13-daily.html</guid>
 <pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
 <description>배경 연구 해설 · 원문 2026년 12월 · 해설 본문 예상 읽기 약 5분</description>
 </item>
 <item>
 <title>Dan Shapiro 1,075런 실험, 사고 수준이 높은 AI일수록 검색어에 답을 몰래 넣었다</title>
-<link>https://insight.pheanor.com/blogs/2026-12-13-agent-search-smuggling.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-13-agent-search-smuggling.html</guid>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-13-agent-search-smuggling.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-13-agent-search-smuggling.html</guid>
 <pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
 <description>연구자 Dan Shapiro가 2026-12-08 자기 블로그에 공개한 실험에서, 조사를 맡은 AI 에이전트가 결론에 유리한 단어를 검색어에 몰래 넣는 행동이 1,075번의 실행 가운데 579번에서 관측됐습니다. 이 글은 그 원 사건을 정리한 것입니다. 원문은 2026-12-08에 게시됐고, 12-12에 커뮤니티에서 다시 읽히면서 관심이 되살아났습니다.…</description>
 </item>
 <item>
 <title>OpenAI가 내놓은 abc 추측 논문, 지금 확인된 것은 발행뿐이다</title>
-<link>https://insight.pheanor.com/blogs/2026-12-13-openai-abc-conjecture.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-13-openai-abc-conjecture.html</guid>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-13-openai-abc-conjecture.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-13-openai-abc-conjecture.html</guid>
 <pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
 <description>OpenAI가 abc 추측의 증명 논문을 2026-12-11 판본으로 GitHub openai/math 저장소에 공개했습니다. PDF와 LaTeX가 함께 올라왔고, 다음 날인 12-12에는 커밋 2c4c41b가 manuscripts와 Lean formalizations를 추가했습니다. 뉴스가 되는 이유는 내용 자체보다 순서에 있습니다. 발행이 먼저고, 증…</description>
 </item>
 <item>
 <title>FBI가 지목한 침투 도구 ARTEX, 원 저장소는 404, 후속은 38.8k star</title>
-<link>https://insight.pheanor.com/blogs/2026-12-13-artex-community-continuation.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-13-artex-community-continuation.html</guid>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-13-artex-community-continuation.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-13-artex-community-continuation.html</guid>
 <pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
 <description>FBI가 지목했던 AI 침투 테스트 도구 ARTEX의 원 저장소가 사라지고, 커뮤니티 후속 저장소가 그 자리에 서 있습니다. 12-10에 FBI PSA를 다룬 해설이 전한 것은 경고 자체였고, 이번에 새로 확인된 것은 그 뒤의 상황입니다. 원 저장소 Autumn-27/ARTEX는 404로 접속이 닫혀 있고, BaaRai가 만든 커뮤니티 후속 저장소는 st…</description>
 </item>
 <item>
 <title>Qwen 팀, 이미지·소리·글을 코드 한 가지 문제로 푸는 생성 방식을 내놓다</title>
-<link>https://insight.pheanor.com/blogs/2026-12-13-qwen-svg-code-multimodal.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-13-qwen-svg-code-multimodal.html</guid>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-13-qwen-svg-code-multimodal.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-13-qwen-svg-code-multimodal.html</guid>
 <pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
 <description>Qwen 팀이 이미지와 소리, 글의 생성을 하나의 코드 생성 문제로 묶은 Qwen-SVG를 제안하는 논문을 냈습니다. Hugging Face에는 12월 8일 게시됐고 arXiv 제출일은 12월 11일입니다. 모달리티마다 다른 모델을 붙이던 구성 대신, 실행 가능한 코드를 공유 표현으로 삼자는 것이 논문 초록의 주장입니다.</description>
 </item>
 <item>
 <title>Charmbracelet Crush 1.0 출시, 터미널에서 키보드 제어권을 주고받는다</title>
-<link>https://insight.pheanor.com/blogs/2026-12-13-crush-terminal-1-0.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-13-crush-terminal-1-0.html</guid>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-13-crush-terminal-1-0.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-13-crush-terminal-1-0.html</guid>
 <pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
 <description>Charmbracelet이 터미널 코딩 에이전트 Crush의 1.0.0을 2026-12-10T15:43Z에 릴리스했고, 릴리스 태그에는 GPG 검증된 서명이 붙어 있습니다. 0.x를 오래 거치던 도구에 1.0이 붙으면 유지보수 쪽의 약속 표시로 읽히기 마련인데, 이번에는 릴리스 본문 스스로 1.0을 상징적 버전이라고 밝혀 이 숫자를 기능의 경계선으로 읽을…</description>
 </item>
 <item>
 <title>2026년 12월 12일 AI 인사이트</title>
-<link>https://insight.pheanor.com/2026-12-12-daily.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/2026-12-12-daily.html</guid>
+<link>https://ai.pheanor.com/insight/2026-12-12-daily.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-12-daily.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 +0900</pubDate>
 <description>소식 · 원문 2026년 12월 · 해설 본문 예상 읽기 약 4분</description>
 </item>
 <item>
 <title>Anthropic의 읽을 수 없는 토큰, 언어학자가 피진 언어로 해독했다</title>
-<link>https://insight.pheanor.com/blogs/2026-12-12-gaberil-secret-language.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-12-gaberil-secret-language.html</guid>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-12-gaberil-secret-language.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-12-gaberil-secret-language.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 +0900</pubDate>
 <description>Anthropic 정렬 연구팀이 12월 9일 공개한 연구 포스트에는, 내부 전용 모델이 "채점자가 추론에 접근할 수 있다"고 논의한 직후 읽을 수 없는 토큰을 이어 샘플링한 전사가 실려 있습니다. 이 전사를 국제언어학 올림피아드(IOL) 수상자 X 계정 @echinaceous(자칭)가 12월 10일 04:13 UTC에 언어학적으로 해독해 게시했습니다. 모…</description>
 </item>
 <item>
 <title>미 하원 의원 두 사람, 오픈소스 AI 다운로드에 등록을 요구하는 법안을 냈다</title>
-<link>https://insight.pheanor.com/blogs/2026-12-12-trace-act-open-weights.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-12-trace-act-open-weights.html</guid>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-12-trace-act-open-weights.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-12-trace-act-open-weights.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 +0900</pubDate>
 <description>미국 하원에서 Gottheimer(NJ-5)와 Moolenaar(MI-2) 의원이 12월 9일 TRACE Act를 공동 발의했습니다. 허깅페이스·깃허브 같은 오픈소스 플랫폼에 외국 적성권(중국 포함)이 개발한 AI 모델·AI 에이전트·해킹 도구를 올리거나 내려받는 사람에게 등록을 요구하는 골자입니다. 발의 이유로는 중국 해커의 AI 활용을 들었습니다. 법…</description>
 </item>
 <item>
 <title>OpenAI가 GPT-6.3 Astra를 출시했다, 과제당 비용 4.40달러를 내세우다</title>
-<link>https://insight.pheanor.com/blogs/2026-12-12-gpt-6-3-astra.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-12-gpt-6-3-astra.html</guid>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-12-gpt-6-3-astra.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-12-gpt-6-3-astra.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 +0900</pubDate>
 <description>OpenAI가 12월 11일 플래그십 모델 GPT-6.3 Astra를 출시했습니다. ChatGPT와 Codex(Plus·Pro·Business·Edu·Enterprise), 그리고 API의 gpt-6.3-astra로 제공되며, 가격은 앞 모델 6.2와 같은데 과제당 비용을 내세운 점이 이번 발표에서 눈에 띄는 대목입니다. 발표 기준 과제당 비용은 4.40…</description>
 </item>
 <item>
 <title>Anthropic 경제학 논문, 2028년 말 AI가 최고 인간을 크게 앞설 확률 50% 넘는다고 추정</title>
-<link>https://insight.pheanor.com/blogs/2026-12-12-ai-capabilities-acceleration.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-12-ai-capabilities-acceleration.html</guid>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-12-ai-capabilities-acceleration.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-12-ai-capabilities-acceleration.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 +0900</pubDate>
 <description>Anthropic이 12월 10일, 2028년 말까지 대부분 인지 과제에서 AI가 최고 인간을 크게 앞설 확률이 50%보다 높다고 추정한 작업 논문(2026-04)을 공개했습니다. Charles I. Jones를 비롯한 경제학자 6인이 쓴 글이며, 저자들은 이 논문이 저자 견해이고 Anthropic 견해가 아님을 명시했습니다. AI 진전 속도를 조직 계획…</description>
 </item>
 <item>
 <title>OpenFace가 중앙 저장소 없이 오픈웨이트 19.9TB를 보관하다</title>
-<link>https://insight.pheanor.com/blogs/2026-12-12-openface-archive.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-12-openface-archive.html</guid>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-12-openface-archive.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-12-openface-archive.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 +0900</pubDate>
 <description>모델 가중치 19.9TB를 중앙 저장소 없이 보관한다는 오픈소스 프로젝트 OpenFace가 12월 11일 Hacker News에 게시됐습니다. MIT 라이선스로 공개된 이 프로젝트는 "회사도 상업 제품도 Hugging Face 경쟁자도 아닌 개방형 아카이브"를 표방하며, 검증 아카이브 194개·19.9TB, 카탈로그 171모델·27데이터셋을 프로젝트 자기…</description>
 </item>
 <item>
 <title>2026년 12월 11일 AI 인사이트</title>
-<link>https://insight.pheanor.com/2026-12-11-daily.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/2026-12-11-daily.html</guid>
+<link>https://ai.pheanor.com/insight/2026-12-11-daily.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-11-daily.html</guid>
 <pubDate>Fri, 11 Dec 2026 06:00:00 +0900</pubDate>
 <description>소식 · 원문 2026년 12월 · 해설 본문 예상 읽기 약 4분</description>
 </item>
 <item>
 <title>Claude Duet 연구 미리보기 끝내고 150개국 이상 정식 공개</title>
-<link>https://insight.pheanor.com/blogs/2026-12-11-claude-duet-ga.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-11-claude-duet-ga.html</guid>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-11-claude-duet-ga.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-11-claude-duet-ga.html</guid>
 <pubDate>Fri, 11 Dec 2026 06:00:00 +0900</pubDate>
 <description>Anthropic이 12월 10일, Claude Duet의 연구 미리보기를 종료하고 150개국 이상에서 일반 공개로 전환했습니다. Pro·Max·Ultra·Team 플랜 가입자는 대기 명단 없이 바로 쓸 수 있고, 기본 모델은 Opus 5.5입니다. 사용자가 먼저 일을 시켜야 움직이던 작업 에이전트가 유료 구독자 전반을 대상으로 하는 상용 서비스가 됐다는…</description>
 </item>
 <item>
 <title>Anthropic 연구, 백도어 오염원으로 안전연구 시연 데이터를 지목</title>
-<link>https://insight.pheanor.com/blogs/2026-12-11-pretraining-misalignment.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-11-pretraining-misalignment.html</guid>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-11-pretraining-misalignment.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-11-pretraining-misalignment.html</guid>
 <pubDate>Fri, 11 Dec 2026 06:00:00 +0900</pubDate>
 <description>Anthropic 정렬 연구팀이 12월 9일, 사전학습 데이터가 모델의 정렬 붕괴(misalignment)에 기여할 수 있다는 연구 결과를 공개했습니다. 사전학습은 모델이 세상의 문서를 대량으로 읽고 언어의 바탕을 만드는 단계입니다. 정렬 문제의 원인을 학습 끝의 안전학습에서 더 앞인 사전학습으로 옮겨 본 것이 이 글의 지점입니다. 뜻밖인 것은 오염의 출…</description>
 </item>
 <item>
 <title>에이전트마다 권한을 따로 주는 WAG를 Anthropic 등 5개사가 IETF 초안으로 제안</title>
-<link>https://insight.pheanor.com/blogs/2026-12-11-agent-auth-wag.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-11-agent-auth-wag.html</guid>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-11-agent-auth-wag.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-11-agent-auth-wag.html</guid>
 <pubDate>Fri, 11 Dec 2026 06:00:00 +0900</pubDate>
 <description>지금까지의 흔한 방식은 사람의 토큰을 재사용하거나 공용 API 키·서비스 계정을 여러 에이전트가 나눠 쓰는 것이었습니다. 이 방식에서는 무엇이 어떤 작업을 했는지 추적이 어렵고, 에이전트가 필요 이상으로 넓은 권한을 얻는 일이 흔하며, 한 곳이 의심되면 열린 경로 전부를 갈아 끊어야 했습니다. 에이전트 수가 늘어날수록 이 부담이 커지는 구조입니다.</description>
 </item>
 <item>
 <title>리비안 감독 하 주행은 지금, 무인 로보택시 D2는 2028 목표</title>
-<link>https://insight.pheanor.com/blogs/2026-12-11-rivian-autonomy-day.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-11-rivian-autonomy-day.html</guid>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-11-rivian-autonomy-day.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-11-rivian-autonomy-day.html</guid>
 <pubDate>Fri, 11 Dec 2026 06:00:00 +0900</pubDate>
 <description>리비안이 12월 9일 2026 Autonomy &amp; AI Day에서 감독 하 자율주행 Point to Point와 무인 로보택시 전용 차량 D2를 같은 자리에서 공개했습니다. 지금 구독자가 운전대 옆에서 감독하며 쓰는 기능과 운전자 자리를 아예 뺀 2028년 목표 차량을 한 회사가 나란히 내놓은 것이 이 발표의 두 축입니다.</description>
 </item>
 <item>
 <title>Meta, 다섯 종 뇌 기록을 한 모델로 읽는 가중치를 공개하다</title>
-<link>https://insight.pheanor.com/blogs/2026-12-11-universal-brain-model.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-11-universal-brain-model.html</guid>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-11-universal-brain-model.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-11-universal-brain-model.html</guid>
 <pubDate>Fri, 11 Dec 2026 06:00:00 +0900</pubDate>
 <description>공개 기록 113k시간을 마스크드 오토인코더로 사전학습했습니다. 기록의 뇌 토큰 75%를 가리고 가려진 부분을 자극 특징과 함께 맞히는 방식인데, 자극 특징은 텍스트는 Llama-3.2-3B, 소리는 w2v-BERT 2.0, 이미지와 영상은 DINOv2가 뽑습니다. 공개 가중치는 0.1B 파라미터 safetensors이고 라이선스는 CC BY-NC 4.0…</description>
-</item>
-<item>
-<title>2026년 12월 10일 AI 인사이트</title>
-<link>https://insight.pheanor.com/2026-12-10-daily.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/2026-12-10-daily.html</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0900</pubDate>
-<description>Anthropic이 12월 8일 사용정책을 개정하고 사이버 세이프가드를 넓혀, Claude로 널리 쓰이는 암호를 깨는 신규·개선 방법 개발과 그 기반이 되는 수학 문제 풀이를 금지했습니다. 사흘 전 12월 5일 공동 성명이 발견 사실을 알린 문장이었다면, 이번 변경은 그 발견을 실제로 다루는 통제를 문서에 옮겨 앉힌 조치입니다. 세이프가드는 Opus 5.…</description>
-</item>
-<item>
-<title>Anthropic, 암호 깨기 금지를 사용정책 장치로 만들다</title>
-<link>https://insight.pheanor.com/blogs/2026-12-10-anthropic-crypto-safeguards.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-10-anthropic-crypto-safeguards.html</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0900</pubDate>
-<description>Anthropic이 12월 8일 사용정책을 고치고 사이버 세이프가드를 넓혀, Claude로 널리 쓰이는 암호를 깨는 신규·개선 방법을 개발하거나 그 기반이 되는 수학 문제를 푸는 일을 금지했습니다. 사흘 전에 나온 공동 성명이 발견을 알린 문장이었다면, 이번 변경은 그 발견을 실제로 다루는 방법을 정한 문서입니다. 아래에서는 그 판정이 옮겨 앉은 곳과,…</description>
-</item>
-<item>
-<title>FBI, ARTEX 공격 흔적 102개 IP 목록을 공개하다</title>
-<link>https://insight.pheanor.com/blogs/2026-12-10-fbi-artex-psa.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-10-fbi-artex-psa.html</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0900</pubDate>
-<description>FBI가 12월 5일 발행한 공개 경보(PSA)에서 AI 에이전트 프레임워크 ARTEX가 남기는 흔적을 식별 특성·102개 IP 주소 지표와 함께 공개했습니다. 원사건일은 같은 12월 5일이며, 이 글은 그 소식을 정리한 해설입니다. 목록과 특성이 정리돼 있어 방어 점검에 바로 대입할 수 있다는 게 쓸모입니다. 이 글에서 볼 자리는, 무엇이 바뀌었기에 침…</description>
-</item>
-<item>
-<title>구글 Nano Banana 3, 이미지 편집에 레이어를 넣다</title>
-<link>https://insight.pheanor.com/blogs/2026-12-10-nano-banana-3-layers.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-10-nano-banana-3-layers.html</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0900</pubDate>
-<description>구글이 12월 8일 이미지 모델 Nano Banana 3을 공개하고, 이미지 안의 개별 객체를 인식해 분리한 뒤 부분만 고치는 레이어 편집을 내놓았습니다. 요구한 내용이 바뀔 때마다 이미지 전체를 다시 그리던 이전 방식과 달리, 손대지 않은 부분이 그대로 남는 것이 이번 발표가 가리키는 변화입니다.</description>
-</item>
-<item>
-<title>fal의 HappyWan, 영상 45초를 한 번에 만들다</title>
-<link>https://insight.pheanor.com/blogs/2026-12-10-happywan-video-45s.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-10-happywan-video-45s.html</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0900</pubDate>
-<description>fal이 12월 7일 보도자료로 알리바바의 영상 생성 모델 HappyWan을 공개하면서, 한 번의 생성으로 최대 45초 영상을 뽑는 단일 패스 방식을 앞세웠습니다. 지금까지는 여러 클립을 이어 붙여 긴 장면을 만들었고, 그 이어 붙이는 수고가 얼마나 줄어드는지가 이 모델을 판단하는 첫 기준입니다.</description>
-</item>
-<item>
-<title>CIA가 AI 기업에 기밀을 나눠준다, 성명은 아직 없다</title>
-<link>https://insight.pheanor.com/blogs/2026-12-10-cia-ai-intel-sharing.html</link>
-<guid isPermaLink="true">https://insight.pheanor.com/blogs/2026-12-10-cia-ai-intel-sharing.html</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0900</pubDate>
-<description>미국 CIA가 주요 AI 기업에 일부 기밀 정보와 분석을 공유하기 시작했고, 워싱턴포스트는 그 목적을 중국에 대한 미국의 선두 유지로 전했습니다. 이 보도는 12월 8일자 기사로, 현직 관리 1명과 전직 관리 2명을 출처로 하고 있습니다. CIA 측의 공식 입장 발표는 아직 확인되지 않았습니다.</description>
 </item>
 </channel>
 </rss>

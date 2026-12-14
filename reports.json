@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-15",
+    "url": "2026-12-15-daily.html",
+    "title": "2026년 12월 15일 AI 인사이트",
+    "status": "ready_not_published",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "DeepSeek, 호출 이름과 가격을 그대로 두고 플래시 모델만 바꿨다",
+      "Group-IB 집계, AI 에이전트 침입 상반기 1개에서 54개 조직으로",
+      "구글 무료 Gemini agent, 결제·예약 전 사람 확인을 기본으로 두다",
+      "하버드 Math 55 등록 70명 사상 최대, 과제엔 AI 금지·구두 시험",
+      "AI 공격 프레임워크 Cairn, 50개 넘는 조직의 실전 공격에 쓰였다"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-15-deepseek-flash-1214.html",
+        "title": "DeepSeek, 호출 이름과 가격을 그대로 두고 플래시 모델만 바꿨다",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://api-docs.deepseek.com/zh-cn/updates/",
+        "source_label": "DeepSeek 공식 API 문서 업데이트 로그",
+        "source_published_at": "2026-12-14",
+        "content_kind": "news",
+        "visual": "c-agent-tools",
+        "cover_key": "c-agent-tools",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-15-group-ib-heist-on-autopilot.html",
+        "title": "Group-IB 집계, AI 에이전트 침입 상반기 1개에서 54개 조직으로",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/",
+        "source_label": "Group-IB 보도자료(Heist on Autopilot 보고서 발표분)",
+        "source_published_at": "2026-12-10",
+        "content_kind": "background",
+        "visual": "c-security",
+        "cover_key": "c-security",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-15-gemini-agent-rollout.html",
+        "title": "구글 무료 Gemini agent, 결제·예약 전 사람 확인을 기본으로 두다",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://gemini.google/overview/agent/",
+        "source_label": "Google 공식 제품 페이지",
+        "content_kind": "news",
+        "visual": "c-oversight",
+        "cover_key": "c-oversight",
+        "interest_group": "people-ai"
+      },
+      {
+        "url": "blogs/2026-12-15-harvard-math55-ai.html",
+        "title": "하버드 Math 55 등록 70명 사상 최대, 과제엔 AI 금지·구두 시험",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://archive.today/newest/https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+        "source_label": "WSJ 보도(archive.today 보존본 경유)",
+        "source_published_at": "2026-12-12",
+        "content_kind": "news",
+        "visual": "c-learning",
+        "cover_key": "c-learning",
+        "interest_group": "people-ai"
+      },
+      {
+        "url": "blogs/2026-12-15-zscaler-cairn-powerbi.html",
+        "title": "AI 공격 프레임워크 Cairn, 50개 넘는 조직의 실전 공격에 쓰였다",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack",
+        "source_label": "Zscaler ThreatLabz 연구 블로그",
+        "source_published_at": "2026-12-09",
+        "content_kind": "background",
+        "visual": "c-interface",
+        "cover_key": "c-interface",
+        "interest_group": "agents-execution"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "url": "2026-12-14-daily.html",
     "title": "2026년 12월 14일 AI 인사이트",
