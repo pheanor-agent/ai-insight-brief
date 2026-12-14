@@ -28,9 +28,10 @@ header.top a{color:inherit}
 header.top nav a{font-size:inherit;letter-spacing:0;text-transform:none}
 header.top .svc{font-size:1rem}header.top .sub{font-size:.9375rem}
 
-/* 옛 인사이트 쪽(일일 리포트·해설·질문별·지난 리포트)을 새 바탕에 맞추는 덧씌움.
+/* 옛 쪽은 밝은 화면 전용이라 다크 토큰을 여기서 밝은 값으로 되돌린다.
+   옛 인사이트 쪽(일일 리포트·해설·질문별·지난 리포트)을 새 바탕에 맞추는 덧씌움.
    mast.css = ai-base.css + 이 파일. 옛 style.css 뒤에 읽혀 토큰과 몇 부품만 바꾼다. */
-:root{--paper:#FAFAF8;--surface:#FFFFFF;--ink:#111111;--muted:#5A5A57;--green:#2B4FAA;--selected:#EFEFEC;--rust:#B5520F;--line:#BDBDB8;--night:#FAFAF8;--signal:#111111;--rust-soft:#EFEFEC}
+:root{color-scheme:light;--bg:#FAFAF8;--surface-2:#EFEFEC;--line-soft:#DEDDD8;--line-strong:#8A8984;--link:#2B4FAA;--focus:#2B4FAA;--paper:#FAFAF8;--surface:#FFFFFF;--ink:#111111;--muted:#5A5A57;--green:#2B4FAA;--selected:#EFEFEC;--rust:#B5520F;--line:#BDBDB8;--night:#FAFAF8;--signal:#111111;--rust-soft:#EFEFEC}
 body{background:var(--bg)!important;color:var(--ink)}
 /* 날짜 머리: 검은 띠 대신 종이 바탕 제목 */
 .issue-band{background:transparent!important;color:var(--ink)!important;min-height:0!important;padding-top:48px!important;padding-bottom:16px!important;border-bottom:1px solid var(--line)}
