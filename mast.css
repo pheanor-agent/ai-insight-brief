@@ -71,6 +71,14 @@ details.all-list>summary{cursor:pointer;padding:16px 0;font-weight:700}
 /* 작은 안내 글도 본문 대비 4.5 이상 */
 .fiction-disclosure,.fiction-disclosure a,.issue-meta,.editorial-room main p{color:var(--muted)!important;opacity:1!important}
 .editorial-room main p:not([class]){color:var(--ink)!important}
+/* 해설 글 끝: 이 글 뒤에 이어진 이슈 · 같은 주제의 다른 글(JOB-6269) */
+.after-read{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin:40px 0 8px;border-top:2px solid var(--ink);padding-top:18px}
+.after-read h2{font-size:1.0625rem;margin:0 0 8px}
+.after-read ul{list-style:none;margin:0;padding:0}
+.after-read li{padding:8px 0;border-bottom:1px solid var(--line-soft);line-height:1.5}
+.after-read li a{font-weight:650;text-decoration:none;color:var(--ink)}.after-read li a:hover{text-decoration:underline}
+.after-read small{display:block;color:var(--muted);font-size:.8125rem;margin-top:2px}
+@media (max-width:720px){.after-read{grid-template-columns:1fr;gap:20px}}
 
 /* 생성 파일: design/tools/make_legacy_dark.py — 손으로 고치지 않는다. */
 @media (prefers-color-scheme:dark){
