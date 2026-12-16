@@ -1,5 +1,105 @@
 [
   {
+    "date": "2026-12-16",
+    "url": "2026-12-16-daily.html",
+    "title": "2026년 12월 16일 AI 인사이트",
+    "status": "publication_candidate_not_published",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "AI-Hulud 웜, 에이전트 설정 파일로 44분 만에 저장소 345개를 감염시키다",
+      "NVIDIA, 반복 판단용 8B decision model을 오픈으로 공개하다",
+      "comma.ai openpilot 1.0, 규칙 없이 배운 주행으로 335개 차종에 실리다",
+      "Google Lyria 4, 다시 뽑던 곡을 섹션·가사 단위로 고치다",
+      "Perplexity, 에이전트 API에 브라우저를 넣다 — 검색·fetch 밖의 페이지 조작이 표준으로",
+      "CMA, 조사 진행 중 WhatsApp에 제3자 AI 에이전트 허용을 요구하다"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-16-ai-hulud-agent-config-worm.html",
+        "title": "AI-Hulud 웜, 에이전트 설정 파일로 44분 만에 저장소 345개를 감염시키다",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://www.air.security/blog-posts/ai-hulud",
+        "source_label": "AIR Research Lab 보고서",
+        "source_published_at": "2026-12-10",
+        "content_kind": "follow_up",
+        "visual": "c-security",
+        "cover_key": "c-security",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-16-nvidia-nemotron-3-5-decision.html",
+        "title": "NVIDIA, 반복 판단용 8B decision model을 오픈으로 공개하다",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+        "source_label": "NVIDIA 개발자 블로그",
+        "source_published_at": "2026-12-15",
+        "content_kind": "news",
+        "visual": "c-agent-tools",
+        "cover_key": "c-agent-tools",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-16-openpilot-1-0.html",
+        "title": "comma.ai openpilot 1.0, 규칙 없이 배운 주행으로 335개 차종에 실리다",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://blog.comma.ai/openpilot1.0/",
+        "source_label": "comma.ai 공식 블로그",
+        "content_kind": "news",
+        "visual": "c-simulation",
+        "cover_key": "c-simulation"
+      },
+      {
+        "url": "blogs/2026-12-16-lyria-4-music.html",
+        "title": "Google Lyria 4, 다시 뽑던 곡을 섹션·가사 단위로 고치다",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+        "source_label": "Google DeepMind 공식 블로그",
+        "source_published_at": "2026-12-15",
+        "content_kind": "news",
+        "visual": "c-creative",
+        "cover_key": "c-creative",
+        "interest_group": "people-ai"
+      },
+      {
+        "url": "blogs/2026-12-16-perplexity-agent-browser.html",
+        "title": "Perplexity, 에이전트 API에 브라우저를 넣다 — 검색·fetch 밖의 페이지 조작이 표준으로",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+        "source_label": "Perplexity 공식 블로그",
+        "source_published_at": "2026-12-10",
+        "content_kind": "news",
+        "visual": "c-interface",
+        "cover_key": "c-interface",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-16-cma-whatsapp-agents.html",
+        "title": "CMA, 조사 진행 중 WhatsApp에 제3자 AI 에이전트 허용을 요구하다",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+        "source_label": "TechCrunch 보도",
+        "source_published_at": "2026-12-15",
+        "content_kind": "news",
+        "visual": "c-oversight",
+        "cover_key": "c-oversight",
+        "interest_group": "society-world"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "url": "2026-12-15-daily.html",
     "title": "2026년 12월 15일 AI 인사이트",
