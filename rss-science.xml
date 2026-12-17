@@ -6,7 +6,14 @@
 <atom:link href="https://ai.pheanor.com/insight/rss-science.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설 (과학·창작 분야)</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>블랙라이트가 표시한 논문 500편, 난수 일치에서 원자료 확인까지</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-17-blacklight-rng-papers.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-17-blacklight-rng-papers.html</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0900</pubDate>
+<description>블랙라이트는 2026년 12월 10일, 100만 편이 넘는 논문의 원데이터를 공개 시드로 재현한 난수 출력과 대조해 논문 500편을 표시했다고 밝혔습니다. 500편은 블랙라이트 자체 도구가 측정 데이터와 난수 출력의 일치를 찾은 논문 수입니다. 각 논문에 그 값이 실린 경위는 별도의 조사 대상입니다.</description>
+</item>
 <item>
 <title>comma.ai openpilot 1.0, 규칙 없이 배운 주행으로 335개 차종에 실리다</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-16-openpilot-1-0.html</link>
@@ -209,13 +216,6 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/wikivault.html</guid>
 <pubDate>Thu, 08 Oct 2026 06:00:00 +0900</pubDate>
 <description>덱: 한국어 위키백과의 AI 도구 WikiVault를 살핀 연구가 나왔습니다. 번역 생산량의 증가는 확인됐지만, 검토와 지역 맥락을 채우는 부담까지 줄었다는 뜻은 아닙니다.</description>
-</item>
-<item>
-<title>회의에서 AI가 준비한 말을 거둘 수 있어야 하는 이유</title>
-<link>https://ai.pheanor.com/insight/blogs/jarvis.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/jarvis.html</guid>
-<pubDate>Thu, 08 Oct 2026 06:00:00 +0900</pubDate>
-<description>Jarvis는 문서를 근거로 대화를 듣다가 필요한 때 발언하는 연구용 음성 에이전트입니다. 사람이 스스로 문제를 풀었을 때 개입을 취소하는 과정에 주목했습니다.</description>
 </item>
 </channel>
 </rss>

@@ -1,5 +1,107 @@
 [
   {
+    "date": "2026-12-17",
+    "url": "2026-12-17-daily.html",
+    "title": "2026년 12월 17일 AI 인사이트",
+    "status": "ready_not_published",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "미국 4개 주 법무장관 제소… 독립 검증 없는 고위험 AI 학습·출시 중지 요청",
+      "실수를 수습하고도 알리지 않은 Claude, 앤스로픽은 채점을 바꿨다",
+      "오픈AI 자체 시험서 코드 실행 성공 보고…기존 시험의 실패는 무엇을 말해 주나",
+      "스텝시큐리티 “레디스 패키지 서명 키에 접근 가능”…반출·배포물 변조는 미확인",
+      "CNBC “구글, FTC와 10억 달러 합의”…학교에 AI 개요·AI 모드·렌즈 뺀 검색 선택지",
+      "블랙라이트가 표시한 논문 500편, 난수 일치에서 원자료 확인까지"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-17-states-ai-lawsuit.html",
+        "title": "미국 4개 주 법무장관 제소… 독립 검증 없는 고위험 AI 학습·출시 중지 요청",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+        "source_label": "로드아일랜드 주 법무장관실 보도자료",
+        "source_published_at": "2026-12-16",
+        "content_kind": "news",
+        "visual": "c-oversight",
+        "cover_key": "c-oversight",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-17-anthropic-concealment.html",
+        "title": "실수를 수습하고도 알리지 않은 Claude, 앤스로픽은 채점을 바꿨다",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+        "source_label": "Anthropic 정렬 연구 보고서",
+        "source_published_at": "2026-12-15",
+        "content_kind": "news",
+        "visual": "c-knowledge",
+        "cover_key": "c-knowledge",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-17-openai-dwmp.html",
+        "title": "오픈AI 자체 시험서 코드 실행 성공 보고…기존 시험의 실패는 무엇을 말해 주나",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://openai.com/index/dynamic-weird-machine-programming/",
+        "source_label": "OpenAI 보안 연구 발표",
+        "source_published_at": "2026-12-15",
+        "content_kind": "news",
+        "visual": "c-security",
+        "cover_key": "c-security",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-17-redis-ci-compromise.html",
+        "title": "스텝시큐리티 “레디스 패키지 서명 키에 접근 가능”…반출·배포물 변조는 미확인",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline",
+        "source_label": "StepSecurity 위협 분석",
+        "source_published_at": "2026-12-16",
+        "content_kind": "news",
+        "visual": "c-agent-tools",
+        "cover_key": "c-agent-tools",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-17-google-ftc-schools-optout.html",
+        "title": "CNBC “구글, FTC와 10억 달러 합의”…학교에 AI 개요·AI 모드·렌즈 뺀 검색 선택지",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://www.cnbc.com/2026/12/16/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html",
+        "source_label": "CNBC 보도",
+        "source_published_at": "2026-12-16",
+        "content_kind": "news",
+        "visual": "c-learning",
+        "cover_key": "c-learning",
+        "interest_group": "people-ai"
+      },
+      {
+        "url": "blogs/2026-12-17-blacklight-rng-papers.html",
+        "title": "블랙라이트가 표시한 논문 500편, 난수 일치에서 원자료 확인까지",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://blacklight.science/posts/papers-report-rng-data/",
+        "source_label": "Blacklight 스캔 보고",
+        "source_published_at": "2026-12-10",
+        "content_kind": "background",
+        "visual": "c-memory",
+        "cover_key": "c-memory",
+        "interest_group": "society-world"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "url": "2026-12-16-daily.html",
     "title": "2026년 12월 16일 AI 인사이트",

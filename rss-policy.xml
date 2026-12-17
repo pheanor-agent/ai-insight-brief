@@ -6,7 +6,21 @@
 <atom:link href="https://ai.pheanor.com/insight/rss-policy.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설 (정책과 사회 분야)</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>미국 4개 주 법무장관 제소… 독립 검증 없는 고위험 AI 학습·출시 중지 요청</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-17-states-ai-lawsuit.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-17-states-ai-lawsuit.html</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0900</pubDate>
+<description>고위험 AI의 신규 학습과 출시 앞에 독립 검증이라는 관문을 세우자는 청구가 미국 4개 주 법무장관 이름으로 연방법원에 제소됐습니다.</description>
+</item>
+<item>
+<title>CNBC “구글, FTC와 10억 달러 합의”…학교에 AI 개요·AI 모드·렌즈 뺀 검색 선택지</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-17-google-ftc-schools-optout.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-17-google-ftc-schools-optout.html</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0900</pubDate>
+<description>구글이 미국 연방거래위원회(FTC)와 10억 달러에 합의하고 학교와 부모에게 일부 AI 검색 기능을 제외할 선택권을 주기로 했다고 CNBC가 보도했습니다. 학생에게 무엇이 달라지는지는 누가 어떤 설정을 바꾸느냐에 달려 있습니다. 학교 관리자가 고르는 검색 버전, 부모가 고르는 검색 옵션, 부모가 패밀리 링크에서 끄는 챗봇은 서로 다른 선택입니다.</description>
+</item>
 <item>
 <title>CMA, 조사 진행 중 WhatsApp에 제3자 AI 에이전트 허용을 요구하다</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-16-cma-whatsapp-agents.html</link>

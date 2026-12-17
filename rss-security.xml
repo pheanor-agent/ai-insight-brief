@@ -6,7 +6,14 @@
 <atom:link href="https://ai.pheanor.com/insight/rss-security.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설 (보안 분야)</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>스텝시큐리티 “레디스 패키지 서명 키에 접근 가능”…반출·배포물 변조는 미확인</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-17-redis-ci-compromise.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-17-redis-ci-compromise.html</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0900</pubDate>
+<description>스텝시큐리티는 12월 16일 공개한 분석에서 공격자가 레디스 엔지니어 두 명의 GitHub 계정을 이용해 빌드 자동화 작업을 추가했고, packages.redis.io 의 패키지 서명 키에 접근할 수 있었다고 보고했습니다. 저장소에서 시작된 침해가 배포 파일의 출처를 확인하는 서명 절차에까지 닿을 수 있었다는 분석입니다. 키가 실제로 반출됐거나 배포 파일…</description>
+</item>
 <item>
 <title>AI-Hulud 웜, 에이전트 설정 파일로 44분 만에 저장소 345개를 감염시키다</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-16-ai-hulud-agent-config-worm.html</link>
