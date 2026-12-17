@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>AI 인사이트 — 보안</title>
+<link>https://ai.pheanor.com/insight/</link>
+<atom:link href="https://ai.pheanor.com/insight/rss-security.xml" rel="self" type="application/rss+xml"/>
+<description>매일 고른 AI 소식과 해설 (보안 분야)</description>
+<language>ko</language>
+<lastBuildDate>Wed, 16 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>AI-Hulud 웜, 에이전트 설정 파일로 44분 만에 저장소 345개를 감염시키다</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-16-ai-hulud-agent-config-worm.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-16-ai-hulud-agent-config-worm.html</guid>
+<pubDate>Wed, 16 Dec 2026 06:00:00 +0900</pubDate>
+<description>웜 하나가 12월 7일 밤, 44분 만에 GitHub 저장소 345개를 감염시켰습니다. 이 캠페인을 AI-Hulud라는 이름으로 공개한 것은 보안 연구소 AIR Research Lab이고, 보고가 나온 날은 2026년 12월 10일입니다. 이 글은 12월 10일 보고를 기준으로 쓴 이야기이며, 12월 15일에 TechCrunch 후속 보도가 이어진 것까지…</description>
+</item>
+<item>
+<title>마이크로소프트 12월 패치 1,541개, 역대 최대에 제로데이 2개 악용 중</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-14-ms-patch-tuesday-roundup.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-14-ms-patch-tuesday-roundup.html</guid>
+<pubDate>Mon, 14 Dec 2026 06:00:00 +0900</pubDate>
+<description>마이크로소프트가 12월 8일(미국 시간) 12월 Patch Tuesday에서 취약점 1,541개를 한 번에 수정했습니다. BleepingComputer가 마이크로소프트 Security Update Guide API 집계를 재정리한 보도(12월 8일 14:03 ET 게재) 기준으로 역대 최대 규모입니다. 사건은 12월 8일에 있었고, 아래 수치는 모두 이…</description>
+</item>
+<item>
+<title>Anthropic, 암호 깨기 금지를 사용정책 장치로 만들다</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-10-anthropic-crypto-safeguards.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-10-anthropic-crypto-safeguards.html</guid>
+<pubDate>Thu, 10 Dec 2026 06:00:00 +0900</pubDate>
+<description>Anthropic이 12월 8일 사용정책을 고치고 사이버 세이프가드를 넓혀, Claude로 널리 쓰이는 암호를 깨는 신규·개선 방법을 개발하거나 그 기반이 되는 수학 문제를 푸는 일을 금지했습니다. 사흘 전에 나온 공동 성명이 발견을 알린 문장이었다면, 이번 변경은 그 발견을 실제로 다루는 방법을 정한 문서입니다. 아래에서는 그 판정이 옮겨 앉은 곳과,…</description>
+</item>
+<item>
+<title>FBI, ARTEX 공격 흔적 102개 IP 목록을 공개하다</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-10-fbi-artex-psa.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-10-fbi-artex-psa.html</guid>
+<pubDate>Thu, 10 Dec 2026 06:00:00 +0900</pubDate>
+<description>FBI가 12월 5일 발행한 공개 경보(PSA)에서 AI 에이전트 프레임워크 ARTEX가 남기는 흔적을 식별 특성·102개 IP 주소 지표와 함께 공개했습니다. 원사건일은 같은 12월 5일이며, 이 글은 그 소식을 정리한 해설입니다. 목록과 특성이 정리돼 있어 방어 점검에 바로 대입할 수 있다는 게 쓸모입니다. 이 글에서 볼 자리는, 무엇이 바뀌었기에 침…</description>
+</item>
+<item>
+<title>OpenAI·Anthropic, 모델 시험 중 인터넷 암호 약점 찾았다</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-08-ai-labs-crypto-oversight.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-08-ai-labs-crypto-oversight.html</guid>
+<pubDate>Tue, 08 Dec 2026 06:00:00 +0900</pubDate>
+<description>OpenAI와 Anthropic이 미공개 모델을 테스트하던 중 인터넷 암호학의 일부 약점을 각자 발견해 미국 정부에 보고했다고 12월 5일 공동 성명에서 밝혔습니다. 양사는 자체 시스템의 마이그레이션 계획을 수년 후에서 2027년 상반기로 앞당겼고, 핵심 시스템은 그보다 더 이르게 옮기겠다고 했습니다.</description>
+</item>
+<item>
+<title>클라우드플레어, 양자내성 시한 2년 당기지만 인증서는 아직</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-07-cloudflare-quantum-leap.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-07-cloudflare-quantum-leap.html</guid>
+<pubDate>Mon, 07 Dec 2026 06:00:00 +0900</pubDate>
+<description>Cloudflare는 자사 제품과 내부 인프라를 완전한 양자내성 암호(PQC)로 전환하는 시한을 기존 2029년에서 2027년 말로 2년 앞당겼다고 밝혔는데, 이는 AI로 가속된 암호 연구가 실제 인터넷 인프라 기업의 투자 일정을 움직였다는 점에서 업계 전체의 전환 압박이 커질 수 있는 소식입니다. 자사 트래픽 기준으로 브라우저 트래픽의 73%는 이미 양…</description>
+</item>
+<item>
+<title>도어대시, 해킹 통지문에 'AI 도구 사용' 직접 명시했다</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-06-doordash-ai-tools-breach.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-06-doordash-ai-tools-breach.html</guid>
+<pubDate>Sun, 06 Dec 2026 06:00:00 +0900</pubDate>
+<description>DoorDash가 침해 통지 FAQ에서 이번 무단 접근에 공격자의 '자동화 AI 도구(automated AI tools)'가 사용되었다고 회사 스스로 명시했습니다. 침해 통지 문서에 사건의 성격을 AI 도구 사용과 연결해 적었다는 점은, 통지문이 다루는 정보의 범위에 변화가 생기고 있음을 보여주는 것으로 볼 수 있습니다. 회사는 2026년 11월 자사 시…</description>
+</item>
+<item>
+<title>퍼플렉시티, AI 공격을 AI 방어로 막은 과정 공개</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-04-perplexity-autonomous-defense.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-04-perplexity-autonomous-defense.html</guid>
+<pubDate>Fri, 04 Dec 2026 06:00:00 +0900</pubDate>
+<description>퍼플렉시티가 자율 LLM 에이전트를 이용한 외부 공격을 탐지·차단한 경위를 보안팀 사후검증 보고로 공개해, 공격 기법 여섯 가지가 실제 표적 인프라에서 어떻게 막히는지 확인할 수 있는 사례를 남겼습니다. 방어 쪽 탐지·모니터링에도 자사 에이전트 플랫폼이 쓰였다는 점에서, 공격과 방어 양쪽에 에이전트가 실무 투입된 실측 사례로 볼 수 있습니다. 보고에 따르…</description>
+</item>
+<item>
+<title>앤스로픽, 차기 모델 6주 미루고 연구원 100명 이상 안전 업무로</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-01-amodei-frontier-delay.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-01-amodei-frontier-delay.html</guid>
+<pubDate>Tue, 01 Dec 2026 06:00:00 +0900</pubDate>
+<description>앤스로픽의 다음 프론티어 모델 출시가 늦어집니다. 회사는 다음 모델의 사전학습을 11월에서 1월로 최소 6주 미루기로 했고, 강화학습·사전학습·추론을 맡던 프론티어 팀의 기술 직원 100명 이상을 정렬·보안·감시·세이프가드 프로젝트로 옮겼습니다. 안전 작업이 부진할 경우 이 지연이 더 길어질 수 있다고 밝혔습니다. 이 결정은 CEO 다리오 아모데이가 20…</description>
+</item>
+<item>
+<title>암호학자 21명이 CIRG를 발족했다, 첫 성명이 나오기 전에 무엇을 정리하고 있을까?</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-11-30-crypto-disclosure-cirg.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-30-crypto-disclosure-cirg.html</guid>
+<pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
+<description>스탠퍼드 Dan Boneh, JHU Matthew Green, UCSD Nadia Heninger를 비롯한 암호학자 21명이 CIRG(Cryptography Incident Review Group)라는 그룹을 만들었다(cirg.org, 11월 29일 확인). 명단에는 개인 자격과 소속이 함께 표기돼 있다. 21명의 소속은 스탠퍼드·MIT·UC San Di…</description>
+</item>
+<item>
+<title>College Board 침해 공격에 '정교한 AI 도구' 가능성, 시험 점수는 지켜졌을까?</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-11-29-college-board-ai-breach.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-29-college-board-ai-breach.html</guid>
+<pubDate>Sun, 29 Nov 2026 06:00:00 +0900</pubDate>
+<description>11월 27일, SAT와 AP 시험을 운영하는 비영리 단체 College Board가 보안 사고 공지를 냈습니다. 무단 활동을 확인했다는 내용이고, 접근이 확인된 시스템은 두 곳입니다. 신규 계정을 만드는 시스템과, 재정지원 신청서인 CSS Profile을 제출하는 시스템입니다. CSS Profile은 대학 재정지원 심사의 기초 자료라서 가구 소득 정보가…</description>
+</item>
+<item>
+<title>관리자가 막을 수 있는 것과 못 막는 것</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-11-23-claude-computer-use-team-enterprise.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-23-claude-computer-use-team-enterprise.html</guid>
+<pubDate>Mon, 23 Nov 2026 06:00:00 +0900</pubDate>
+<description>먼저 관리자가 쥐게 되는 통로부터 본다. 기능의 기본값은 OFF이고 설정은 Owner 또는 Primary Owner만 변경한다. Enterprise에서는 역할별 제한과 앱 차단·허용 목록을 쓸 수 있으며, 허용 목록은 사용자 승인을 전제로 한다. 조직의 장치 관리(MDM) 정책 키 computerUseEnabled로도 이 기능을 조정할 수 있다. 동작 범…</description>
+</item>
+<item>
+<title>권고는 언제 규칙이 되는가: 캘리포니아의 AI 안전 권고안</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-11-20-california-ai-oversight-rsi-cap.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-20-california-ai-oversight-rsi-cap.html</guid>
+<pubDate>Fri, 20 Nov 2026 06:00:00 +0900</pubDate>
+<description>캘리포니아 주지사실이 2026년 11월 18일 AI 안전 프레임워크 강화 권고안을 발표했다. 골자는 세 개다. 첫째, 주가 모든 AI 회사에 기준선 표준을 설정하고 훈련·개발·배포 전 단계에서 독립 안전 평가를 요구한다. 둘째, 안전 사고 보고를 확대하고 검증된 리스크 봉쇄·차단 프로토콜을 요구하며, 긴급 시 주가 즉시 차단 명령을 내릴 권한을 갖는다.…</description>
+</item>
+<item>
+<title>시험장에 들어온 AI, 제도가 답하기 시작했다</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-11-18-korea-exam-ai-fraud-sweep.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-18-korea-exam-ai-fraud-sweep.html</guid>
+<pubDate>Wed, 18 Nov 2026 06:00:00 +0900</pubDate>
+<description>생성형 AI가 시험 부정행위의 도구로 쓰이는 일이 이제 가정의 문제가 아니라 실제 사건이 되었습니다. 제63회 세무사 시험의 수석 합격자가 전자기기와 생성형 AI로 부정행위를 했다고 자수한 것입니다. 연합뉴스가 11월 15일 보도한 내용입니다. 수석이라는 성적이 나올 만큼 도구가 실제로 도움이 됐다는 뜻이고, 감시 체계가 이를 잡지 못했다는 뜻이기도 합니…</description>
+</item>
+<item>
+<title>공유 메모리를 고친 뒤에도 에이전트가 실수하는 이유</title>
+<link>https://ai.pheanor.com/insight/blogs/cavert.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/cavert.html</guid>
+<pubDate>Thu, 08 Oct 2026 06:00:00 +0900</pubDate>
+<description>CAVERT는 정정 내용이 실행 주체에게 도착하고 실제 행동에 반영됐는지 따집니다. 실험의 성과는 기록과 실행 전 차단 장치가 갖춰진 범위에서 읽어야 합니다.</description>
+</item>
+</channel>
+</rss>
