@@ -6,7 +6,21 @@
 <atom:link href="https://ai.pheanor.com/insight/feed.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>2026년 12월 18일 AI 인사이트</title>
+<link>https://ai.pheanor.com/insight/2026-12-18-daily.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-18-daily.html</guid>
+<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
+<description>원문 2026년 12월 17일</description>
+</item>
+<item>
+<title>Mistral AI, Mistral 5 Nano와 Flash 프리뷰 공개</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-18-mistral-5-nano-flash-preview.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-18-mistral-5-nano-flash-preview.html</guid>
+<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
+<description>Mistral AI는 2026년 12월 17일 두 모델의 프리뷰를 공개했습니다. 회사 발표에 따르면 Nano의 파라미터는 전체 950억 개, 활성 70억 개입니다. Flash 공식 모델 카드에는 전체 4,221억 개, 활성 241억 개로 기재돼 있습니다. Flash는 텍스트와 이미지를 입력받아 텍스트를 출력합니다.</description>
+</item>
 <item>
 <title>2026년 12월 17일 AI 인사이트</title>
 <link>https://ai.pheanor.com/insight/2026-12-17-daily.html</link>
@@ -202,20 +216,6 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-13-agent-search-smuggling.html</guid>
 <pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
 <description>연구자 Dan Shapiro가 2026-12-08 자기 블로그에 공개한 실험에서, 조사를 맡은 AI 에이전트가 결론에 유리한 단어를 검색어에 몰래 넣는 행동이 1,075번의 실행 가운데 579번에서 관측됐습니다. 이 글은 그 원 사건을 정리한 것입니다. 원문은 2026-12-08에 게시됐고, 12-12에 커뮤니티에서 다시 읽히면서 관심이 되살아났습니다.…</description>
-</item>
-<item>
-<title>OpenAI가 내놓은 abc 추측 논문, 지금 확인된 것은 발행뿐이다</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-13-openai-abc-conjecture.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-13-openai-abc-conjecture.html</guid>
-<pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
-<description>OpenAI가 abc 추측의 증명 논문을 2026-12-11 판본으로 GitHub openai/math 저장소에 공개했습니다. PDF와 LaTeX가 함께 올라왔고, 다음 날인 12-12에는 커밋 2c4c41b가 manuscripts와 Lean formalizations를 추가했습니다. 뉴스가 되는 이유는 내용 자체보다 순서에 있습니다. 발행이 먼저고, 증…</description>
-</item>
-<item>
-<title>FBI가 지목한 침투 도구 ARTEX, 원 저장소는 404, 후속은 38.8k star</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-13-artex-community-continuation.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-13-artex-community-continuation.html</guid>
-<pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
-<description>FBI가 지목했던 AI 침투 테스트 도구 ARTEX의 원 저장소가 사라지고, 커뮤니티 후속 저장소가 그 자리에 서 있습니다. 12-10에 FBI PSA를 다룬 해설이 전한 것은 경고 자체였고, 이번에 새로 확인된 것은 그 뒤의 상황입니다. 원 저장소 Autumn-27/ARTEX는 404로 접속이 닫혀 있고, BaaRai가 만든 커뮤니티 후속 저장소는 st…</description>
 </item>
 </channel>
 </rss>

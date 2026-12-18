@@ -6,7 +6,14 @@
 <atom:link href="https://ai.pheanor.com/insight/rss-science.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설 (과학·창작 분야)</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>Mistral AI, Mistral 5 Nano와 Flash 프리뷰 공개</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-18-mistral-5-nano-flash-preview.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-18-mistral-5-nano-flash-preview.html</guid>
+<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
+<description>Mistral AI는 2026년 12월 17일 두 모델의 프리뷰를 공개했습니다. 회사 발표에 따르면 Nano의 파라미터는 전체 950억 개, 활성 70억 개입니다. Flash 공식 모델 카드에는 전체 4,221억 개, 활성 241억 개로 기재돼 있습니다. Flash는 텍스트와 이미지를 입력받아 텍스트를 출력합니다.</description>
+</item>
 <item>
 <title>블랙라이트가 표시한 논문 500편, 난수 일치에서 원자료 확인까지</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-17-blacklight-rng-papers.html</link>
@@ -209,13 +216,6 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-01-openai-ai-training-preference.html</guid>
 <pubDate>Sun, 01 Nov 2026 06:00:00 +0900</pubDate>
 <description>OpenAI는 10월 30일 웹사이트가 robots.txt 에 표시하는 공통 AI 학습 선호 신호를 존중하겠다고 발표했습니다. 여러 참여 사업자가 같은 신호를 읽도록 해, 사이트 운영자가 자신의 콘텐츠를 학습에 써도 되는지 반복해서 알리는 수고를 줄이려는 구상입니다. 구현 목표는 앞으로 수개월 내이며, 적용할 때 세부사항을 공개하겠다고 했습니다.</description>
-</item>
-<item>
-<title>위키백과 문서가 늘어난 뒤에도 남는 일</title>
-<link>https://ai.pheanor.com/insight/blogs/wikivault.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/wikivault.html</guid>
-<pubDate>Thu, 08 Oct 2026 06:00:00 +0900</pubDate>
-<description>덱: 한국어 위키백과의 AI 도구 WikiVault를 살핀 연구가 나왔습니다. 번역 생산량의 증가는 확인됐지만, 검토와 지역 맥락을 채우는 부담까지 줄었다는 뜻은 아닙니다.</description>
 </item>
 </channel>
 </rss>

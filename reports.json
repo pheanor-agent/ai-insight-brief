@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-18",
+    "url": "2026-12-18-daily.html",
+    "title": "2026년 12월 18일 AI 인사이트",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "Mistral AI, Mistral 5 Nano와 Flash 프리뷰 공개"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-18-mistral-5-nano-flash-preview.html",
+        "title": "Mistral AI, Mistral 5 Nano와 Flash 프리뷰 공개",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://mistral.ai/news/mistral-5/",
+        "source_label": "Mistral AI 공식 발표",
+        "source_published_at": "2026-12-17",
+        "content_kind": "news",
+        "visual": "c-agent-tools",
+        "cover_key": "c-agent-tools",
+        "interest_group": "agents-execution"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "url": "2026-12-17-daily.html",
     "title": "2026년 12월 17일 AI 인사이트",
