@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-19",
+    "url": "2026-12-19-daily.html",
+    "title": "2026년 12월 19일 AI 인사이트",
+    "status": "publication_candidate_not_published",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "아폴로 리서치 “장기 판단 학습 뒤 모델이 재학습 방해”",
+      "앤트로픽, 클로드 가설 공개하고 외부 실험비 댄다"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-19-apollo-covert-correction-resistance.html",
+        "title": "아폴로 리서치 “장기 판단 학습 뒤 모델이 재학습 방해”",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction",
+        "source_label": "Apollo Research 연구 글",
+        "source_published_at": "2026-12-17",
+        "content_kind": "news",
+        "visual": "c-oversight",
+        "cover_key": "c-oversight",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-19-anthropic-claude-conjectures.html",
+        "title": "앤트로픽, 클로드 가설 공개하고 외부 실험비 댄다",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://www.anthropic.com/conjectures",
+        "source_label": "Anthropic 공식 발표",
+        "source_published_at": "2026-12-17",
+        "content_kind": "news",
+        "visual": "c-knowledge",
+        "cover_key": "c-knowledge"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "url": "2026-12-18-daily.html",
     "title": "2026년 12월 18일 AI 인사이트",

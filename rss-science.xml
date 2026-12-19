@@ -6,7 +6,14 @@
 <atom:link href="https://ai.pheanor.com/insight/rss-science.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설 (과학·창작 분야)</description>
 <language>ko</language>
-<lastBuildDate>Fri, 18 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>앤트로픽, 클로드 가설 공개하고 외부 실험비 댄다</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-19-anthropic-claude-conjectures.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-19-anthropic-claude-conjectures.html</guid>
+<pubDate>Sat, 19 Dec 2026 06:00:00 +0900</pubDate>
+<description>앤트로픽은 클로드를 활용해 만든 생물학 가설 수백 건을 공개하고, 외부 연구팀이 이를 실험으로 검증하도록 최대 1억 달러 규모의 지원 프로그램을 발표했습니다.</description>
+</item>
 <item>
 <title>Mistral AI, Mistral 5 Nano와 Flash 프리뷰 공개</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-18-mistral-5-nano-flash-preview.html</link>
@@ -209,13 +216,6 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-02-trust-after-error-briefing.html</guid>
 <pubDate>Mon, 02 Nov 2026 06:00:00 +0900</pubDate>
 <description>AI를 덜 믿게 됐다는 응답과 다시 쓰겠다는 의향이 한 설문에서 함께 보고됐습니다. 2026년 10월 27일 SAGE에 게재된 연구의 저자들은 AI의 흔한 부정확성에 관한 안내문 뒤에 자기보고 신뢰가 유의하게 낮아졌지만, 가상 학업 상황에서의 재사용 의향은 높게 나타났다고 설명했습니다.</description>
-</item>
-<item>
-<title>AI 학습 선호를 한 번에 전하려는 OpenAI의 계획</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-11-01-openai-ai-training-preference.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-01-openai-ai-training-preference.html</guid>
-<pubDate>Sun, 01 Nov 2026 06:00:00 +0900</pubDate>
-<description>OpenAI는 10월 30일 웹사이트가 robots.txt 에 표시하는 공통 AI 학습 선호 신호를 존중하겠다고 발표했습니다. 여러 참여 사업자가 같은 신호를 읽도록 해, 사이트 운영자가 자신의 콘텐츠를 학습에 써도 되는지 반복해서 알리는 수고를 줄이려는 구상입니다. 구현 목표는 앞으로 수개월 내이며, 적용할 때 세부사항을 공개하겠다고 했습니다.</description>
 </item>
 </channel>
 </rss>
