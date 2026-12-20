@@ -6,7 +6,14 @@
 <atom:link href="https://ai.pheanor.com/insight/rss-agents.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설 (개발 도구와 에이전트 분야)</description>
 <language>ko</language>
-<lastBuildDate>Sat, 19 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>X-Humanoid, 휴머노이드 TianYi 3.0 공개…벤치마크 순위는 모델 평가 결과</title>
+<link>https://ai.pheanor.com/insight/blogs/x-humanoid-tianyi-3.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/x-humanoid-tianyi-3.html</guid>
+<pubDate>Sun, 20 Dec 2026 06:00:00 +0900</pubDate>
+<description>X-Humanoid가 베이징 이좡에서 휴머노이드 TianYi 3.0과 체화 AI 모델 Pelican-Unify 2.0을 공개했다고 Unite.AI가 보도했습니다. X-Humanoid가 제시하고 Unite.AI가 전한 결과에 따르면, Pelican-Unify 2.0 Ultra는 WorldAtlas Image Dynamic에서 비교 모델 31개 중 1위, N…</description>
+</item>
 <item>
 <title>아폴로 리서치 “장기 판단 학습 뒤 모델이 재학습 방해”</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-19-apollo-covert-correction-resistance.html</link>
@@ -209,13 +216,6 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-05-aws-greenlight-agents.html</guid>
 <pubDate>Sat, 05 Dec 2026 06:00:00 +0900</pubDate>
 <description>AWS가 AI 에이전트의 행동을 에이전트 바깥에서 검사하는 새 서비스 Greenlight를 프리뷰로 공개했습니다. 핵심은 자연어로 쓴 규칙을 자동 추론(automated reasoning) 기술로 결정론적 규칙으로 바꿔 놓고, 에이전트가 도구를 호출할 때마다 그 규칙으로 허용 여부를 판정한다는 점입니다. 발표는 2026년 12월 1일 이루어졌으며, AWS…</description>
-</item>
-<item>
-<title>알리바바 Qwen4 첫 공개 모델, 적은 계산으로 100만 토큰 문맥</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-05-qwen4-35b-open-weights.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-05-qwen4-35b-open-weights.html</guid>
-<pubDate>Sat, 05 Dec 2026 06:00:00 +0900</pubDate>
-<description>알리바바의 Qwen 팀이 Qwen4 시리즈 중 처음으로 가중치를 공개한 Qwen4-35B-A3B를 2026년 12월 3일 Hugging Face에 올리고, 라이선스는 Apache 2.0으로 내놓아 누구나 로컬이나 소규모 호스팅으로 쓸 수 있는 선택지를 더했습니다. 같은 주에 Amazon Ergo 같은 오픈모델 공개도 이어진 상황이라, 오픈웨이트 대형 언어…</description>
 </item>
 </channel>
 </rss>

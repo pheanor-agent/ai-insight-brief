@@ -1,5 +1,62 @@
 [
   {
+    "date": "2026-12-20",
+    "url": "2026-12-20-daily.html",
+    "title": "2026년 12월 20일 AI 인사이트",
+    "status": "publication_candidate_not_published",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "Node.js 프로젝트, JSON 파싱 취약점 수정…26 계열 수정판 26.15.1",
+      "X-Humanoid, 휴머노이드 TianYi 3.0 공개…벤치마크 순위는 모델 평가 결과",
+      "CNBC “엔비디아, GPU 임대업체에 납품 후에도 고객 심사 요구”"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/nodejs-json-parse-rce.html",
+        "title": "Node.js 프로젝트, JSON 파싱 취약점 수정…26 계열 수정판 26.15.1",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+        "source_label": "Node.js 프로젝트 공식 공지",
+        "source_published_at": "2026-12-17",
+        "content_kind": "news",
+        "visual": "c-security",
+        "cover_key": "c-security",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/x-humanoid-tianyi-3.html",
+        "title": "X-Humanoid, 휴머노이드 TianYi 3.0 공개…벤치마크 순위는 모델 평가 결과",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://www.unite.ai/x-humanoid-launches-tianyi-3-0-at-global-ecosystem-conference/",
+        "source_label": "Unite.AI 보도",
+        "source_published_at": "2026-12-19",
+        "content_kind": "news",
+        "visual": "c-agent-tools",
+        "cover_key": "c-agent-tools",
+        "interest_group": "people-ai"
+      },
+      {
+        "url": "blogs/nvidia-neocloud-export-vetting.html",
+        "title": "CNBC “엔비디아, GPU 임대업체에 납품 후에도 고객 심사 요구”",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://www.unite.ai/nvidia-seeks-downstream-vetting-and-violation-reports-from-neoclouds/",
+        "source_label": "Unite.AI 보도(CNBC 인용)",
+        "source_published_at": "2026-12-18",
+        "content_kind": "news",
+        "visual": "c-oversight",
+        "cover_key": "c-oversight",
+        "interest_group": "society-world"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "url": "2026-12-19-daily.html",
     "title": "2026년 12월 19일 AI 인사이트",
