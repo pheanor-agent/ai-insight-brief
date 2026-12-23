@@ -6,7 +6,28 @@
 <atom:link href="https://ai.pheanor.com/insight/rss-agents.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설 (개발 도구와 에이전트 분야)</description>
 <language>ko</language>
-<lastBuildDate>Sun, 20 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>문샷, 키미 K3.2 플래시 공개…앱부터 순차 적용, API·가중치는 추후</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-23-kimi-k32-flash.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-23-kimi-k32-flash.html</guid>
+<pubDate>Wed, 23 Dec 2026 06:00:00 +0900</pubDate>
+<description>문샷 AI는 일상 작업용 키미 K3.2 플래시를 공개하고 앱부터 순차 적용한다고 밝혔습니다. API 이용과 모델 가중치 제공은 각각 추후 예정입니다. 앱에서 모델을 시험할 수 있는 시점과 사내 문서 처리 시스템에 API로 연결할 수 있는 시점은 별개입니다.</description>
+</item>
+<item>
+<title>앤트로픽, 클로드 오퍼스 5.6·소넷 5.6 발표…소넷은 무료 기본 모델</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-23-claude-56.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-23-claude-56.html</guid>
+<pubDate>Wed, 23 Dec 2026 06:00:00 +0900</pubDate>
+<description>앤트로픽은 2026년 12월 21일 코딩·분석·설계용 클로드 오퍼스 5.6과 소넷 5.6을 발표했습니다. 회사는 오퍼스 5.6의 가격을 이전 모델인 오퍼스 5.5와 같게 유지하고, 소넷 5.6은 무료 기본 모델로 제공한다고 밝혔습니다. 이 발표만으로 API 호출이나 외부 코딩 도구에서도 소넷을 무료로 쓸 수 있다고 볼 수는 없습니다. 팀에서 시험하기 전에…</description>
+</item>
+<item>
+<title>오픈AI, GPT-Ada를 활용한 우주론·입자물리 연구 두 편 소개</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-23-gpt-ada-physics.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-23-gpt-ada-physics.html</guid>
+<pubDate>Wed, 23 Dec 2026 06:00:00 +0900</pubDate>
+<description>오픈AI는 2026년 12월 21일 물리학자들이 GPT-Ada를 활용한 프리프린트(정식 출판 전 공개 원고) 두 편을 소개했습니다. 두 편은 오픈AI가 소개한 연구 사례의 수로, 모델의 정확도나 연구 시간 단축을 보여주는 지표가 아닙니다. 독립 연구진이 결과를 재현했는지, 실험으로 결과를 뒷받침했는지는 오픈AI 소개 글에서 확인되지 않습니다.</description>
+</item>
 <item>
 <title>X-Humanoid, 휴머노이드 TianYi 3.0 공개…벤치마크 순위는 모델 평가 결과</title>
 <link>https://ai.pheanor.com/insight/blogs/x-humanoid-tianyi-3.html</link>
@@ -195,27 +216,6 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-07-openai-alignment-measurement.html</guid>
 <pubDate>Mon, 07 Dec 2026 06:00:00 +0900</pubDate>
 <description>OpenAI가 AI 모델이 개발자와 사용자가 의도한 대로 행동하는지, 이른바 정렬(alignment) 진전을 어떻게 재고 있는지를 공식 블로그에 공개하면서, 어떤 단일 지표로도 정렬을 신뢰할 수 없다고 스스로 명시했습니다. 이는 모델을 쓰거나 만드는 쪽이 평가 점수 하나로 안전을 판단하지 말아야 한다는 뜻으로 읽히는 대목입니다. 특정 점수나 성과 발표가…</description>
-</item>
-<item>
-<title>SGLang 1.0, 소비자용 16GB GPU로 167GB 모델을 돌린다</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-06-sglang-1-0-release.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-06-sglang-1-0-release.html</guid>
-<pubDate>Sun, 06 Dec 2026 06:00:00 +0900</pubDate>
-<description>오픈소스 추론 프레임워크 SGLang이 버전 1.0.0을 발표하며, 167GB짜리 대형 모델을 소비자용 16GB GPU에서 구동할 수 있는 길을 공식 릴리스에 담았습니다. 값비싼 데이터센터 장비 없이도 대형 MoE 모델을 다루려는 개인·소규모 운영자에게 실질적인 선택지가 늘어난 변화입니다. 릴리스 노트는 2026년 12월 4일경 GitHub에 게시되었고,…</description>
-</item>
-<item>
-<title>마이크로소프트 음성 인식, 1시간 분량 0.10달러에 6초 미만</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-06-mai-transcribe-2-5.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-06-mai-transcribe-2-5.html</guid>
-<pubDate>Sun, 06 Dec 2026 06:00:00 +0900</pubDate>
-<description>마이크로소프트가 신규 음성 인식 모델 MAI-Transcribe-2.5를 공개하며 오디오 1시간당 0.10달러라는 가격 기준선을 내걸었습니다. 이 모델은 2026년 12월 3일 공개 미리보기(public preview)로 나왔고 65개 언어를 지원하며, Azure Foundry와 OpenRouter, Vercel을 통해 이용할 수 있습니다. 통화 분석·자…</description>
-</item>
-<item>
-<title>AWS 그린라이트, 에이전트 통제를 프롬프트 밖으로 옮겼다</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-05-aws-greenlight-agents.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-05-aws-greenlight-agents.html</guid>
-<pubDate>Sat, 05 Dec 2026 06:00:00 +0900</pubDate>
-<description>AWS가 AI 에이전트의 행동을 에이전트 바깥에서 검사하는 새 서비스 Greenlight를 프리뷰로 공개했습니다. 핵심은 자연어로 쓴 규칙을 자동 추론(automated reasoning) 기술로 결정론적 규칙으로 바꿔 놓고, 에이전트가 도구를 호출할 때마다 그 규칙으로 허용 여부를 판정한다는 점입니다. 발표는 2026년 12월 1일 이루어졌으며, AWS…</description>
 </item>
 </channel>
 </rss>

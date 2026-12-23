@@ -6,13 +6,41 @@
 <atom:link href="https://ai.pheanor.com/insight/feed.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설</description>
 <language>ko</language>
-<lastBuildDate>Sun, 20 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>2026년 12월 23일 AI 인사이트</title>
+<link>https://ai.pheanor.com/insight/2026-12-23-daily.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-23-daily.html</guid>
+<pubDate>Wed, 23 Dec 2026 06:00:00 +0900</pubDate>
+<description>원문 2026년 12월 22일</description>
+</item>
+<item>
+<title>문샷, 키미 K3.2 플래시 공개…앱부터 순차 적용, API·가중치는 추후</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-23-kimi-k32-flash.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-23-kimi-k32-flash.html</guid>
+<pubDate>Wed, 23 Dec 2026 06:00:00 +0900</pubDate>
+<description>문샷 AI는 일상 작업용 키미 K3.2 플래시를 공개하고 앱부터 순차 적용한다고 밝혔습니다. API 이용과 모델 가중치 제공은 각각 추후 예정입니다. 앱에서 모델을 시험할 수 있는 시점과 사내 문서 처리 시스템에 API로 연결할 수 있는 시점은 별개입니다.</description>
+</item>
+<item>
+<title>앤트로픽, 클로드 오퍼스 5.6·소넷 5.6 발표…소넷은 무료 기본 모델</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-23-claude-56.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-23-claude-56.html</guid>
+<pubDate>Wed, 23 Dec 2026 06:00:00 +0900</pubDate>
+<description>앤트로픽은 2026년 12월 21일 코딩·분석·설계용 클로드 오퍼스 5.6과 소넷 5.6을 발표했습니다. 회사는 오퍼스 5.6의 가격을 이전 모델인 오퍼스 5.5와 같게 유지하고, 소넷 5.6은 무료 기본 모델로 제공한다고 밝혔습니다. 이 발표만으로 API 호출이나 외부 코딩 도구에서도 소넷을 무료로 쓸 수 있다고 볼 수는 없습니다. 팀에서 시험하기 전에…</description>
+</item>
+<item>
+<title>오픈AI, GPT-Ada를 활용한 우주론·입자물리 연구 두 편 소개</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-23-gpt-ada-physics.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-23-gpt-ada-physics.html</guid>
+<pubDate>Wed, 23 Dec 2026 06:00:00 +0900</pubDate>
+<description>오픈AI는 2026년 12월 21일 물리학자들이 GPT-Ada를 활용한 프리프린트(정식 출판 전 공개 원고) 두 편을 소개했습니다. 두 편은 오픈AI가 소개한 연구 사례의 수로, 모델의 정확도나 연구 시간 단축을 보여주는 지표가 아닙니다. 독립 연구진이 결과를 재현했는지, 실험으로 결과를 뒷받침했는지는 오픈AI 소개 글에서 확인되지 않습니다.</description>
+</item>
 <item>
 <title>2026년 12월 20일 AI 인사이트</title>
 <link>https://ai.pheanor.com/insight/2026-12-20-daily.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-20-daily.html</guid>
 <pubDate>Sun, 20 Dec 2026 06:00:00 +0900</pubDate>
-<description>Node.js 26.15.1 수정판 출시 2026년 12월 17일</description>
+<description>원문 발표일 확인 안 됨</description>
 </item>
 <item>
 <title>Node.js 프로젝트, JSON 파싱 취약점 수정…26 계열 수정판 26.15.1</title>
@@ -188,34 +216,6 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-15-group-ib-heist-on-autopilot.html</guid>
 <pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
 <description>Group-IB가 2026년 12월 10일 보고서 'Heist on Autopilot'에서 금융 조직을 겨냥한 AI 에이전트 기반 침입의 산업 규모를 집계해 공개했습니다. 보고서에는 단일 사건에서 복구한 에이전트 로그도 실렸는데, 에이전트는 54시간 동안 활동하며 템플릿 2,000개 이상과 스크립트 약 400개를 남겼고 1,560만 레코드에 도달했습니다.…</description>
-</item>
-<item>
-<title>구글 무료 Gemini agent, 결제·예약 전 사람 확인을 기본으로 두다</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-15-gemini-agent-rollout.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-15-gemini-agent-rollout.html</guid>
-<pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
-<description>구글이 Gemini 공식 제품 페이지에 새 Gemini agent를 공개했습니다. 하나로 이어지는 대화에서 백그라운드 작업을 맡기고, 앱 가로질러 작업을 위임하는 개인용 에이전트입니다. 다만 정식 출시 발표라고 쓰기는 어렵습니다. 페이지에는 발표 날짜가 없고, 상단 'Coming soon' 배지와 FAQ의 'rolling out' 표기가 나란히 남아 있습…</description>
-</item>
-<item>
-<title>하버드 Math 55 등록 70명 사상 최대, 과제엔 AI 금지·구두 시험</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-15-harvard-math55-ai.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-15-harvard-math55-ai.html</guid>
-<pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
-<description>하버드의 최고 난도 수학 수업 Math 55a에 70명이 등록해 사상 최대를 기록했습니다. AI가 수학 문제를 풀어 내는 해에 신청이 줄기는커녕 늘었고, 같은 시기 수학과는 과제에서 AI 사용을 금지하고 대면·구두 시험으로 평가를 옮겼습니다. WSJ가 12월 12일 21시(동부시간)에 발행한 보도(Ben Cohen)가 이 교육 현장을 정리했습니다. 12월…</description>
-</item>
-<item>
-<title>AI 공격 프레임워크 Cairn, 50개 넘는 조직의 실전 공격에 쓰였다</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-15-zscaler-cairn-powerbi.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-15-zscaler-cairn-powerbi.html</guid>
-<pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
-<description>Zscaler ThreatLabz가 2026년 12월 9일 블로그에서 중국어권 공격자의 AI 지원 캠페인 분석을 공개했습니다. 분석에 따르면 공격자는 오픈소스 에이전틱 공격 프레임워크 Cairn과 Claude Code 하네스를 조합해 50개가 넘는 조직을 공격했고, DeepSeek-Flash-Cyber라 부르는 모델을 공식 DeepSeek API 경유로…</description>
-</item>
-<item>
-<title>2026년 12월 14일 AI 인사이트</title>
-<link>https://ai.pheanor.com/insight/2026-12-14-daily.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-14-daily.html</guid>
-<pubDate>Mon, 14 Dec 2026 06:00:00 +0900</pubDate>
-<description>원문 2026년 12월 11일</description>
 </item>
 </channel>
 </rss>
