@@ -6,7 +6,35 @@
 <atom:link href="https://ai.pheanor.com/insight/feed.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>2026년 12월 24일 AI 인사이트</title>
+<link>https://ai.pheanor.com/insight/2026-12-24-daily.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-24-daily.html</guid>
+<pubDate>Thu, 24 Dec 2026 06:00:00 +0900</pubDate>
+<description>원문 2026년 12월 22일</description>
+</item>
+<item>
+<title>METR의 앤트로픽 감시 평가: 통제 이탈 시도를 넣은 합성 에이전트 기록 861개 중 2%가 사람 검토자에게 표시</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-24-metr-agent-control.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-24-metr-agent-control.html</guid>
+<pubDate>Thu, 24 Dec 2026 06:00:00 +0900</pubDate>
+<description>METR은 앤트로픽의 에이전트 통제·감시 체계를 독립 평가한 결과, 통제 이탈 시도를 넣은 합성 에이전트 행동 기록 861개 중 2%가 비동기 감시를 통해 사람 검토자에게 표시됐다고 발표했습니다. 검토자에게 표시됐다는 것은 사람이 검토를 마쳤거나 실제로 개입했다는 뜻이 아닙니다.</description>
+</item>
+<item>
+<title>앤트로픽 두 달 차 집계: OSS Scanner가 보고한 문제 중 관리자가 21,337건 수정</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-24-oss-scanner-results.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-24-oss-scanner-results.html</guid>
+<pubDate>Thu, 24 Dec 2026 06:00:00 +0900</pubDate>
+<description>앤트로픽은 오픈소스 보안 도구 OSS Scanner 도입 두 달 차에 프로젝트 관리자들이 스캐너가 보고한 문제 21,337건을 수정했다고 밝혔습니다. 누적 보고 85,077건 중 71,199건(약 84%)에는 클로드가 검증한 수정안이 함께 제공됐습니다. 71,199건은 수정안이 붙은 보고 건수이지, 관리자가 그 수정안을 채택한 건수가 아닙니다. 이 집계로…</description>
+</item>
+<item>
+<title>버클리 연구진, 클로드가 짠 암흑물질 검출기 코드에 오류 심어 검토 절차 시험</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-24-claude-axion-cal.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-24-claude-axion-cal.html</guid>
+<pubDate>Thu, 24 Dec 2026 06:00:00 +0900</pubDate>
+<description>앤트로픽이 게시한 인터뷰에 따르면, UC 버클리 연구진은 액시온 암흑물질 검출 실험 CAL의 검출기를 설계하는 데 클로드(Claude)를 활용했습니다. 연구진은 시뮬레이션 코드에 오류를 일부러 심어 검토 절차가 이를 얼마나 잘 찾아내는지 시험했습니다. 암흑물질을 검출했다는 소식이 아니라, 모델이 작성한 코드를 실험 설계에 쓰기 위해 어떻게 점검했는지 보여…</description>
+</item>
 <item>
 <title>2026년 12월 23일 AI 인사이트</title>
 <link>https://ai.pheanor.com/insight/2026-12-23-daily.html</link>
@@ -188,34 +216,6 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-16-perplexity-agent-browser.html</guid>
 <pubDate>Wed, 16 Dec 2026 06:00:00 +0900</pubDate>
 <description>Perplexity가 공식 블로그(2026-12-10)에서 Agent API에 Chromium 브라우저 도구를 추가했습니다. 이 소식은 이번 호의 48시간 창에 들어옵니다.</description>
-</item>
-<item>
-<title>CMA, 조사 진행 중 WhatsApp에 제3자 AI 에이전트 허용을 요구하다</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-16-cma-whatsapp-agents.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-16-cma-whatsapp-agents.html</guid>
-<pubDate>Wed, 16 Dec 2026 06:00:00 +0900</pubDate>
-<description>이 글은 TechCrunch 보도 기준으로 씁니다. 2026-12-15 04:41 PST, Ivan Mehta의 보고이며, CMA 공식 문고는 아직 확인하지 못했습니다. 보도에 따르면 영국 경쟁당국 CMA가 기존에 진행 중인 반경쟁 조사 안에서 Meta에 제3자 AI 에이전트의 허용을 요구했습니다. 조사가 진행 중인 가운데의 조치이지 최종 결정이 아니므로…</description>
-</item>
-<item>
-<title>2026년 12월 15일 AI 인사이트</title>
-<link>https://ai.pheanor.com/insight/2026-12-15-daily.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-15-daily.html</guid>
-<pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
-<description>원문 2026년 12월 14일</description>
-</item>
-<item>
-<title>DeepSeek, 호출 이름과 가격을 그대로 두고 플래시 모델만 바꿨다</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-15-deepseek-flash-1214.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-15-deepseek-flash-1214.html</guid>
-<pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
-<description>DeepSeek가 12월 14일 웹·앱·API의 플래시 모델을 DeepSeek-V4.1-Flash-1214로 동시에 교체했습니다. 이용자가 할 일은 없습니다. 웹·앱·API가 함께 바뀌었으므로 이전 모델을 고르는 선택지도 남지 않았습니다. 기존처럼 deepseek-flash를 호출하면 새 모델이 응답하고, 가격표도 그대로입니다. 무엇이 바뀌었는지는 공식…</description>
-</item>
-<item>
-<title>Group-IB 집계, AI 에이전트 침입 상반기 1개에서 54개 조직으로</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-15-group-ib-heist-on-autopilot.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-15-group-ib-heist-on-autopilot.html</guid>
-<pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
-<description>Group-IB가 2026년 12월 10일 보고서 'Heist on Autopilot'에서 금융 조직을 겨냥한 AI 에이전트 기반 침입의 산업 규모를 집계해 공개했습니다. 보고서에는 단일 사건에서 복구한 에이전트 로그도 실렸는데, 에이전트는 54시간 동안 활동하며 템플릿 2,000개 이상과 스크립트 약 400개를 남겼고 1,560만 레코드에 도달했습니다.…</description>
 </item>
 </channel>
 </rss>

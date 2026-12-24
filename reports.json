@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-24",
+    "url": "2026-12-24-daily.html",
+    "title": "2026년 12월 24일 AI 인사이트",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "METR의 앤트로픽 감시 평가: 통제 이탈 시도를 넣은 합성 에이전트 기록 861개 중 2%가 사람 검토자에게 표시",
+      "앤트로픽 두 달 차 집계: OSS Scanner가 보고한 문제 중 관리자가 21,337건 수정",
+      "버클리 연구진, 클로드가 짠 암흑물질 검출기 코드에 오류 심어 검토 절차 시험"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-24-metr-agent-control.html",
+        "title": "METR의 앤트로픽 감시 평가: 통제 이탈 시도를 넣은 합성 에이전트 기록 861개 중 2%가 사람 검토자에게 표시",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+        "source_label": "METR 독립 평가 보고",
+        "source_published_at": "2026-12-22",
+        "content_kind": "news",
+        "visual": "c-oversight",
+        "cover_key": "c-oversight",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-24-oss-scanner-results.html",
+        "title": "앤트로픽 두 달 차 집계: OSS Scanner가 보고한 문제 중 관리자가 21,337건 수정",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+        "source_label": "Anthropic 연구 보고",
+        "source_published_at": "2026-12-22",
+        "content_kind": "follow_up",
+        "visual": "c-security",
+        "cover_key": "c-security",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-24-claude-axion-cal.html",
+        "title": "버클리 연구진, 클로드가 짠 암흑물질 검출기 코드에 오류 심어 검토 절차 시험",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+        "source_label": "Anthropic 연구 인터뷰",
+        "source_published_at": "2026-12-22",
+        "content_kind": "news",
+        "visual": "c-learning",
+        "cover_key": "c-learning",
+        "interest_group": "people-ai"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "url": "2026-12-23-daily.html",
     "title": "2026년 12월 23일 AI 인사이트",

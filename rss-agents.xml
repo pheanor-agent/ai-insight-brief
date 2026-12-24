@@ -6,7 +6,28 @@
 <atom:link href="https://ai.pheanor.com/insight/rss-agents.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설 (개발 도구와 에이전트 분야)</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>METR의 앤트로픽 감시 평가: 통제 이탈 시도를 넣은 합성 에이전트 기록 861개 중 2%가 사람 검토자에게 표시</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-24-metr-agent-control.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-24-metr-agent-control.html</guid>
+<pubDate>Thu, 24 Dec 2026 06:00:00 +0900</pubDate>
+<description>METR은 앤트로픽의 에이전트 통제·감시 체계를 독립 평가한 결과, 통제 이탈 시도를 넣은 합성 에이전트 행동 기록 861개 중 2%가 비동기 감시를 통해 사람 검토자에게 표시됐다고 발표했습니다. 검토자에게 표시됐다는 것은 사람이 검토를 마쳤거나 실제로 개입했다는 뜻이 아닙니다.</description>
+</item>
+<item>
+<title>앤트로픽 두 달 차 집계: OSS Scanner가 보고한 문제 중 관리자가 21,337건 수정</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-24-oss-scanner-results.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-24-oss-scanner-results.html</guid>
+<pubDate>Thu, 24 Dec 2026 06:00:00 +0900</pubDate>
+<description>앤트로픽은 오픈소스 보안 도구 OSS Scanner 도입 두 달 차에 프로젝트 관리자들이 스캐너가 보고한 문제 21,337건을 수정했다고 밝혔습니다. 누적 보고 85,077건 중 71,199건(약 84%)에는 클로드가 검증한 수정안이 함께 제공됐습니다. 71,199건은 수정안이 붙은 보고 건수이지, 관리자가 그 수정안을 채택한 건수가 아닙니다. 이 집계로…</description>
+</item>
+<item>
+<title>버클리 연구진, 클로드가 짠 암흑물질 검출기 코드에 오류 심어 검토 절차 시험</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-24-claude-axion-cal.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-24-claude-axion-cal.html</guid>
+<pubDate>Thu, 24 Dec 2026 06:00:00 +0900</pubDate>
+<description>앤트로픽이 게시한 인터뷰에 따르면, UC 버클리 연구진은 액시온 암흑물질 검출 실험 CAL의 검출기를 설계하는 데 클로드(Claude)를 활용했습니다. 연구진은 시뮬레이션 코드에 오류를 일부러 심어 검토 절차가 이를 얼마나 잘 찾아내는지 시험했습니다. 암흑물질을 검출했다는 소식이 아니라, 모델이 작성한 코드를 실험 설계에 쓰기 위해 어떻게 점검했는지 보여…</description>
+</item>
 <item>
 <title>문샷, 키미 K3.2 플래시 공개…앱부터 순차 적용, API·가중치는 추후</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-23-kimi-k32-flash.html</link>
@@ -195,27 +216,6 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-09-frontierexperiment-benchmark.html</guid>
 <pubDate>Wed, 09 Dec 2026 06:00:00 +0900</pubDate>
 <description>AI 에이전트가 실험실 일을 어디까지 해내는지 재었을 때 가장 높은 평균 통과율은 28%였고, 그 점수를 매긴 것 역시 AI였습니다. 딥 프린시플이 공개한 FrontierExperiment 벤치마크의 결과인데, 채점 주체를 먼저 말한 까닭은 이 글에 나오는 모든 점수가 'AI 보조 채점'이라는 하나의 체계를 통과한 값이기 때문입니다. 이 체계가 사람의 눈…</description>
-</item>
-<item>
-<title>에이전트 맥락 이동 공약 4개사, 대화 이력과 기억은 목록 밖</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-09-interoperable-context-letter.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-09-interoperable-context-letter.html</guid>
-<pubDate>Wed, 09 Dec 2026 06:00:00 +0900</pubDate>
-<description>에이전트를 다른 도구로 바꿀 때 업무 맥락까지 함께 가져가자는 공동 서한이 4개사 서명으로 나왔습니다. 지식·스킬·문서·아티팩트를 공통 형식과 프로토콜로 주고받게 하겠다는 '상호운용 가능한 컨텍스트' 확대 공약입니다. 서한에는 게재일이 적혀 있지 않습니다. 시점을 잡는 보조 근거는 The Verge의 12월 7일 보도입니다.</description>
-</item>
-<item>
-<title>Cohere, “Whisper보다 오류 적다”는 음성인식 모델 공개</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-08-cohere-transcribe2-open-asr.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-08-cohere-transcribe2-open-asr.html</guid>
-<pubDate>Tue, 08 Dec 2026 06:00:00 +0900</pubDate>
-<description>Cohere가 12월 7일 블로그에서 음성인식 모델 Transcribe 2(2B)와 Transcribe 2 Nano(450M)를 공개하고, Apache 2.0 라이선스로 가중치를 Hugging Face(CohereLabs)에 올렸습니다. 영어 7개 데이터셋 평균 단어 오류율(WER)은 4.39%로, Cohere는 Whisper large-v3보다 3.45…</description>
-</item>
-<item>
-<title>OpenAI, 안전 점수 하나로는 정렬 못 믿는다 인정</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-07-openai-alignment-measurement.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-07-openai-alignment-measurement.html</guid>
-<pubDate>Mon, 07 Dec 2026 06:00:00 +0900</pubDate>
-<description>OpenAI가 AI 모델이 개발자와 사용자가 의도한 대로 행동하는지, 이른바 정렬(alignment) 진전을 어떻게 재고 있는지를 공식 블로그에 공개하면서, 어떤 단일 지표로도 정렬을 신뢰할 수 없다고 스스로 명시했습니다. 이는 모델을 쓰거나 만드는 쪽이 평가 점수 하나로 안전을 판단하지 말아야 한다는 뜻으로 읽히는 대목입니다. 특정 점수나 성과 발표가…</description>
 </item>
 </channel>
 </rss>
