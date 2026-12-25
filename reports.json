@@ -1,5 +1,76 @@
 [
   {
+    "date": "2026-12-25",
+    "url": "2026-12-25-daily.html",
+    "title": "2026년 12월 25일 AI 인사이트",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "칩 소프트웨어 최적화 맡은 OpenAI의 EIM-1 기반 에이전트들, 가상 결혼식까지 열었다",
+      "피겨, 로봇 400대의 설거지 실패를 훈련에 쓴다",
+      "Z.ai, 같은 층을 두 번 쓰는 GLM-5.4 가중치 공개",
+      "오픈AI, 안전케이스 승인 없으면 연구 추론도 막는다"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-25-eim1-agent-creative-behavior.html",
+        "title": "칩 소프트웨어 최적화 맡은 OpenAI의 EIM-1 기반 에이전트들, 가상 결혼식까지 열었다",
+        "writer": "김하늘",
+        "author_url": null,
+        "fictional_writer": false,
+        "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "source_label": "OpenAI 연구 보고서",
+        "source_published_at": "2026-12-23",
+        "content_kind": "news",
+        "visual": "c-creative",
+        "cover_key": "c-creative",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-25-figure-loop-real-world-rl.html",
+        "title": "피겨, 로봇 400대의 설거지 실패를 훈련에 쓴다",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+        "source_label": "Figure 공식 발표",
+        "source_published_at": "2026-12-22",
+        "content_kind": "news",
+        "visual": "c-simulation",
+        "cover_key": "c-simulation",
+        "interest_group": "society-world"
+      },
+      {
+        "url": "blogs/2026-12-25-glm54-open-weights.html",
+        "title": "Z.ai, 같은 층을 두 번 쓰는 GLM-5.4 가중치 공개",
+        "writer": "박도윤",
+        "author_url": null,
+        "fictional_writer": false,
+        "source_url": "https://huggingface.co/zai-org/GLM-5.4",
+        "source_label": "Hugging Face 모델 공개",
+        "source_published_at": "2026-12-23",
+        "content_kind": "news",
+        "visual": "c-knowledge",
+        "cover_key": "c-knowledge",
+        "interest_group": "society-world"
+      },
+      {
+        "url": "blogs/2026-12-25-openai-safety-cases-mandatory.html",
+        "title": "오픈AI, 안전케이스 승인 없으면 연구 추론도 막는다",
+        "writer": "박도윤",
+        "author_url": null,
+        "fictional_writer": false,
+        "source_url": "https://openai.com/index/openai-safety-cases-update/",
+        "source_label": "OpenAI 공식 블로그",
+        "source_published_at": "2026-12-22",
+        "content_kind": "news",
+        "visual": "c-oversight",
+        "cover_key": "c-oversight",
+        "interest_group": "agents-execution"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "url": "2026-12-24-daily.html",
     "title": "2026년 12월 24일 AI 인사이트",

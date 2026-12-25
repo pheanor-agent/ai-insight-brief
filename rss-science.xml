@@ -6,7 +6,14 @@
 <atom:link href="https://ai.pheanor.com/insight/rss-science.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설 (과학·창작 분야)</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>피겨, 로봇 400대의 설거지 실패를 훈련에 쓴다</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-25-figure-loop-real-world-rl.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-25-figure-loop-real-world-rl.html</guid>
+<pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
+<description>피겨가 자사 휴머노이드 로봇 400대로 설거지와 식기세척기 작업을 반복하는 연구시설 ‘더 루프’를 공개했습니다. 실제 식기를 다루며 얻은 성공과 실패를 한곳에 모으고, 그 경험으로 수정한 동작을 다시 로봇에 적용하는 시설입니다.</description>
+</item>
 <item>
 <title>버클리 연구진, 클로드가 짠 암흑물질 검출기 코드에 오류 심어 검토 절차 시험</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-24-claude-axion-cal.html</link>
@@ -209,13 +216,6 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-26-xpeng-iron-turing.html</guid>
 <pubDate>Thu, 26 Nov 2026 06:00:00 +0900</pubDate>
 <description>자유도 76, 촉각 센서 1,500곳 이상. 이것이 인간형 로봇 IRON의 공개 사양이고, 2027년 일정이 회사 계획으로 함께 적혀 나왔습니다. XPENG은 11월 25일 광저우에서 여덟 번째 AI Day "ORIGIN"을 열고 Turing Physical AI Architecture(VLA 3.0)를 공개했으며, IRON을 이 행사에서 처음 선보였습니…</description>
-</item>
-<item>
-<title>Anthropic과 OpenAI가 같은 날 VP≠VNP 증명을 내놓았다, 사람 수학자는 한 명도 검증하지 않았다</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-11-25-vp-vnp-machine-proofs.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-25-vp-vnp-machine-proofs.html</guid>
-<pubDate>Wed, 25 Nov 2026 06:00:00 +0900</pubDate>
-<description>2026년 11월 23일, 두 회사가 같은 문제의 증명을 GitHub에 올렸습니다. VP≠VNP는 P vs NP의 산술 회로 버전을 다루는 문제입니다. Anthropic은 저장소 anthropics/formal-math에 vp-vnp를 추가했고, OpenAI는 github.com/openai/math의 preprints에 "VP and VNP are di…</description>
 </item>
 </channel>
 </rss>

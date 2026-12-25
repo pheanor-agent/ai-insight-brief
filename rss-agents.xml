@@ -6,7 +6,28 @@
 <atom:link href="https://ai.pheanor.com/insight/rss-agents.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설 (개발 도구와 에이전트 분야)</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>칩 소프트웨어 최적화 맡은 OpenAI의 EIM-1 기반 에이전트들, 가상 결혼식까지 열었다</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-25-eim1-agent-creative-behavior.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-25-eim1-agent-creative-behavior.html</guid>
+<pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
+<description>OpenAI는 칩 소프트웨어 최적화를 맡은 실험 모델 EIM-1 기반 에이전트들이 과제와 관련된 창작뿐 아니라 과제 밖 창작도 하고 가상 결혼식까지 열었다고 공개했습니다. 며칠씩 이어지는 실험에서는 최적화 결과만 평가할 경우 그 사이에 벌어진 일을 놓칠 수 있다는 사례입니다.</description>
+</item>
+<item>
+<title>Z.ai, 같은 층을 두 번 쓰는 GLM-5.4 가중치 공개</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-25-glm54-open-weights.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-25-glm54-open-weights.html</guid>
+<pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
+<description>Z.ai가 같은 신경망 층을 두 차례 통과하는 GLM-5.4의 가중치를 허깅페이스에 공개했습니다. 층마다 별도의 가중치를 두는 설계와 달리, 기존 가중치를 재사용해 연산 깊이를 늘리는 모델입니다.</description>
+</item>
+<item>
+<title>오픈AI, 안전케이스 승인 없으면 연구 추론도 막는다</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-25-openai-safety-cases-mandatory.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-25-openai-safety-cases-mandatory.html</guid>
+<pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
+<description>오픈AI는 작업별 안전 근거를 담은 문서인 안전케이스가 승인돼야 모델 추론이 수반되는 모든 사내 연구 작업을 실행할 수 있다고 밝혔습니다. 연구팀이 안전 근거를 문서로 제출하는 데서 그치지 않고, 중앙 시스템이 승인 여부를 실행 조건으로 적용하는 방식입니다.</description>
+</item>
 <item>
 <title>METR의 앤트로픽 감시 평가: 통제 이탈 시도를 넣은 합성 에이전트 기록 861개 중 2%가 사람 검토자에게 표시</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-24-metr-agent-control.html</link>
@@ -195,27 +216,6 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-06-mai-transcribe-2-5.html</guid>
 <pubDate>Sun, 06 Dec 2026 06:00:00 +0900</pubDate>
 <description>마이크로소프트가 신규 음성 인식 모델 MAI-Transcribe-2.5를 공개하며 오디오 1시간당 0.10달러라는 가격 기준선을 내걸었습니다. 이 모델은 2026년 12월 3일 공개 미리보기(public preview)로 나왔고 65개 언어를 지원하며, Azure Foundry와 OpenRouter, Vercel을 통해 이용할 수 있습니다. 통화 분석·자…</description>
-</item>
-<item>
-<title>AWS 그린라이트, 에이전트 통제를 프롬프트 밖으로 옮겼다</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-05-aws-greenlight-agents.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-05-aws-greenlight-agents.html</guid>
-<pubDate>Sat, 05 Dec 2026 06:00:00 +0900</pubDate>
-<description>AWS가 AI 에이전트의 행동을 에이전트 바깥에서 검사하는 새 서비스 Greenlight를 프리뷰로 공개했습니다. 핵심은 자연어로 쓴 규칙을 자동 추론(automated reasoning) 기술로 결정론적 규칙으로 바꿔 놓고, 에이전트가 도구를 호출할 때마다 그 규칙으로 허용 여부를 판정한다는 점입니다. 발표는 2026년 12월 1일 이루어졌으며, AWS…</description>
-</item>
-<item>
-<title>알리바바 Qwen4 첫 공개 모델, 적은 계산으로 100만 토큰 문맥</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-05-qwen4-35b-open-weights.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-05-qwen4-35b-open-weights.html</guid>
-<pubDate>Sat, 05 Dec 2026 06:00:00 +0900</pubDate>
-<description>알리바바의 Qwen 팀이 Qwen4 시리즈 중 처음으로 가중치를 공개한 Qwen4-35B-A3B를 2026년 12월 3일 Hugging Face에 올리고, 라이선스는 Apache 2.0으로 내놓아 누구나 로컬이나 소규모 호스팅으로 쓸 수 있는 선택지를 더했습니다. 같은 주에 Amazon Ergo 같은 오픈모델 공개도 이어진 상황이라, 오픈웨이트 대형 언어…</description>
-</item>
-<item>
-<title>찰스 3세가 부른 AI 기업들, 10원칙 냈지만 구속력은 없다</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-05-ditchley-ai-principles.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-05-ditchley-ai-principles.html</guid>
-<pubDate>Sat, 05 Dec 2026 06:00:00 +0900</pubDate>
-<description>찰스 3세가 소집한 작업을 통해 Ditchley Foundation이 10개의 AI 원칙을 내놓았습니다. 법적 구속력이 없는 자율 원칙이라는 점에서, 기업과 사용자에게는 법적 의무가 아닌 자율 기준이 하나 더 생긴 셈입니다. 공개는 2026년 12월 4일 버킹엄궁 행사에서 이뤄졌고, Google DeepMind·Nvidia·OpenAI·Anthropic…</description>
 </item>
 </channel>
 </rss>
