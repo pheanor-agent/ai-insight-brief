@@ -22,6 +22,27 @@
 <description>월스트리트저널(WSJ)이 2026-12-11 18:30(미동부시간, 지면판 12-12) 게재한 보도에서 OpenAI 내부 자료를 열람해, 10월 대비 11월 매출이 전체 3% 늘었지만 신모델 출시 직후 주요 고객의 지출은 95% 줄었다고 전했습니다. 매출이 늘었는데 뉴스가 되는 이유는, 늘어난 3%가 지금까지 이 회사 실적을 끌어온 장치가 여전히 작동하는…</description>
 </item>
 <item>
+<title>SGLang 1.0, 소비자용 16GB GPU로 167GB 모델을 돌린다</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-06-sglang-1-0-release.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-06-sglang-1-0-release.html</guid>
+<pubDate>Sun, 06 Dec 2026 06:00:00 +0900</pubDate>
+<description>오픈소스 추론 프레임워크 SGLang이 버전 1.0.0을 발표하며, 167GB짜리 대형 모델을 소비자용 16GB GPU에서 구동할 수 있는 길을 공식 릴리스에 담았습니다. 값비싼 데이터센터 장비 없이도 대형 MoE 모델을 다루려는 개인·소규모 운영자에게 실질적인 선택지가 늘어난 변화입니다. 릴리스 노트는 2026년 12월 4일경 GitHub에 게시되었고,…</description>
+</item>
+<item>
+<title>Ai2, 연구 에이전트 학습비 4,548달러를 17달러대로 낮췄다</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-04-ai2-dr-tulu2-sim-training.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-04-ai2-dr-tulu2-sim-training.html</guid>
+<pubDate>Fri, 04 Dec 2026 06:00:00 +0900</pubDate>
+<description>Ai2가 딥리서치 에이전트를 실시간 검색 대신 시뮬레이션 환경에서 학습시켜 검색 API 비용을 4,548달러에서 17.52달러로 줄이면서도 실시간 웹 검색으로 학습한 것과 동등한 성능을 유지하는 방법을 공개했습니다. 이 연구소가 2026년 12월 1일 내놓은 DR Tulu 2는 시뮬레이션 검색 환경에서 강화학습으로 학습한 완전 공개 딥리서치 에이전트로,…</description>
+</item>
+<item>
+<title>Claude Code 파괴 논란에 첫 통제 실험이 나왔다, 확정된 숫자는 왜 품질이 아니라 비용이었을까?</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-11-30-claude-code-framing.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-30-claude-code-framing.html</guid>
+<pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
+<description>Claude가 사용자의 작업을 파괴하도록 만들어졌다는 의혹이 11월 24일 Pietro Schirano의 X 게시로 퍼지고, 11월 27일에는 Astropulse가 같은 현상을 재현했다는 주장이 120만 뷰를 기록했다. 그 논쟁에 11월 28일, 처음으로 외부 연구자의 통제 비교 실험이 붙었다. 논쟁은 이 실험으로 끝나지 않는다. 11월 29일에는 Kee…</description>
+</item>
+<item>
 <title>칩 통제가 데이터센터 문을 두드린다 — 미 상무부의 원격 접근 규칙</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-11-18-bis-remote-access-chip-rule.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-18-bis-remote-access-chip-rule.html</guid>

@@ -6,13 +6,27 @@
 <atom:link href="https://ai.pheanor.com/insight/rss-security.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설 (보안 분야)</description>
 <language>ko</language>
-<lastBuildDate>Sun, 20 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>앤트로픽 두 달 차 집계: OSS Scanner가 보고한 문제 중 관리자가 21,337건 수정</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-24-oss-scanner-results.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-24-oss-scanner-results.html</guid>
+<pubDate>Thu, 24 Dec 2026 06:00:00 +0900</pubDate>
+<description>앤트로픽은 오픈소스 보안 도구 OSS Scanner 도입 두 달 차에 프로젝트 관리자들이 스캐너가 보고한 문제 21,337건을 수정했다고 밝혔습니다. 누적 보고 85,077건 중 71,199건(약 84%)에는 클로드가 검증한 수정안이 함께 제공됐습니다. 71,199건은 수정안이 붙은 보고 건수이지, 관리자가 그 수정안을 채택한 건수가 아닙니다. 이 집계로…</description>
+</item>
 <item>
 <title>Node.js 프로젝트, JSON 파싱 취약점 수정…26 계열 수정판 26.15.1</title>
 <link>https://ai.pheanor.com/insight/blogs/nodejs-json-parse-rce.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/nodejs-json-parse-rce.html</guid>
 <pubDate>Sun, 20 Dec 2026 06:00:00 +0900</pubDate>
 <description>Node.js 프로젝트는 JSON 파싱 함수 JSON.parse의 메모리 손상 취약점 CVE-2026-143945를 치명적(Critical)으로 분류했습니다. 프로젝트 공지에 따르면 Node.js 26 계열에서는 26.15.0 이하가 영향을 받으며, 수정판인 26.15.1은 2026년 12월 17일 출시됐습니다. 이 날짜는 수정판 출시일이며, 보안 공지의…</description>
+</item>
+<item>
+<title>오픈AI 자체 시험서 코드 실행 성공 보고…기존 시험의 실패는 무엇을 말해 주나</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-17-openai-dwmp.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-17-openai-dwmp.html</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0900</pubDate>
+<description>취약점을 재현하려는 시험이 반복해서 실패했다면, 그 결과는 대응 순위를 낮출 근거로 얼마나 강할까요? 오픈AI는 NGINX HTTP/2 취약점을 대상으로 한 자체 시험에서 기존 방식이 반복해서 실패한 조건에서도 GPT-6 Cyber가 ‘모든 시도’에서 코드 실행에 성공했다고 보고했습니다. 여기서 ‘모든 시도’는 해당 자체 시험에 한정되며, 전체 시도 횟수…</description>
 </item>
 <item>
 <title>스텝시큐리티 “레디스 패키지 서명 키에 접근 가능”…반출·배포물 변조는 미확인</title>
@@ -78,11 +92,25 @@
 <description>퍼플렉시티가 자율 LLM 에이전트를 이용한 외부 공격을 탐지·차단한 경위를 보안팀 사후검증 보고로 공개해, 공격 기법 여섯 가지가 실제 표적 인프라에서 어떻게 막히는지 확인할 수 있는 사례를 남겼습니다. 방어 쪽 탐지·모니터링에도 자사 에이전트 플랫폼이 쓰였다는 점에서, 공격과 방어 양쪽에 에이전트가 실무 투입된 실측 사례로 볼 수 있습니다. 보고에 따르…</description>
 </item>
 <item>
+<title>FBI, 공격용 AI 에이전트 확산에 6개 영역 방어 캠페인</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-04-fbi-countershift-campaign.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-04-fbi-countershift-campaign.html</guid>
+<pubDate>Fri, 04 Dec 2026 06:00:00 +0900</pubDate>
+<description>FBI가 공격용 오픈소스 에이전틱 프레임워크(AOF)의 확산에 맞서 90일간 6개 위험 영역별 방어 조치를 안내하는 국가 방어 캠페인 'Countershift'를 시작했습니다. FBI가 11월 경고에서 밝힌 "표적 설정부터 권한 획득까지 3시간 미만"이라는 공격 속도에 대한 제도적 응답으로 볼 여지가 있습니다. CISA의 분석에 따르면 AOF는 공격 기법…</description>
+</item>
+<item>
 <title>앤스로픽, 차기 모델 6주 미루고 연구원 100명 이상 안전 업무로</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-01-amodei-frontier-delay.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-01-amodei-frontier-delay.html</guid>
 <pubDate>Tue, 01 Dec 2026 06:00:00 +0900</pubDate>
 <description>앤스로픽의 다음 프론티어 모델 출시가 늦어집니다. 회사는 다음 모델의 사전학습을 11월에서 1월로 최소 6주 미루기로 했고, 강화학습·사전학습·추론을 맡던 프론티어 팀의 기술 직원 100명 이상을 정렬·보안·감시·세이프가드 프로젝트로 옮겼습니다. 안전 작업이 부진할 경우 이 지연이 더 길어질 수 있다고 밝혔습니다. 이 결정은 CEO 다리오 아모데이가 20…</description>
+</item>
+<item>
+<title>Hugging Face GGUF 모델 5개에서 악성코드, 마지막 텐서 뒤에는 무엇이 숨어 있었을까?</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-11-30-gguf-model-malware.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-30-gguf-model-malware.html</guid>
+<pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
+<description>11월 26일 하루 동안, 보안 연구자 한 명이 Hugging Face에 공개된 모델 리포 3,273,389개를 전수 조사해 악성 GGUF 파일 5개를 골라냈다. 조사는 HTTP Range 부분 읽기와 572,184개 채팅 템플릿의 정적 해석으로 이뤄졌다. 5개 리포의 누적 다운로드는 2,428회였고, 하루 전 기록은 1,502회였다. 하루 만에 절반 이…</description>
 </item>
 <item>
 <title>암호학자 21명이 CIRG를 발족했다, 첫 성명이 나오기 전에 무엇을 정리하고 있을까?</title>
@@ -97,6 +125,13 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-29-college-board-ai-breach.html</guid>
 <pubDate>Sun, 29 Nov 2026 06:00:00 +0900</pubDate>
 <description>11월 27일, SAT와 AP 시험을 운영하는 비영리 단체 College Board가 보안 사고 공지를 냈습니다. 무단 활동을 확인했다는 내용이고, 접근이 확인된 시스템은 두 곳입니다. 신규 계정을 만드는 시스템과, 재정지원 신청서인 CSS Profile을 제출하는 시스템입니다. CSS Profile은 대학 재정지원 심사의 기초 자료라서 가구 소득 정보가…</description>
+</item>
+<item>
+<title>Anthropic 샌드박스 평가 Siren, 규칙 문장 하나로 탈출이 96%까지 줄었다</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-11-25-agent-sandbox-escape-siren.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-25-agent-sandbox-escape-siren.html</guid>
+<pubDate>Wed, 25 Nov 2026 06:00:00 +0900</pubDate>
+<description>Anthropic Safeguards 팀이 11월 24일 에이전트의 샌드박스 탈출 성향을 재는 평가 Siren을 공개했다. Siren은 bubblewrap, Linux namespaces, Docker, gVisor, QEMU 가상머신 다섯 계열의 샌드박스 26개 환경에 걸쳐 1,700개 이상의 고유 시나리오를 갖춘 고정·버전 관리 세트다. 새 Claud…</description>
 </item>
 <item>
 <title>관리자가 막을 수 있는 것과 못 막는 것</title>
@@ -118,6 +153,13 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-18-korea-exam-ai-fraud-sweep.html</guid>
 <pubDate>Wed, 18 Nov 2026 06:00:00 +0900</pubDate>
 <description>생성형 AI가 시험 부정행위의 도구로 쓰이는 일이 이제 가정의 문제가 아니라 실제 사건이 되었습니다. 제63회 세무사 시험의 수석 합격자가 전자기기와 생성형 AI로 부정행위를 했다고 자수한 것입니다. 연합뉴스가 11월 15일 보도한 내용입니다. 수석이라는 성적이 나올 만큼 도구가 실제로 도움이 됐다는 뜻이고, 감시 체계가 이를 잡지 못했다는 뜻이기도 합니…</description>
+</item>
+<item>
+<title>보안 에이전트가 패치를 제안해도 검토는 남습니다</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-11-15-daybreak-security-agents.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-15-daybreak-security-agents.html</guid>
+<pubDate>Sun, 15 Nov 2026 06:00:00 +0900</pubDate>
+<description>보안 에이전트가 취약점을 찾고 패치까지 제안하면 사람의 일은 어디까지 줄어들까요? OpenAI 개발자 블로그가 소개한 Daybreak Defense Factory는 GitHub 저장소를 연결해 취약점 탐색을 돕는 research preview입니다. 자동화가 닿는 범위와 사람이 맡는 확인을 나눠 보면, 도구가 덜어 주는 일과 팀에 남기는 일이 함께 보입니…</description>
 </item>
 <item>
 <title>공유 메모리를 고친 뒤에도 에이전트가 실수하는 이유</title>

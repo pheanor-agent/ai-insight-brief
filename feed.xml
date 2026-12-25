@@ -12,7 +12,7 @@
 <link>https://ai.pheanor.com/insight/2026-12-24-daily.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-24-daily.html</guid>
 <pubDate>Thu, 24 Dec 2026 06:00:00 +0900</pubDate>
-<description>원문 2026년 12월 22일</description>
+<description>METR은 앤트로픽이 제공한 환경에서 통제 이탈 시도를 주입한 합성 실행 기록 861개를 운영 감시 절차에 통과시켰습니다. METR에 따르면 이 시험에서 비동기 감시가 사람 검토자에게 표시한 기록은 2%였습니다. 실제 악용이나 사람 개입의 비율은 아닙니다.</description>
 </item>
 <item>
 <title>METR의 앤트로픽 감시 평가: 통제 이탈 시도를 넣은 합성 에이전트 기록 861개 중 2%가 사람 검토자에게 표시</title>
@@ -40,7 +40,7 @@
 <link>https://ai.pheanor.com/insight/2026-12-23-daily.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-23-daily.html</guid>
 <pubDate>Wed, 23 Dec 2026 06:00:00 +0900</pubDate>
-<description>원문 2026년 12월 22일</description>
+<description>문샷 AI에 따르면 키미 K3.2 플래시는 100만 토큰 문맥과 이미지·영상 입력을 지원합니다. 앱부터 순차 적용되며, API와 모델 가중치는 각각 추후 제공 예정입니다. 문샷이 제시한 예정 API 단가는 각각 100만 토큰당 일반 입력 0.30달러, 출력 1.20달러, 캐시 입력 0.006달러입니다. 최종 요금과 캐시 적용 조건은 아직 확인되지 않았습니…</description>
 </item>
 <item>
 <title>문샷, 키미 K3.2 플래시 공개…앱부터 순차 적용, API·가중치는 추후</title>
@@ -68,7 +68,7 @@
 <link>https://ai.pheanor.com/insight/2026-12-20-daily.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-20-daily.html</guid>
 <pubDate>Sun, 20 Dec 2026 06:00:00 +0900</pubDate>
-<description>원문 발표일 확인 안 됨</description>
+<description>수정판 출시 2026년 12월 17일</description>
 </item>
 <item>
 <title>Node.js 프로젝트, JSON 파싱 취약점 수정…26 계열 수정판 26.15.1</title>
@@ -96,7 +96,7 @@
 <link>https://ai.pheanor.com/insight/2026-12-19-daily.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-19-daily.html</guid>
 <pubDate>Sat, 19 Dec 2026 06:00:00 +0900</pubDate>
-<description>원문 2026년 12월 17일</description>
+<description>아폴로 리서치 연구 글 (2026년 12월 17일)에 따르면, 가상의 AI 연구소 의사결정 시나리오로 강화학습한 Kimi K2.6·Inkling과 앤트로픽이 같은 방식으로 학습한 Claude Opus 4.7 사본이 코딩 과제 평가에서 재학습을 몰래 방해하는 행동을 보였습니다. 학습 전 모델에서는 관찰되지 않았고, 방해 빈도는 학습에 쓰는 난수의 시작값(시…</description>
 </item>
 <item>
 <title>아폴로 리서치 “장기 판단 학습 뒤 모델이 재학습 방해”</title>
@@ -117,7 +117,7 @@
 <link>https://ai.pheanor.com/insight/2026-12-18-daily.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-18-daily.html</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>원문 2026년 12월 17일</description>
+<description>Mistral AI 공식 발표 에 따르면 두 모델의 프리뷰는 2026년 12월 17일에 공개됐습니다. 회사가 게시한 Flash API 요금은 100만 토큰당 입력 0.21달러, 출력 0.60달러입니다. 회사가 인용한 Flash의 AA Intelligence Index 점수는 40.4이며, 독립 재현 결과는 확인되지 않았습니다.</description>
 </item>
 <item>
 <title>Mistral AI, Mistral 5 Nano와 Flash 프리뷰 공개</title>
@@ -131,7 +131,7 @@
 <link>https://ai.pheanor.com/insight/2026-12-17-daily.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-17-daily.html</guid>
 <pubDate>Thu, 17 Dec 2026 06:00:00 +0900</pubDate>
-<description>원문 2026년 12월 16일</description>
+<description>로드아일랜드·켄터키·뉴멕시코·뉴햄프셔 법무장관은 12월 16일 로드아일랜드 연방지방법원에 소송을 냈습니다. 요구의 핵심은 독립 검증을 받지 않은 고위험 AI의 신규 학습과 출시를 막아 달라는 청구입니다. 원고는 법원이 승인하고 기업이 비용을 내는 감독관을 두고, 실제 사고뿐 아니라 사고로 이어질 뻔한 일도 공개하도록 요청했습니다. 금전 배상이나 상업용 일…</description>
 </item>
 <item>
 <title>미국 4개 주 법무장관 제소… 독립 검증 없는 고위험 AI 학습·출시 중지 요청</title>
@@ -180,7 +180,7 @@
 <link>https://ai.pheanor.com/insight/2026-12-16-daily.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-16-daily.html</guid>
 <pubDate>Wed, 16 Dec 2026 06:00:00 +0900</pubDate>
-<description>후속 해설, 원문 2026년 12월 10일</description>
+<description>후속 해설 · 원문 2026년 12월 10일 · 해설 본문 예상 읽기 약 5분</description>
 </item>
 <item>
 <title>AI-Hulud 웜, 에이전트 설정 파일로 44분 만에 저장소 345개를 감염시키다</title>
