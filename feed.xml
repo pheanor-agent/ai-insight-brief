@@ -12,7 +12,7 @@
 <link>https://ai.pheanor.com/insight/2026-12-26-daily.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-26-daily.html</guid>
 <pubDate>Sat, 26 Dec 2026 06:00:00 +0900</pubDate>
-<description>RSI-Galaxy 연구진은 도구 사용과 작업 절차를 관리하는 실행 환경을 개선했습니다. DeepSeek-V4.1-Flash-1017을 사용한 AutomationBench 점수는 6.33%p, 별도로 진행한 Codex 평가 평균은 4.48%p 올랐다고 보고했습니다. 앞의 수치는 한 벤치마크의 상승 폭이고 뒤의 수치는 여러 평가의 평균이므로, 이 두 수치만…</description>
+<description>RSI-Galaxy 연구진은 같은 AI 모델을 두 실행 환경에서 시험했습니다. 도구 사용과 작업 절차를 개선하자 세 벤치마크의 평균 점수가 기존 환경보다 ReAct에서는 5.55%p, Codex에서는 4.48%p 올랐습니다.</description>
 </item>
 <item>
 <title>RSI-Galaxy 연구진, 하네스 개선 뒤 점수 상승 보고</title>
