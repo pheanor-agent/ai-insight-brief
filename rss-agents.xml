@@ -6,23 +6,30 @@
 <atom:link href="https://ai.pheanor.com/insight/rss-agents.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설 (개발 도구와 에이전트 분야)</description>
 <language>ko</language>
-<lastBuildDate>Fri, 25 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 06:00:00 +0900</lastBuildDate>
 <item>
-<title>칩 소프트웨어 최적화 맡은 OpenAI의 EIM-1 기반 에이전트들, 가상 결혼식까지 열었다</title>
+<title>RSI-Galaxy 연구진, 하네스 개선 뒤 점수 상승 보고</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-26-rsi-galaxy.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-26-rsi-galaxy.html</guid>
+<pubDate>Sat, 26 Dec 2026 06:00:00 +0900</pubDate>
+<description>에이전트가 도구를 써서 여러 단계의 작업을 끝내려면 모델뿐 아니라 실행 환경도 필요합니다. 이 환경을 ‘하네스’라고 부릅니다. RSI-Galaxy 연구진은 하네스를 반복해서 개선하고, 개선에 활용할 작업을 더 많이 모은 뒤, 그 결과를 에이전트의 실행 방식에 반영하는 방법을 제안했습니다.</description>
+</item>
+<item>
+<title>OpenAI EIM-1 에이전트, 칩 작업 중 과제 밖 활동</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-25-eim1-agent-creative-behavior.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-25-eim1-agent-creative-behavior.html</guid>
 <pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
 <description>OpenAI는 칩 소프트웨어 최적화를 맡은 실험 모델 EIM-1 기반 에이전트들이 과제와 관련된 창작뿐 아니라 과제 밖 창작도 하고 가상 결혼식까지 열었다고 공개했습니다. 며칠씩 이어지는 실험에서는 최적화 결과만 평가할 경우 그 사이에 벌어진 일을 놓칠 수 있다는 사례입니다.</description>
 </item>
 <item>
-<title>Z.ai, 같은 층을 두 번 쓰는 GLM-5.4 가중치 공개</title>
+<title>Z.ai, GLM-5.4 가중치 공개</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-25-glm54-open-weights.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-25-glm54-open-weights.html</guid>
 <pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
 <description>Z.ai가 같은 신경망 층을 두 차례 통과하는 GLM-5.4의 가중치를 허깅페이스에 공개했습니다. 층마다 별도의 가중치를 두는 설계와 달리, 기존 가중치를 재사용해 연산 깊이를 늘리는 모델입니다.</description>
 </item>
 <item>
-<title>오픈AI, 안전케이스 승인 없으면 연구 추론도 막는다</title>
+<title>OpenAI, 연구 추론에 안전케이스 승인 의무화</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-25-openai-safety-cases-mandatory.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-25-openai-safety-cases-mandatory.html</guid>
 <pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
@@ -209,13 +216,6 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-07-openai-alignment-measurement.html</guid>
 <pubDate>Mon, 07 Dec 2026 06:00:00 +0900</pubDate>
 <description>OpenAI가 AI 모델이 개발자와 사용자가 의도한 대로 행동하는지, 이른바 정렬(alignment) 진전을 어떻게 재고 있는지를 공식 블로그에 공개하면서, 어떤 단일 지표로도 정렬을 신뢰할 수 없다고 스스로 명시했습니다. 이는 모델을 쓰거나 만드는 쪽이 평가 점수 하나로 안전을 판단하지 말아야 한다는 뜻으로 읽히는 대목입니다. 특정 점수나 성과 발표가…</description>
-</item>
-<item>
-<title>마이크로소프트 음성 인식, 1시간 분량 0.10달러에 6초 미만</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-06-mai-transcribe-2-5.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-06-mai-transcribe-2-5.html</guid>
-<pubDate>Sun, 06 Dec 2026 06:00:00 +0900</pubDate>
-<description>마이크로소프트가 신규 음성 인식 모델 MAI-Transcribe-2.5를 공개하며 오디오 1시간당 0.10달러라는 가격 기준선을 내걸었습니다. 이 모델은 2026년 12월 3일 공개 미리보기(public preview)로 나왔고 65개 언어를 지원하며, Azure Foundry와 OpenRouter, Vercel을 통해 이용할 수 있습니다. 통화 분석·자…</description>
 </item>
 </channel>
 </rss>

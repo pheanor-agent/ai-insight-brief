@@ -138,6 +138,11 @@
           "url": "blogs/2026-11-28-krafton-raon-1-mini.html",
           "relation": "comparison",
           "reason": "도구호출을 명시적으로 지원하는 30B급 오픈웨이트의 등장은, 어떤 작업을 어디까지 모델에 위임할 수 있는지 묻는 기존 질문의 조건을 바꾸는 비교할 글이다."
+        },
+        {
+          "url": "blogs/2026-12-26-handoff-words.html",
+          "relation": "comparison",
+          "reason": "도구 호출 모델의 위임 범위를 다룬 직전 글과 언어 handoff가 결정 근거를 보존하는지 평가한 연구를 나란히 읽되, 동일 조건의 성능 비교로 해석하지 않습니다."
         }
       ]
     },

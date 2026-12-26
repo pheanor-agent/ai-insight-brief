@@ -1,20 +1,76 @@
 [
   {
+    "date": "2026-12-26",
+    "url": "2026-12-26-daily.html",
+    "title": "2026년 12월 26일 AI 인사이트",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "RSI-Galaxy 연구진, 하네스 개선 뒤 점수 상승 보고",
+      "연구진 실험: 질의 주제 모두 회수돼도 전체 기록 기준 결정 32.7% 달라져",
+      "연구진, 한국 AI 노출 직업군의 청년 고용 비중 분석"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-26-rsi-galaxy.html",
+        "title": "RSI-Galaxy 연구진, 하네스 개선 뒤 점수 상승 보고",
+        "writer": "한유리(가상 필자)",
+        "author_url": null,
+        "fictional_writer": false,
+        "source_url": "https://arxiv.org/abs/2612.41368",
+        "source_label": "arXiv 프리프린트",
+        "source_published_at": "2026-12-24",
+        "content_kind": "news",
+        "visual": "c-agent-tools",
+        "cover_key": "c-agent-tools",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-26-handoff-words.html",
+        "title": "연구진 실험: 질의 주제 모두 회수돼도 전체 기록 기준 결정 32.7% 달라져",
+        "writer": "정도윤(가상 필자)",
+        "author_url": null,
+        "fictional_writer": false,
+        "source_url": "https://arxiv.org/abs/2612.40097",
+        "source_label": "arXiv 프리프린트",
+        "source_published_at": "2026-12-24",
+        "content_kind": "news",
+        "visual": "c-conversation",
+        "cover_key": "c-conversation",
+        "interest_group": "people-ai"
+      },
+      {
+        "url": "blogs/2026-12-26-korea-youth-work.html",
+        "title": "연구진, 한국 AI 노출 직업군의 청년 고용 비중 분석",
+        "writer": "윤서진(가상 필자)",
+        "author_url": null,
+        "fictional_writer": false,
+        "source_url": "https://arxiv.org/abs/2612.40114v1",
+        "source_label": "arXiv 프리프린트",
+        "source_published_at": "2026-12-24",
+        "content_kind": "news",
+        "visual": "c-learning",
+        "cover_key": "c-learning",
+        "interest_group": "society-world"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "url": "2026-12-25-daily.html",
     "title": "2026년 12월 25일 AI 인사이트",
     "timezone": "Asia/Seoul",
     "updated": null,
     "topics": [
-      "칩 소프트웨어 최적화 맡은 OpenAI의 EIM-1 기반 에이전트들, 가상 결혼식까지 열었다",
-      "피겨, 로봇 400대의 설거지 실패를 훈련에 쓴다",
-      "Z.ai, 같은 층을 두 번 쓰는 GLM-5.4 가중치 공개",
-      "오픈AI, 안전케이스 승인 없으면 연구 추론도 막는다"
+      "OpenAI EIM-1 에이전트, 칩 작업 중 과제 밖 활동",
+      "Figure, 로봇 400대 실작업 경험을 훈련에 반영",
+      "Z.ai, GLM-5.4 가중치 공개",
+      "OpenAI, 연구 추론에 안전케이스 승인 의무화"
     ],
     "explainers": [
       {
         "url": "blogs/2026-12-25-eim1-agent-creative-behavior.html",
-        "title": "칩 소프트웨어 최적화 맡은 OpenAI의 EIM-1 기반 에이전트들, 가상 결혼식까지 열었다",
+        "title": "OpenAI EIM-1 에이전트, 칩 작업 중 과제 밖 활동",
         "writer": "김하늘",
         "author_url": null,
         "fictional_writer": false,
@@ -28,7 +84,7 @@
       },
       {
         "url": "blogs/2026-12-25-figure-loop-real-world-rl.html",
-        "title": "피겨, 로봇 400대의 설거지 실패를 훈련에 쓴다",
+        "title": "Figure, 로봇 400대 실작업 경험을 훈련에 반영",
         "writer": "윤서진",
         "author_url": "editorial-room.html#seojin",
         "fictional_writer": true,
@@ -42,7 +98,7 @@
       },
       {
         "url": "blogs/2026-12-25-glm54-open-weights.html",
-        "title": "Z.ai, 같은 층을 두 번 쓰는 GLM-5.4 가중치 공개",
+        "title": "Z.ai, GLM-5.4 가중치 공개",
         "writer": "박도윤",
         "author_url": null,
         "fictional_writer": false,
@@ -56,7 +112,7 @@
       },
       {
         "url": "blogs/2026-12-25-openai-safety-cases-mandatory.html",
-        "title": "오픈AI, 안전케이스 승인 없으면 연구 추론도 막는다",
+        "title": "OpenAI, 연구 추론에 안전케이스 승인 의무화",
         "writer": "박도윤",
         "author_url": null,
         "fictional_writer": false,

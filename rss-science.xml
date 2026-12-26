@@ -6,9 +6,23 @@
 <atom:link href="https://ai.pheanor.com/insight/rss-science.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설 (과학·창작 분야)</description>
 <language>ko</language>
-<lastBuildDate>Fri, 25 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 06:00:00 +0900</lastBuildDate>
 <item>
-<title>피겨, 로봇 400대의 설거지 실패를 훈련에 쓴다</title>
+<title>연구진 실험: 질의 주제 모두 회수돼도 전체 기록 기준 결정 32.7% 달라져</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-26-handoff-words.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-26-handoff-words.html</guid>
+<pubDate>Sat, 26 Dec 2026 06:00:00 +0900</pubDate>
+<description>논문 저자들은 질의 대상인 모든 주제를 인계문에서 다시 파악할 수 있는 경우에도, 전체 기록을 보고 내린 결정 중 32.7%가 인계 뒤 에이전트 판단에서 바뀌었다고 보고했습니다. 이 비율은 전체 기록을 본 판단과 인계 뒤 에이전트 판단 사이의 차이를 뜻하며, 어느 쪽이 옳은지는 알려주지 않습니다.</description>
+</item>
+<item>
+<title>연구진, 한국 AI 노출 직업군의 청년 고용 비중 분석</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-26-korea-youth-work.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-26-korea-youth-work.html</guid>
+<pubDate>Sat, 26 Dec 2026 06:00:00 +0900</pubDate>
+<description>청년 고용 비중이 낮아져도 청년 고용자 수가 줄었다고 할 수는 없습니다. 청년 인원이 그대로여도 비교 집단인 중장년 고용이 늘면 청년이 차지하는 몫은 작아집니다. 한국의 AI 노출 직업군을 분석한 이 논문은 청년(20~29세)과 중장년(35~54세) 민간 임금근로자를 비교했습니다. 분석에서 군인, 무급 종사자와 자영업자는 제외했습니다. 이 논문에서 청년…</description>
+</item>
+<item>
+<title>Figure, 로봇 400대 실작업 경험을 훈련에 반영</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-25-figure-loop-real-world-rl.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-25-figure-loop-real-world-rl.html</guid>
 <pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
@@ -202,20 +216,6 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-28-krafton-raon-1-mini.html</guid>
 <pubDate>Sat, 28 Nov 2026 06:00:00 +0900</pubDate>
 <description>PUBG로 알려진 크래프톤이 11월 24일 오픈웨이트 언어모델 Raon-1 mini를 정식 공개했습니다. Hugging Face 모델 카드에 사양과 라이선스가 실려 있고 공식 X에서 미리보기 상태가 끝났다고 알렸습니다. 게임 회사가 처음부터 직접 학습한 모델을 누구나 내려받을 수 있게 내놓은 사례입니다.</description>
-</item>
-<item>
-<title>NVIDIA 보안 연구, 고양이 사진 한 장이 요약 모델에게 셸 명령을 실행시켰다</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-11-26-nvidia-adversarial-image-toolcall.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-26-nvidia-adversarial-image-toolcall.html</guid>
-<pubDate>Thu, 26 Nov 2026 06:00:00 +0900</pubDate>
-<description>요청은 웹페이지 요약이었고, 실행된 것은 셸 명령이었습니다. NVIDIA Research 연구자 다니엘 테이셰이라(Daniel Teixeira)가 11월 25일 공개한 백서 개념증명(PoC)이 보여준 장면입니다. 브라우저처럼 페이지를 읽어 주는 앱이 웹페이지의 제목과 본문, 첫 이미지를 뽑아 로컬 멀티모달 모델 google/gemma-4-E4B-it에 "…</description>
-</item>
-<item>
-<title>XPENG 인간형 로봇 IRON, 내년 1분기부터 매장에서 점원 일을 배운다</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-11-26-xpeng-iron-turing.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-26-xpeng-iron-turing.html</guid>
-<pubDate>Thu, 26 Nov 2026 06:00:00 +0900</pubDate>
-<description>자유도 76, 촉각 센서 1,500곳 이상. 이것이 인간형 로봇 IRON의 공개 사양이고, 2027년 일정이 회사 계획으로 함께 적혀 나왔습니다. XPENG은 11월 25일 광저우에서 여덟 번째 AI Day "ORIGIN"을 열고 Turing Physical AI Architecture(VLA 3.0)를 공개했으며, IRON을 이 행사에서 처음 선보였습니…</description>
 </item>
 </channel>
 </rss>
