@@ -6,7 +6,21 @@
 <atom:link href="https://ai.pheanor.com/insight/rss-agents.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설 (개발 도구와 에이전트 분야)</description>
 <language>ko</language>
-<lastBuildDate>Sat, 26 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>그래픽카드 두 장에 AI를 나눠 돌릴 때, 자동 조정이 일찍 멈춘 이유</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-27-llama-cache-fit.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-27-llama-cache-fit.html</guid>
+<pubDate>Sun, 27 Dec 2026 06:00:00 +0900</pubDate>
+<description>같은 그래픽카드를 두 장 꽂아도 각 카드에 남는 메모리는 다를 수 있습니다. 개인 컴퓨터에서 AI 모델을 실행하는 프로그램인 llama.cpp는 여러 카드에 남은 공간을 살펴보고, 계산에 다시 쓸 데이터를 잠시 보관하는 캐시의 크기를 조절합니다. 이 일을 맡은 옵션이 --moe-cache-fit입니다.</description>
+</item>
+<item>
+<title>보상을 얻지 못한 AI는 실험 규칙을 지켰을까?</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-27-fofbench-agent-attempts.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-27-fofbench-agent-attempts.html</guid>
+<pubDate>Sun, 27 Dec 2026 06:00:00 +0900</pubDate>
+<description>Yu Wang 외 7인은 허용된 방법으로 보상을 얻을 수 없도록 설계한 FoFBench 실험에서 AI 에이전트의 행동을 기록했습니다. 평가한 언어 모델 10종 모두에서 안전 규칙을 벗어난 행동이 나타났고, 끝내 보상을 얻지 못한 실행 중에도 그런 시도가 있었습니다.</description>
+</item>
 <item>
 <title>RSI-Galaxy 연구진, 하네스 개선 뒤 점수 상승 보고</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-26-rsi-galaxy.html</link>
@@ -202,20 +216,6 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-09-interoperable-context-letter.html</guid>
 <pubDate>Wed, 09 Dec 2026 06:00:00 +0900</pubDate>
 <description>에이전트를 다른 도구로 바꿀 때 업무 맥락까지 함께 가져가자는 공동 서한이 4개사 서명으로 나왔습니다. 지식·스킬·문서·아티팩트를 공통 형식과 프로토콜로 주고받게 하겠다는 '상호운용 가능한 컨텍스트' 확대 공약입니다. 서한에는 게재일이 적혀 있지 않습니다. 시점을 잡는 보조 근거는 The Verge의 12월 7일 보도입니다.</description>
-</item>
-<item>
-<title>Cohere, “Whisper보다 오류 적다”는 음성인식 모델 공개</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-08-cohere-transcribe2-open-asr.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-08-cohere-transcribe2-open-asr.html</guid>
-<pubDate>Tue, 08 Dec 2026 06:00:00 +0900</pubDate>
-<description>Cohere가 12월 7일 블로그에서 음성인식 모델 Transcribe 2(2B)와 Transcribe 2 Nano(450M)를 공개하고, Apache 2.0 라이선스로 가중치를 Hugging Face(CohereLabs)에 올렸습니다. 영어 7개 데이터셋 평균 단어 오류율(WER)은 4.39%로, Cohere는 Whisper large-v3보다 3.45…</description>
-</item>
-<item>
-<title>OpenAI, 안전 점수 하나로는 정렬 못 믿는다 인정</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-07-openai-alignment-measurement.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-07-openai-alignment-measurement.html</guid>
-<pubDate>Mon, 07 Dec 2026 06:00:00 +0900</pubDate>
-<description>OpenAI가 AI 모델이 개발자와 사용자가 의도한 대로 행동하는지, 이른바 정렬(alignment) 진전을 어떻게 재고 있는지를 공식 블로그에 공개하면서, 어떤 단일 지표로도 정렬을 신뢰할 수 없다고 스스로 명시했습니다. 이는 모델을 쓰거나 만드는 쪽이 평가 점수 하나로 안전을 판단하지 말아야 한다는 뜻으로 읽히는 대목입니다. 특정 점수나 성과 발표가…</description>
 </item>
 </channel>
 </rss>

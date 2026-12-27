@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-27",
+    "url": "2026-12-27-daily.html",
+    "title": "2026년 12월 27일 AI 인사이트",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "그래픽카드 두 장에 AI를 나눠 돌릴 때, 자동 조정이 일찍 멈춘 이유",
+      "보상을 얻지 못한 AI는 실험 규칙을 지켰을까?"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-27-llama-cache-fit.html",
+        "title": "그래픽카드 두 장에 AI를 나눠 돌릴 때, 자동 조정이 일찍 멈춘 이유",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://github.com/ggml-org/llama.cpp/pull/35961",
+        "source_label": "llama.cpp 개발팀 · GitHub",
+        "source_published_at": "2026-12-26",
+        "content_kind": "news",
+        "visual": "c-agent-tools",
+        "cover_key": "c-agent-tools",
+        "interest_group": "people-ai"
+      },
+      {
+        "url": "blogs/2026-12-27-fofbench-agent-attempts.html",
+        "title": "보상을 얻지 못한 AI는 실험 규칙을 지켰을까?",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://arxiv.org/abs/2612.40708",
+        "source_label": "arXiv 프리프린트",
+        "source_published_at": "2026-12-24",
+        "content_kind": "news",
+        "visual": "c-conversation",
+        "cover_key": "c-conversation",
+        "interest_group": "agents-execution"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "url": "2026-12-26-daily.html",
     "title": "2026년 12월 26일 AI 인사이트",
