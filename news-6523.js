@@ -25,6 +25,7 @@ const oldBody=document.body, body=document.createElement('body')
 body.innerHTML="\n\u003cheader>\u003ca href=\"#insight\" class=\"brand\">\u003csvg viewBox=\"0 0 40 40\" aria-hidden=\"true\">\u003cpath d=\"M2 35V13L13 6V28ZM16 35V13L27 6V28Z\" fill=\"currentColor\"/>\u003ccircle cx=\"34\" cy=\"8\" r=\"5\" fill=\"#c04726\"/>\u003cpath d=\"M30 35V19L39 13V29Z\" fill=\"currentColor\"/>\u003c/svg>AI 소식\u003c/a>\u003cnav>\u003ca id=\"tab-insight\" href=\"#insight\">인사이트\u003c/a>\u003ca id=\"tab-issue\" href=\"#issue\">이슈\u003c/a>\u003c/nav>\u003cdiv class=\"right row tools\">\n\u003ca href=\"#search\" aria-label=\"통합 검색\" title=\"통합 검색\">\u003csvg viewBox=\"0 0 24 24\">\u003ccircle cx=\"10\" cy=\"10\" r=\"7.2\"/>\u003cpath d=\"M15.5 15.5 22 22\"/>\u003c/svg>\u003cspan>검색\u003c/span>\u003c/a>\n\u003cbutton onclick=\"AINews.utilities()\" aria-label=\"메뉴\" title=\"메뉴\">\u003csvg viewBox=\"0 0 24 24\">\u003cpath d=\"M2 5h20M2 12h20M2 19h20\"/>\u003c/svg>\u003c/button>\u003c/div>\u003c/header>\n\u003cdiv id=\"progress\">\u003c/div>\u003cmain tabindex=\"-1\" id=\"main-content\">\u003c/main>\n\u003cfooter>\u003cspan>AI 소식　·　이미지는 이해를 돕는 삽화입니다.\u003cbr>\u003ca href=\"/insight/feed.xml\">인사이트 RSS\u003c/a>　\u003ca href=\"/issue/feed.xml\">이슈 RSS\u003c/a>\u003c/span>\u003cbutton onclick=\"scrollTo(0,0)\">맨 위로 ↑\u003c/button>\u003c/footer>\n\u003cdialog aria-labelledby=\"ct\">\u003cdiv class=\"row\">\u003cstrong id=\"ct\">\u003c/strong>\u003cbutton class=\"right\" onclick=\"AINews.dialog.close()\">닫기 ×\u003c/button>\u003c/div>\u003cdiv id=\"comparison\">\u003c/div>\u003c/dialog>\n\u003cdiv role=\"status\" id=\"toast\">\u003c/div>\n"
 const styles=[...document.querySelectorAll('link[rel="stylesheet"],style')]
 for(const el of styles)el.disabled=true
+css.textContent+='article .context-refs{font-size:14px;line-height:1.6;color:var(--muted);margin:-.7em 0 1.6em;overflow-wrap:anywhere}.context-refs a{text-decoration:underline;text-underline-offset:3px}.copy .open-question{border-block:1px solid var(--line);padding:1em;margin:2em 0}.copy .open-question b{font-size:15px;color:var(--muted)}.copy .open-question p{margin:.35em 0}.copy .undated{margin-top:1.1em}.copy .moment summary,.copy .undated summary{cursor:pointer;font-size:16px}.copy .moment a{overflow-wrap:anywhere}'
 document.head.appendChild(css)
 oldBody.replaceWith(body)
 try{
@@ -377,11 +378,11 @@ function catalogue(){
   result=[...grouped.values()]
  }
  const label=unified?'통합 검색':rec?'최근 변화':news?'전체 이슈':'전체 해설'
- const help=unified?'기획 기사와 해설·이슈를 한 번에 찾습니다. 원문 주소를 붙여 넣어도 됩니다.':rec?'같은 날 나온 같은 사건의 보도는 한데 모았습니다. 날짜를 따라가며 무엇이 달라졌는지 읽어 보세요.':news?'이슈마다 가장 최근 보도일을 표시합니다. 날짜가 없는 경우 최초 등록일을 따로 표시합니다.':'발행한 해설을 날짜별로 모았습니다.'
+ const help=unified?'기획 기사와 해설·이슈를 한 번에 찾습니다. 원문 주소를 붙여 넣어도 됩니다.':rec?'같은 날 나온 같은 사건의 보도는 한데 모았습니다. 날짜를 따라가며 무엇이 달라졌는지 읽어 보세요.':news?'보도일이 없는 기록에는 발생일을 표시합니다. 두 날짜가 모두 없으면 최초 등록일을 표시합니다.':'발행한 해설을 날짜별로 모았습니다.'
  let filters=(unified?choose('type','자료',[['new','기획'],['insight','해설'],['issue','이슈']]):'')+choose('topic','분야',choices)+(news?choose('status','추적 상태',['확인 중','잠시 멈춤','종료']):'')+choose('period',daystr(latest)+' 기준',[['4','최근 4일'],['7','최근 7일'],['30','최근 30일']])+select('sort','정렬',[['',unified&&q.length?'제목 일치 우선':'최신순'],['old','오래된 순'],['title','제목순']])
  const datesFor=unique((rec?timelines:initial).map(x=>x.date).concat(param('day')?[param('day')]:[])).sort().reverse()
  filters+=choose('day',rec?'보도·발표일':'날짜',datesFor.map(d=>[d,daystr(d)]))
- return heading(label,help)+searchbox()+(unified&&!param('q')?'<div class="chips">'+['아스트라','EIM-1','로봇','보안','청년 고용'].map(w=>`<button onclick="AINews.adjust('q','${w}')">${w}</button>`).join('')+'</div>':'')+`<div class="browse"><details class="filters" ><summary>필터와 정렬　${[...params.keys()].filter(k=>!['q','p'].includes(k)).length||''}</summary><div>${filters}<button class="quiet" onclick="AINews.resetFilters()">초기화</button></div></details><div class="results"><div class="band"><b>${result.length.toLocaleString()}${rec?'개 묶음 · 기록 '+count.toLocaleString()+'건':'건'}</b>${news?`<a class="tinylink" href="#issue/${rec?'all':'recent'}?${E(switchQuery())}" >${rec?'사건별로 보기':'보도일 순으로 보기'}</a>`:''}</div>${result.length?pagination(result,rec?eventList:simpleList):nothing('일치하는 자료가 없습니다','날짜나 분야를 바꾸거나 검색어를 줄여 보세요.','#'+here,'조건 모두 지우기')}</div></div>`
+ return heading(label,help)+searchbox()+(unified&&!param('q')?'<div class="chips">'+['아스트라','EIM-1','로봇','보안','청년 고용'].map(w=>`<button onclick="AINews.adjust('q','${w}')">${w}</button>`).join('')+'</div>':'')+`<div class="browse"><details class="filters" ><summary>필터와 정렬　${[...params.keys()].filter(k=>!['q','p'].includes(k)).length||''}</summary><div>${filters}<button class="quiet" onclick="AINews.resetFilters()">초기화</button></div></details><div class="results"><div class="band"><b>${result.length.toLocaleString()}${rec?'개 묶음 · 기록 '+count.toLocaleString()+'건':'건'}</b>${news?`<a class="tinylink" href="#issue/${rec?'all':'recent'}?${E(switchQuery())}" >${rec?'사건별로 보기':'기록일 순으로 보기'}</a>`:''}</div>${result.length?pagination(result,rec?eventList:simpleList):nothing('일치하는 자료가 없습니다','날짜나 분야를 바꾸거나 검색어를 줄여 보세요.','#'+here,'조건 모두 지우기')}</div></div>`
 }
 function eventList(items){
  let prior=''
@@ -402,13 +403,32 @@ function toEvent(i){
  document.querySelectorAll('.target').forEach(a=>a.classList.remove('target'))
  el.classList.add('target');el.scrollIntoView({block:'center'});params.set('event',i);setParams()
 }
-function record(e,i){return `<div class="moment" id="ev-${i}"><time>${daystr(e.date)} 보도·발표</time><p>${E(e.text)}</p>${ext(e.url,'해당 출처 열기')}</div>`}
+function record(e,i){
+ const stamp=e.date?daystr(e.date)+(e.date_basis==='occurred'?' 발생':' 보도'):'날짜 미상'
+ const label=e.label?' · '+E(e.label):''
+ const links=(e.source_urls?.length?e.source_urls:[e.url]).map((url,n)=>ext(url,n?'추가 출처 '+(n+1):'해당 출처 열기')).join('　')
+ const prior=e.original_claim?'<details><summary>당시 기록 보기</summary><p>'+E(e.original_claim)+'</p></details>':''
+ return '<div class="moment" id="ev-'+i+'"><time>'+stamp+label+'</time><p>'+E(e.text)+'</p>'+prior+links+'</div>'
+}
+function undatedHistory(s){
+ const unknown=s.undated_events||[]
+ if(!unknown.length)return ''
+ return '<details class="trail undated"><summary>날짜가 확인되지 않은 기록 '+unknown.length+'건</summary>'+unknown.map((e,i)=>record(e,s.events.length+i)).join('')+'</details>'
+}
+function paragraphSources(s,text){
+ const urls=s.context_notes?.find(x=>x.text===text)?.urls
+ if(!urls?.length)return ''
+ const links=urls.map(u=>{
+  try{return ext(u,new URL(u).hostname.replace(/^www\./,''))}catch{return ''}
+ }).join('　')
+ return '<div class="context-refs">근거　'+links+'</div>'
+}
 function historyBody(s){
  if(!s.events.length)return ''
  let ds=unique(s.events.map(e=>e.date)).reverse(),counts=ds.map(d=>s.events.filter(e=>e.date===d).length)
  let chart=ds.length>1?`<div class="chart"><p class="mini">기록이 있는 날만 표시합니다. 가로로 넘겨 날짜를 찾고 막대를 누르면 해당 기록으로 이동합니다.</p><div class="bars">${ds.map((d,i)=>`<button aria-label="${daystr(d)} 기록 ${counts[i]}건" onclick="AINews.toEvent(${s.events.findIndex(e=>e.date==d)})"><strong>${counts[i]}</strong><i style="height:${Math.round(75*counts[i]/Math.max(...counts))}px"></i><small>${d.slice(5).replace('-','.')}</small></button>`).join('')}</div></div>`:''
  let j=param('event')!==''?Number(param('event')):-1
- return `<h2 id="reporting">보도와 발표 ${s.events.length}건</h2>${chart}<div class="trail">${s.events.slice(0,4).map(record).join('')}${s.events.length>4?`<details ${j>=4?'open':''}><summary>이전 기록 ${s.events.length-4}건</summary>${s.events.slice(4).map((e,i)=>record(e,i+4)).join('')}</details>`:''}</div>`
+ return `<h2 id="reporting">날짜별 기록 ${s.events.length}건</h2>${chart}<div class="trail">${s.events.slice(0,4).map(record).join('')}${s.events.length>4?`<details ${j>=4?'open':''}><summary>이전 기록 ${s.events.length-4}건</summary>${s.events.slice(4).map((e,i)=>record(e,i+4)).join('')}</details>`:''}</div>`
 }
 function reader(s){
  const fresh=isNew(s),isIssue=s.type=='issue'
@@ -416,9 +436,9 @@ function reader(s){
  let names=themes.map((v,i)=>v[3].includes(s.id)?i:-1).filter(i=>i>=0)
  let related=unique([...(s.next||[]),...articles.filter(t=>t.related.includes(s.id)).map(t=>t.id),...s.related]).map(k=>by.get(k)).filter(Boolean)
  let more=library.filter(t=>t.topic==s.topic&&s.id!=t.id&&!related.includes(t)).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3)
- let label=fresh?s.kind+' · 12월 26일 편집':isIssue?s.topic+' · '+daystr(s.date)+(s.events.length?' 최근 보도':' 최초 등록')+' · '+s.status:s.topic+' · '+daystr(s.date)+' 발행'
+ let label=fresh?s.kind+' · 12월 26일 편집':isIssue?s.topic+' · '+daystr(s.date)+(s.date_basis==='occurred'?' 사건 발생':s.events.length?' 최근 보도':' 최초 등록')+' · '+s.status:s.topic+' · '+daystr(s.date)+' 발행'
  let pars=fresh?s.body.split('\n'):s.body.filter(p=>p!=s.deck)
- let copy=pars.map((p,i)=>(fresh&&p.startsWith('#')?' <h2>'+E(p.slice(1))+'</h2>':'<p>'+E(p)+'</p>')+(i===0?widget(s.id):'')).join('')
+ let copy=pars.map((p,i)=>(fresh&&p.startsWith('#')?' <h2>'+E(p.slice(1))+'</h2>':'<p>'+E(p)+'</p>'+paragraphSources(s,p))+(i===0?widget(s.id):'')).join('')
  let other=related.filter(r=>r.type!=s.type)
  let newVersions=articles.filter(t=>t.related.includes(s.id))
  let jump=fresh?'':newVersions.map(t=>`<a class="alternate" href="${linkFor(t.id)}"><b>관련 기획</b> ${E(t.title)}</a>`).join('')
@@ -427,8 +447,8 @@ function reader(s){
  if(!isIssue&&editions[s.date])links+=`<a href="#insight/day/${s.date}">${daystr(s.date)}의 다른 해설</a>`
  if(!fresh)links+=`<a href="#${page}/all?topic=${encodeURIComponent(s.topic)}">${E(s.topic)} 모아보기</a>`
  const follow=unique([...related.filter(isNew),...other,...related,...more]).filter(x=>!fresh||!s.related.includes(x.id)).slice(0,3)
- return `<div class="backline"><button onclick="AINews.back()">‹ ${E(history.state?.txt||(isIssue?'이슈 지도':'인사이트'))}</button>${mark(s,true)}<button onclick="AINews.share('${s.id}')">요약 공유</button></div><div class="columns reading"><article><div class="tagline">${E(label)}</div><h1 style="margin-top:12px">${E(s.title)}</h1><p class="lead">${E(s.deck)}</p>${jump}${fresh?`<img class="cover" alt="" src="${pics[s.art]}">`:'<div class="line"></div>'}
- <details class="toc"><summary>목차</summary><div id="toc"></div></details><div class="copy">${copy}${historyBody(s)}</div><details class="verify"><summary>출처와 참고 자료</summary>${sourceList(s)}</details></article>
+ return `<div class="backline"><button onclick="AINews.back()">‹ ${E(history.state?.txt||(isIssue?'이슈 지도':'인사이트'))}</button>${mark(s,true)}<button onclick="AINews.share('${s.id}')">요약 공유</button></div><div class="columns reading"><article><div class="tagline">${E(label)}</div><h1 style="margin-top:12px">${E(s.title)}</h1><p class="lead">${E(s.deck)}</p>${paragraphSources(s,s.deck)}${jump}${fresh?`<img class="cover" alt="" src="${pics[s.art]}">`:'<div class="line"></div>'}
+ <details class="toc"><summary>목차</summary><div id="toc"></div></details><div class="copy">${copy}${s.follow_up?'<aside class="open-question"><b>남은 쟁점</b><p>'+E(s.follow_up)+'</p></aside>':''}${historyBody(s)}${undatedHistory(s)}</div><details class="verify"><summary>출처와 참고 자료</summary>${s.previous_notes?.length?'<h3>추가 설명과 유의점</h3>'+s.previous_notes.map(t=>'<p>'+E(t)+'</p>').join(''):''}${sourceList(s)}</details></article>
  <div class="after">${links}</div>${follow.length?section('이어서 읽기')+follow.map(compactLink).join(''):''}<button class="tinylink" onclick="AINews.back()">‹ ${E(history.state?.txt||'돌아가기')}</button></div>`
 }
 function nav(){
@@ -485,10 +505,10 @@ function matrix(){
  if(!Number.isInteger(i)||!Number.isInteger(j)||!gridData[i]?.[j]?.length){i=0;j=gridData[0].findIndex(a=>a.length)}
  const list=gridData[i][j],n=topical[i]
  let sum=gridData.flat(2).length
- return `<div class="maphead"><div><h1>이슈 지도</h1><p>한 사건을 최근 보도일 기준으로 한 번씩 셌습니다. 숫자를 고르면 해당 목록이 열립니다.</p></div>${mapSwitch()}</div>
+ return `<div class="maphead"><div><h1>이슈 지도</h1><p>한 사건을 가장 최근 기록일에 한 번씩 셌습니다. 숫자를 고르면 해당 목록이 열립니다.</p></div>${mapSwitch()}</div>
  <div class="mapbox matrix"><div class="heat"><div class="heatrow"><b>분야</b>${ranges.map(r=>'<b>'+r[0]+'</b>').join('')}</div>
  ${gridData.map((row,r)=>`<div class="heatrow"><span>${topical[r]}</span>${row.map((a,c)=>a.length?`<button onclick="AINews.cell(${r},${c})" aria-pressed="${r==i&&c==j}" aria-label="${topical[r]} ${ranges[c][0]} ${a.length}건" style="--shade:${Math.min(50,Math.round(4+Math.sqrt(a.length)*7))}%">${a.length}</button>`:'<span class="zero">–</span>').join('')}</div>`).join('')}
- <div class="mini">각 열은 표시한 날짜부터 7일간입니다. 이전은 ${daystr(offset(-27))} 전입니다. 보도일이 없으면 최초 등록일로 집계합니다.</div></div>
+ <div class="mini">각 열은 표시한 날짜부터 7일간입니다. 이전은 ${daystr(offset(-27))} 전입니다. 보도일이 없으면 발생일을, 두 날짜가 모두 없으면 최초 등록일을 씁니다.</div></div>
  <div class="picklist"><div class="stamp">${j?ranges[j][0]+'부터 7일':short(offset(-27))+' 이전'} · ${list.length}건</div><h2>${n}</h2>${list.slice(0,4).map(x=>`<a href="${linkFor(x.id)}"><small>${daystr(x.date)}</small>${E(x.title)}</a>`).join('')}<button class="tinylink" onclick="document.querySelector('#allcell').scrollIntoView()">선택한 ${list.length}건 모두 보기</button></div></div>
  <div id="allcell">${section(n+' · '+list.length+'건',j?ranges[j][0]+'부터 7일':short(offset(-27))+' 이전')}${simpleList(list)}</div>`
 }
