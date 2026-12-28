@@ -1,5 +1,5 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
 <title>AI 인사이트 — 정책과 사회</title>
 <link>https://ai.pheanor.com/insight/</link>
@@ -131,7 +131,7 @@
 <link>https://ai.pheanor.com/insight/blogs/2026-11-03-grid-protectors.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-03-grid-protectors.html</guid>
 <pubDate>Tue, 03 Nov 2026 06:00:00 +0900</pubDate>
-<description>데이터센터가 들어서는 지역에서 주민이 확인할 수 있어야 할 것은 ‘전력망을 돕겠다’는 말의 구체적인 조건입니다. OpenAI는 2026년 11월 2일 공식 발표 에서 Grid Protectors Program을 소개하며, 앞으로 지을 컴퓨트 캠퍼스가 전력망에 부담이 걸릴 때 전력 사용을 줄이도록 전력회사·규제기관과 협의하겠다고 밝혔습니다.</description>
+<description>데이터센터가 들어서는 지역의 주민에게는 ‘전력망을 돕겠다’는 약속이 어떤 조건에서 이행되는지가 중요합니다. OpenAI는 2026년 11월 2일 공식 발표 에서 Grid Protectors Program을 소개하며, 앞으로 지을 컴퓨트 캠퍼스가 전력망에 부담이 걸릴 때 전력 사용을 줄이도록 전력회사·규제기관과 협의하겠다고 밝혔습니다.</description>
 </item>
 <item>
 <title>영국 의회 증언이 던진 질문: 프런티어 AI 감독은 약속으로 충분한가</title>

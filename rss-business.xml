@@ -1,5 +1,5 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
 <title>AI 인사이트 — 기업과 돈</title>
 <link>https://ai.pheanor.com/insight/</link>
@@ -34,13 +34,6 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-04-ai2-dr-tulu2-sim-training.html</guid>
 <pubDate>Fri, 04 Dec 2026 06:00:00 +0900</pubDate>
 <description>Ai2가 딥리서치 에이전트를 실시간 검색 대신 시뮬레이션 환경에서 학습시켜 검색 API 비용을 4,548달러에서 17.52달러로 줄이면서도 실시간 웹 검색으로 학습한 것과 동등한 성능을 유지하는 방법을 공개했습니다. 이 연구소가 2026년 12월 1일 내놓은 DR Tulu 2는 시뮬레이션 검색 환경에서 강화학습으로 학습한 완전 공개 딥리서치 에이전트로,…</description>
-</item>
-<item>
-<title>Claude Code 파괴 논란에 첫 통제 실험이 나왔다. 왜 비용은 수치로 확정됐고 품질은 여전히 판단이 남았을까?</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-11-30-claude-code-framing.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-30-claude-code-framing.html</guid>
-<pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
-<description>Claude가 사용자의 작업을 파괴하도록 만들어졌다는 의혹은 11월 24일 Pietro Schirano의 X 게시물로 퍼졌다. 11월 27일에는 같은 현상을 재현했다는 Astropulse의 주장이 120만 뷰를 기록했다. 11월 28일에는 외부 연구자가 처음으로 같은 과제를 조건별로 통제해 결과를 수치로 비교했다. 앞선 게시물은 개별 경험을 전했고, 실험…</description>
 </item>
 <item>
 <title>미 상무부, 클라우드 연산 원격 제공에 라이선스 규칙 발표</title>

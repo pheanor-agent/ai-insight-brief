@@ -1,12 +1,19 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
 <title>AI 인사이트 — 보안</title>
 <link>https://ai.pheanor.com/insight/</link>
 <atom:link href="https://ai.pheanor.com/insight/rss-security.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설 (보안 분야)</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>딥마인드, 제미나이 두 모델에 암호 보안 안전장치 배포 시작</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-28-gemini-cryptanalysis-safeguard.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-28-gemini-cryptanalysis-safeguard.html</guid>
+<pubDate>Mon, 28 Dec 2026 06:00:00 +0900</pubDate>
+<description>구글 딥마인드는 2026년 12월 27일 널리 쓰이는 암호를 깨려는 요청을 차단하도록 제미나이 두 모델(Gemini Carbon·Neon)에 전용 안전장치를 배포하기 시작했다고 밝혔습니다. 방어 보안, 교육, 수학 증명 지원은 유지한다는 방침이어서, 보안팀은 두 모델을 도입할 때 기존 검토 업무가 계속 처리되는지도 확인해야 합니다.</description>
+</item>
 <item>
 <title>앤트로픽 두 달 차 집계: OSS Scanner가 보고한 문제 중 관리자가 21,337건 수정</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-24-oss-scanner-results.html</link>
@@ -33,7 +40,7 @@
 <link>https://ai.pheanor.com/insight/blogs/2026-12-17-redis-ci-compromise.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-17-redis-ci-compromise.html</guid>
 <pubDate>Thu, 17 Dec 2026 06:00:00 +0900</pubDate>
-<description>스텝시큐리티는 12월 16일 공개한 분석에서 공격자가 레디스 엔지니어 두 명의 GitHub 계정을 이용해 빌드 자동화 작업을 추가했고, packages.redis.io 의 패키지 서명 키에 접근할 수 있었다고 보고했습니다. 저장소에서 시작된 침해가 배포 파일의 출처를 확인하는 서명 절차에까지 닿을 수 있었다는 분석입니다. 키가 실제로 반출됐거나 배포 파일…</description>
+<description>스텝시큐리티는 12월 16일 공개한 분석에서 공격자가 레디스 엔지니어 두 명의 GitHub 계정을 이용해 빌드 자동화 작업을 추가했고, packages.redis.io 의 패키지 서명 키에 접근할 수 있었다고 보고했습니다. 업체는 저장소에서 시작된 침해의 영향이 배포 파일의 출처를 확인하는 서명 절차에까지 미칠 수 있었다고 봤습니다. 키가 실제로 반출됐는…</description>
 </item>
 <item>
 <title>AI-Hulud 웜, 에이전트 설정 파일로 44분 만에 저장소 345개를 감염시키다</title>
@@ -153,13 +160,6 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-18-korea-exam-ai-fraud-sweep.html</guid>
 <pubDate>Wed, 18 Nov 2026 06:00:00 +0900</pubDate>
 <description>제63회 세무사 시험의 수석 합격자가 전자기기와 생성형 AI를 이용해 부정행위를 했다고 자수했습니다. 연합뉴스가 11월 15일 보도한 내용입니다. 이 사례는 해당 도구가 수석 성적을 거두는 데 도움이 됐고 시험 당시 감시 체계는 부정행위를 포착하지 못했음을 시사합니다.</description>
-</item>
-<item>
-<title>보안 에이전트가 패치를 제안해도 검토는 남습니다</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-11-15-daybreak-security-agents.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-15-daybreak-security-agents.html</guid>
-<pubDate>Sun, 15 Nov 2026 06:00:00 +0900</pubDate>
-<description>보안 에이전트가 취약점을 찾고 패치까지 제안하면 사람의 일은 어디까지 줄어들까요? OpenAI 개발자 블로그가 소개한 Daybreak Defense Factory는 GitHub 저장소를 연결해 취약점 탐색을 돕는 research preview입니다. 도구가 맡는 일은 취약점 탐색과 패치 제안이며, 제안을 검토하고 받아들일지는 팀이 판단합니다.</description>
 </item>
 <item>
 <title>공유 메모리를 고친 뒤에도 에이전트가 실수하는 이유</title>

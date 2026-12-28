@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-28",
+    "url": "2026-12-28-daily.html",
+    "title": "2026년 12월 28일 AI 인사이트",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "유효한 이전 요구까지 채점하자 상위 두 에이전트 구성의 순위가 바뀌었다",
+      "딥마인드, 제미나이 두 모델에 암호 보안 안전장치 배포 시작"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-28-gamebench-stale-requirements.html",
+        "title": "유효한 이전 요구까지 채점하자 상위 두 에이전트 구성의 순위가 바뀌었다",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://arxiv.org/abs/2612.41291",
+        "source_label": "arXiv 프리프린트(3DGameAgentBench)",
+        "source_published_at": "2026-12-25",
+        "content_kind": "background",
+        "visual": "c-oversight",
+        "cover_key": "c-oversight",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-28-gemini-cryptanalysis-safeguard.html",
+        "title": "딥마인드, 제미나이 두 모델에 암호 보안 안전장치 배포 시작",
+        "writer": "윤서진",
+        "author_url": "editorial-room.html#seojin",
+        "fictional_writer": true,
+        "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "source_label": "Google DeepMind 공식 블로그",
+        "source_published_at": "2026-12-27",
+        "content_kind": "news",
+        "visual": "c-security",
+        "cover_key": "c-security",
+        "interest_group": "society-world"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "url": "2026-12-27-daily.html",
     "title": "2026년 12월 27일 AI 인사이트",

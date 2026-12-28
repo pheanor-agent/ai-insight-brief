@@ -1,12 +1,33 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
 <title>AI 인사이트</title>
 <link>https://ai.pheanor.com/insight/</link>
 <atom:link href="https://ai.pheanor.com/insight/feed.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>2026년 12월 28일 AI 인사이트</title>
+<link>https://ai.pheanor.com/insight/2026-12-28-daily.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-28-daily.html</guid>
+<pubDate>Mon, 28 Dec 2026 06:00:00 +0900</pubDate>
+<description>배경 연구 해설, 원문 2026년 12월 25일</description>
+</item>
+<item>
+<title>유효한 이전 요구까지 채점하자 상위 두 에이전트 구성의 순위가 바뀌었다</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-28-gamebench-stale-requirements.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-28-gamebench-stale-requirements.html</guid>
+<pubDate>Mon, 28 Dec 2026 06:00:00 +0900</pubDate>
+<description>3DGameAgentBench 연구진은 브라우저 3D 게임에서 코딩 에이전트가 만든 빌드를 평가한 결과, 여전히 유효한 이전 요구까지 테스트하자 상위 두 에이전트 구성의 순위가 뒤바뀌었다고 보고했습니다. 마지막 요청의 테스트를 모두 통과한 빌드 53개 중 25개는 여전히 유효한 이전 요구의 테스트에서 실패했습니다.</description>
+</item>
+<item>
+<title>딥마인드, 제미나이 두 모델에 암호 보안 안전장치 배포 시작</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-28-gemini-cryptanalysis-safeguard.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-28-gemini-cryptanalysis-safeguard.html</guid>
+<pubDate>Mon, 28 Dec 2026 06:00:00 +0900</pubDate>
+<description>구글 딥마인드는 2026년 12월 27일 널리 쓰이는 암호를 깨려는 요청을 차단하도록 제미나이 두 모델(Gemini Carbon·Neon)에 전용 안전장치를 배포하기 시작했다고 밝혔습니다. 방어 보안, 교육, 수학 증명 지원은 유지한다는 방침이어서, 보안팀은 두 모델을 도입할 때 기존 검토 업무가 계속 처리되는지도 확인해야 합니다.</description>
+</item>
 <item>
 <title>2026년 12월 27일 AI 인사이트</title>
 <link>https://ai.pheanor.com/insight/2026-12-27-daily.html</link>
@@ -195,27 +216,6 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-19-anthropic-claude-conjectures.html</guid>
 <pubDate>Sat, 19 Dec 2026 06:00:00 +0900</pubDate>
 <description>앤트로픽은 클로드를 활용해 만든 생물학 가설 수백 건을 공개하고, 외부 연구팀이 이를 실험으로 검증하도록 최대 1억 달러 규모의 지원 프로그램을 발표했습니다.</description>
-</item>
-<item>
-<title>2026년 12월 18일 AI 인사이트</title>
-<link>https://ai.pheanor.com/insight/2026-12-18-daily.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-18-daily.html</guid>
-<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>Mistral AI 공식 발표 에 따르면 두 모델의 프리뷰는 2026년 12월 17일에 공개됐습니다. 회사가 게시한 Flash API 요금은 100만 토큰당 입력 0.21달러, 출력 0.60달러입니다. 회사가 인용한 Flash의 AA Intelligence Index 점수는 40.4이며, 독립 재현 결과는 확인되지 않았습니다.</description>
-</item>
-<item>
-<title>Mistral AI, Mistral 5 Nano와 Flash 프리뷰 공개</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-18-mistral-5-nano-flash-preview.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-18-mistral-5-nano-flash-preview.html</guid>
-<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>Mistral AI는 2026년 12월 17일 두 모델의 프리뷰를 공개했습니다. 회사 발표에 따르면 Nano의 파라미터는 전체 950억 개, 활성 70억 개입니다. Flash 공식 모델 카드에는 전체 4,221억 개, 활성 241억 개로 기재돼 있습니다. Flash는 텍스트와 이미지를 입력받아 텍스트를 출력합니다.</description>
-</item>
-<item>
-<title>2026년 12월 17일 AI 인사이트</title>
-<link>https://ai.pheanor.com/insight/2026-12-17-daily.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-17-daily.html</guid>
-<pubDate>Thu, 17 Dec 2026 06:00:00 +0900</pubDate>
-<description>로드아일랜드·켄터키·뉴멕시코·뉴햄프셔 법무장관은 12월 16일 로드아일랜드 연방지방법원에 소송을 냈습니다. 요구의 핵심은 독립 검증을 받지 않은 고위험 AI의 신규 학습과 출시를 막아 달라는 청구입니다. 원고는 법원이 승인하고 기업이 비용을 내는 감독관을 두고, 실제 사고뿐 아니라 사고로 이어질 뻔한 일도 공개하도록 요청했습니다. 금전 배상이나 상업용 일…</description>
 </item>
 </channel>
 </rss>
