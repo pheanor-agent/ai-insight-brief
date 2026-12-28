@@ -6,7 +6,14 @@
 <atom:link href="https://ai.pheanor.com/insight/rss-science.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설 (과학·창작 분야)</description>
 <language>ko</language>
-<lastBuildDate>Mon, 28 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>덱스멀(Dexmal), DM1-Flash 공개…실물 시험 534회</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-29-dm1-flash.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-29-dm1-flash.html</guid>
+<pubDate>Tue, 29 Dec 2026 06:00:00 +0900</pubDate>
+<description>덱스멀(Dexmal)은 50억 파라미터 로봇 모델 DM1-Flash의 가중치를 공개했습니다. 덱스멀 모델 카드에 따르면, 개발사가 Thinking 모드로 178개 과제를 평가한 자체 실물 시험에서 534회 시도 중 336회가 성공했습니다(62.92%).</description>
+</item>
 <item>
 <title>유효한 이전 요구까지 채점하자 상위 두 에이전트 구성의 순위가 바뀌었다</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-28-gamebench-stale-requirements.html</link>
@@ -209,13 +216,6 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-30-rubin-claude-dwarf-planet.html</guid>
 <pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
 <description>소프트웨어 엔지니어 Joshua Wolk와 Luke Farritor, AI 연구자 Will DePue는 Anthropic Claude 상용 모델로 작성한 코드로 해왕성 바깥 천체(TNO) 후보 하나를 찾아냈다. 셋은 루반 관측소 외부의 아마추어 3인이고, 쓴 데이터는 루반 관측소가 공개한 커미셔닝 기간 관측 기록으로 2025년 4~5월 남쪽 하늘을 찍은…</description>
-</item>
-<item>
-<title>ProDiT가 463가지 기능 조건으로 단백질을 설계했다, 실험실 검증은 아직인가?</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-11-29-prodit-protein-diffusion.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-29-prodit-protein-diffusion.html</guid>
-<pubDate>Sun, 29 Nov 2026 06:00:00 +0900</pubDate>
-<description>1억 2,800만 개의 단백질 데이터로 학습한 확산 모델 ProDiT가 463가지 기능 조건에 맞춰 새 단백질 후보를 생성했습니다. MIT·UT·UW 등에 소속된 Jing 등이 이 모델을 소개한 논문은 11월 27일 Nature Machine Intelligence에 게재됐습니다. 논문은 오픈 액세스로 공개돼 누구나 원문을 확인할 수 있습니다. 1.28억…</description>
 </item>
 </channel>
 </rss>

@@ -6,7 +6,14 @@
 <atom:link href="https://ai.pheanor.com/insight/rss-security.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설 (보안 분야)</description>
 <language>ko</language>
-<lastBuildDate>Mon, 28 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>싱가포르 경찰·CSA “기관 침해에 AI 지원 도구 사용”</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-29-singapore-agentic-cyber.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-29-singapore-agentic-cyber.html</guid>
+<pubDate>Tue, 29 Dec 2026 06:00:00 +0900</pubDate>
+<description>싱가포르 경찰과 사이버보안청(CSA)은 최근 자국 기관을 겨냥한 사이버 침해에 AI 지원 도구가 쓰였다고 밝혔습니다. 두 기관은 공동 공지에서 조사 과정에서 파악한 약점의 유형을 공개했습니다.</description>
+</item>
 <item>
 <title>딥마인드, 제미나이 두 모델에 암호 보안 안전장치 배포 시작</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-28-gemini-cryptanalysis-safeguard.html</link>

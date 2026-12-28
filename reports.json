@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-29",
+    "url": "2026-12-29-daily.html",
+    "title": "2026년 12월 29일 AI 인사이트",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "싱가포르 경찰·CSA “기관 침해에 AI 지원 도구 사용”",
+      "덱스멀(Dexmal), DM1-Flash 공개…실물 시험 534회"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-29-singapore-agentic-cyber.html",
+        "title": "싱가포르 경찰·CSA “기관 침해에 AI 지원 도구 사용”",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://www.police.gov.sg/media-hub/news/2026/12/20261227_joint_advisory_by_the_singapore_police_force_spf_and_the_cyber_security_agency_of_singapore_csa_on_investigations_into_the_cyberattacks_in_singapore_including_the_use_of_agentic_offensive_frameworks_such_as_artex",
+        "source_label": "싱가포르 경찰·CSA 합동 공지",
+        "source_published_at": "2026-12-27",
+        "content_kind": "news",
+        "visual": "c-security",
+        "cover_key": "c-security",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-29-dm1-flash.html",
+        "title": "덱스멀(Dexmal), DM1-Flash 공개…실물 시험 534회",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://github.com/dexmal/opendm",
+        "source_label": "Dexmal 공식 OpenDM 저장소",
+        "source_published_at": "2026-12-28",
+        "content_kind": "news",
+        "visual": "c-simulation",
+        "cover_key": "c-simulation",
+        "interest_group": "agents-execution"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "url": "2026-12-28-daily.html",
     "title": "2026년 12월 28일 AI 인사이트",
