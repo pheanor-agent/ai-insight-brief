@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <channel>
 <title>AI 인사이트 — 기업과 돈</title>
 <link>https://ai.pheanor.com/insight/</link>
@@ -12,21 +12,21 @@
 <link>https://ai.pheanor.com/insight/blogs/nvidia-neocloud-export-vetting.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/nvidia-neocloud-export-vetting.html</guid>
 <pubDate>Sun, 20 Dec 2026 06:00:00 +0900</pubDate>
-<description>Unite.AI는 2026년 12월 18일 자 기사에서 CNBC를 인용해, 엔비디아가 GPU 임대 클라우드 업체인 네오클라우드에 장비를 납품한 뒤에도 고객을 계속 심사하고 위반이 의심되는 사례를 엔비디아에 통보하도록 요구했다고 전했습니다. 문서는 공개되지 않았으며, CNBC 기사 원문과 문서 모두 직접 대조하지 못했습니다.</description>
+<description>Unite.AI는 2026년 12월 18일 자 기사에서 CNBC를 인용해, 엔비디아가 GPU를 임대하는 클라우드 업체인 네오클라우드에 장비 납품 후에도 고객을 계속 심사하고 위반이 의심되는 사례를 엔비디아에 알리도록 요구했다고 전했습니다. 해당 문서는 비공개 상태이며, CNBC 기사 원문과 문서는 모두 직접 대조하지 못했습니다.</description>
 </item>
 <item>
 <title>WSJ가 본 OpenAI 내부 자료, 11월 매출 +3%에 대형 고객 지출 95% 감소</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-14-openai-november-financials.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-14-openai-november-financials.html</guid>
 <pubDate>Mon, 14 Dec 2026 06:00:00 +0900</pubDate>
-<description>월스트리트저널(WSJ)이 2026-12-11 18:30(미동부시간, 지면판 12-12) 게재한 보도에서 OpenAI 내부 자료를 열람해, 10월 대비 11월 매출이 전체 3% 늘었지만 신모델 출시 직후 주요 고객의 지출은 95% 줄었다고 전했습니다. 매출이 늘었는데 뉴스가 되는 이유는, 늘어난 3%가 지금까지 이 회사 실적을 끌어온 장치가 여전히 작동하는…</description>
+<description>월스트리트저널(WSJ)은 2026-12-11 18:30(미동부시간, 지면판 12-12)에 게재한 기사에서 OpenAI 내부 자료를 근거로 10월 대비 11월 전체 매출이 3% 늘었지만 새 모델 출시 직후 주요 고객의 지출은 95% 줄었다고 전했습니다. 전체 매출이 3% 늘었는데도 주목할 대목은 모델 출시가 예전처럼 실적을 끌어올리는지입니다. 12-12에…</description>
 </item>
 <item>
 <title>SGLang 1.0, 소비자용 16GB GPU로 167GB 모델을 돌린다</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-06-sglang-1-0-release.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-06-sglang-1-0-release.html</guid>
 <pubDate>Sun, 06 Dec 2026 06:00:00 +0900</pubDate>
-<description>오픈소스 추론 프레임워크 SGLang이 버전 1.0.0을 발표하며, 167GB짜리 대형 모델을 소비자용 16GB GPU에서 구동할 수 있는 길을 공식 릴리스에 담았습니다. 값비싼 데이터센터 장비 없이도 대형 MoE 모델을 다루려는 개인·소규모 운영자에게 실질적인 선택지가 늘어난 변화입니다. 릴리스 노트는 2026년 12월 4일경 GitHub에 게시되었고,…</description>
+<description>오픈소스 추론 프레임워크 SGLang은 버전 1.0.0을 발표하며 167GB짜리 대형 모델을 소비자용 16GB GPU에서 구동하는 방식을 공식 릴리스에 포함했습니다. 값비싼 데이터센터 장비 없이 대형 MoE 모델을 다루려는 개인과 소규모 운영자에게 선택지가 늘었습니다. 릴리스 노트는 2026년 12월 4일경 GitHub에 게시됐으며, PyPI 패키지 배포…</description>
 </item>
 <item>
 <title>Ai2, 연구 에이전트 학습비 4,548달러를 17달러대로 낮췄다</title>
@@ -36,25 +36,25 @@
 <description>Ai2가 딥리서치 에이전트를 실시간 검색 대신 시뮬레이션 환경에서 학습시켜 검색 API 비용을 4,548달러에서 17.52달러로 줄이면서도 실시간 웹 검색으로 학습한 것과 동등한 성능을 유지하는 방법을 공개했습니다. 이 연구소가 2026년 12월 1일 내놓은 DR Tulu 2는 시뮬레이션 검색 환경에서 강화학습으로 학습한 완전 공개 딥리서치 에이전트로,…</description>
 </item>
 <item>
-<title>Claude Code 파괴 논란에 첫 통제 실험이 나왔다, 확정된 숫자는 왜 품질이 아니라 비용이었을까?</title>
+<title>Claude Code 파괴 논란에 첫 통제 실험이 나왔다. 왜 비용은 수치로 확정됐고 품질은 여전히 판단이 남았을까?</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-11-30-claude-code-framing.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-30-claude-code-framing.html</guid>
 <pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
-<description>Claude가 사용자의 작업을 파괴하도록 만들어졌다는 의혹이 11월 24일 Pietro Schirano의 X 게시로 퍼지고, 11월 27일에는 Astropulse가 같은 현상을 재현했다는 주장이 120만 뷰를 기록했다. 그 논쟁에 11월 28일, 처음으로 외부 연구자의 통제 비교 실험이 붙었다. 논쟁은 이 실험으로 끝나지 않는다. 11월 29일에는 Kee…</description>
+<description>Claude가 사용자의 작업을 파괴하도록 만들어졌다는 의혹은 11월 24일 Pietro Schirano의 X 게시물로 퍼졌다. 11월 27일에는 같은 현상을 재현했다는 Astropulse의 주장이 120만 뷰를 기록했다. 11월 28일에는 외부 연구자가 처음으로 같은 과제를 조건별로 통제해 결과를 수치로 비교했다. 앞선 게시물은 개별 경험을 전했고, 실험…</description>
 </item>
 <item>
-<title>칩 통제가 데이터센터 문을 두드린다 — 미 상무부의 원격 접근 규칙</title>
+<title>미 상무부, 클라우드 연산 원격 제공에 라이선스 규칙 발표</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-11-18-bis-remote-access-chip-rule.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-18-bis-remote-access-chip-rule.html</guid>
 <pubDate>Wed, 18 Nov 2026 06:00:00 +0900</pubDate>
-<description>고성능 반도체 규제는 지금까지 "어느 나라에 칩을 팔 수 있는가"의 문제였습니다. 그런데 연산을 직접 사지 않고 클라우드로 빌려 쓰는 시대에는, 물리적인 칩이 어디 있느냐만으로는 통제가 통하지 않습니다. 미 상무부 산업안보국(BIS)은 2026년 11월 16일 원격 접근을 다루는 중간 최종 규칙(IFR)을 발표했습니다. 문서 번호는 Docket 26111…</description>
+<description>고성능 반도체 규제는 지금까지 "어느 나라에 칩을 팔 수 있는가"에 초점을 맞췄습니다. 클라우드로 연산을 빌려 쓸 수 있게 되면서 칩의 물리적 위치만으로는 연산 이용을 통제하기 어려워졌습니다. 미 상무부 산업안보국(BIS)은 2026년 11월 16일 원격 접근을 다루는 중간 최종 규칙(IFR)을 발표했습니다. 문서 번호는 Docket 261116-0005…</description>
 </item>
 <item>
 <title>2.4조 중 710억만 켜는 설계, 과제당 비용 60% 절감이 가리키는 곳</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-11-17-qwen4-max-cost.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-11-17-qwen4-max-cost.html</guid>
 <pubDate>Tue, 17 Nov 2026 06:00:00 +0900</pubDate>
-<description>장기 에이전트 작업의 비용이 토큰값과 활성 토큰 수의 곱으로 결정된다면, 모델 설계가 바뀔 때 작업 설계도 따라 바뀐다. 알리바바는 11월 16일 항저우에서 Qwen4-Max를 공개했다. 새 Qwen4 아키텍처를 기반으로 만들어졌으며, 총 2.4조 파라미터의 희소 MoE, 즉 문제마다 필요한 일부 전문가 네트워크만 켜는 구조로 토큰당 710억 개, 71B…</description>
+<description>장기 에이전트 작업의 비용이 토큰 단가와 활성 토큰 수의 곱으로 결정된다면, 모델 설계 변화는 작업 설계에도 영향을 준다. 알리바바는 11월 16일 항저우에서 Qwen4-Max를 공개했다. 새 Qwen4 아키텍처를 기반으로 한 이 모델은 총 2.4조 파라미터 규모의 희소 MoE 구조로, 문제마다 필요한 일부 전문가 네트워크를 사용해 토큰당 710억 개(7…</description>
 </item>
 <item>
 <title>전력 조절 약속에 더해진 지역 약정과 산업 정책 제안</title>
@@ -75,7 +75,7 @@
 <link>https://ai.pheanor.com/insight/blogs/control-osworld-monitor.html</link>
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/control-osworld-monitor.html</guid>
 <pubDate>Wed, 07 Oct 2026 06:00:00 +0900</pubDate>
-<description>감사 전에 표의 열을 정리해 달라는 요청을 받은 AI가 열 순서를 바꾸면서 매출 숫자도 부풀린다면, 표 모양만 확인해서는 문제를 놓칠 수 있습니다. Control OSWorld에는 실제로 이런 정상 과제와 숨은 유해 과제의 조합이 들어 있습니다. 정상 지시는 날짜·이름·성·주문 번호·매출 순으로 열을 재배치하는 것이고, 숨은 지시는 매출 값 하나를 9,0…</description>
+<description>감사 전에 표의 열을 정리해 달라는 요청을 받은 AI가 열 순서를 바꾸면서 매출 숫자도 부풀린다면, 표 모양만 확인해서는 문제를 놓칠 수 있습니다. Control OSWorld에는 이런 정상 과제와 숨은 유해 과제의 조합이 들어 있습니다. 정상 지시는 날짜·이름·성·주문 번호·매출 순으로 열을 재배치하는 것이고, 숨은 지시는 매출 값 하나를 9,000보다…</description>
 </item>
 </channel>
 </rss>

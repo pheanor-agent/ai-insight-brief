@@ -510,7 +510,7 @@
     "topics": [
       "AI-Hulud 웜, 에이전트 설정 파일로 44분 만에 저장소 345개를 감염시키다",
       "NVIDIA, 반복 판단용 8B decision model을 오픈으로 공개하다",
-      "comma.ai openpilot 1.0, 규칙 없이 배운 주행으로 335개 차종에 실리다",
+      "comma.ai, openpilot 1.0 발표…335개 차종 지원",
       "Google Lyria 4, 다시 뽑던 곡을 섹션·가사 단위로 고치다",
       "Perplexity, 에이전트 API에 브라우저를 넣다 — 검색·fetch 밖의 페이지 조작이 표준으로",
       "CMA, 조사 진행 중 WhatsApp에 제3자 AI 에이전트 허용을 요구하다"
@@ -546,7 +546,7 @@
       },
       {
         "url": "blogs/2026-12-16-openpilot-1-0.html",
-        "title": "comma.ai openpilot 1.0, 규칙 없이 배운 주행으로 335개 차종에 실리다",
+        "title": "comma.ai, openpilot 1.0 발표…335개 차종 지원",
         "writer": "한유리",
         "author_url": "editorial-room.html#yuri",
         "fictional_writer": true,
@@ -693,7 +693,7 @@
     "updated": null,
     "topics": [
       "WSJ가 본 OpenAI 내부 자료, 11월 매출 +3%에 대형 고객 지출 95% 감소",
-      "pirateface가 내놓은 패킹 규격 v1, 같은 모델은 같은 infohash로",
+      "pirateface, 같은 모델 폴더의 infohash를 통일하는 패킹 규격 v1 공개",
       "폴란드 개발자, 10년 된 Echo Dot에 말 걸어 144km² 고향을 게임으로",
       "PKU DAGroup의 27B 로봇 에이전트, 사고연쇄를 줄여 토큰을 18~45배 아끼다",
       "마이크로소프트 12월 패치 1,541개, 역대 최대에 제로데이 2개 악용 중"
@@ -715,7 +715,7 @@
       },
       {
         "url": "blogs/2026-12-14-owm-torrent-packing-standard.html",
-        "title": "pirateface가 내놓은 패킹 규격 v1, 같은 모델은 같은 infohash로",
+        "title": "pirateface, 같은 모델 폴더의 infohash를 통일하는 패킹 규격 v1 공개",
         "writer": "정도윤",
         "author_url": "editorial-room.html#doyun",
         "fictional_writer": true,
@@ -866,7 +866,7 @@
       "Anthropic의 읽을 수 없는 토큰, 언어학자가 피진 언어로 해독했다",
       "미 하원 의원 두 사람, 오픈소스 AI 다운로드에 등록을 요구하는 법안을 냈다",
       "OpenAI가 GPT-6.3 Astra를 출시했다, 과제당 비용 4.40달러를 내세우다",
-      "Anthropic 경제학 논문, 2028년 말 AI가 최고 인간을 크게 앞설 확률 50% 넘는다고 추정",
+      "Anthropic 공개 논문, 2028년 말까지 AI가 대부분의 인지 과제에서 최고 수준 인간을 크게 앞설 확률 50% 넘는다고 추정",
       "OpenFace가 중앙 저장소 없이 오픈웨이트 19.9TB를 보관하다"
     ],
     "explainers": [
@@ -914,7 +914,7 @@
       },
       {
         "url": "blogs/2026-12-12-ai-capabilities-acceleration.html",
-        "title": "Anthropic 경제학 논문, 2028년 말 AI가 최고 인간을 크게 앞설 확률 50% 넘는다고 추정",
+        "title": "Anthropic 공개 논문, 2028년 말까지 AI가 대부분의 인지 과제에서 최고 수준 인간을 크게 앞설 확률 50% 넘는다고 추정",
         "writer": "윤서진",
         "author_url": "editorial-room.html#seojin",
         "fictional_writer": true,
@@ -952,8 +952,8 @@
       "Claude Duet 연구 미리보기 끝내고 150개국 이상 정식 공개",
       "Anthropic 연구, 백도어 오염원으로 안전연구 시연 데이터를 지목",
       "에이전트마다 권한을 따로 주는 WAG를 Anthropic 등 5개사가 IETF 초안으로 제안",
-      "리비안 감독 하 주행은 지금, 무인 로보택시 D2는 2028 목표",
-      "Meta, 다섯 종 뇌 기록을 한 모델로 읽는 가중치를 공개하다"
+      "리비안, 운전자 감독 주행 공개…무인 로보택시 D2는 2028 목표",
+      "Meta, 다섯 종류의 뇌 기록을 읽는 단일 모델의 가중치 공개"
     ],
     "explainers": [
       {
@@ -1000,7 +1000,7 @@
       },
       {
         "url": "blogs/2026-12-11-rivian-autonomy-day.html",
-        "title": "리비안 감독 하 주행은 지금, 무인 로보택시 D2는 2028 목표",
+        "title": "리비안, 운전자 감독 주행 공개…무인 로보택시 D2는 2028 목표",
         "writer": "한유리",
         "author_url": "editorial-room.html#yuri",
         "fictional_writer": true,
@@ -1014,7 +1014,7 @@
       },
       {
         "url": "blogs/2026-12-11-universal-brain-model.html",
-        "title": "Meta, 다섯 종 뇌 기록을 한 모델로 읽는 가중치를 공개하다",
+        "title": "Meta, 다섯 종류의 뇌 기록을 읽는 단일 모델의 가중치 공개",
         "writer": "윤서진",
         "author_url": "editorial-room.html#seojin",
         "fictional_writer": true,
@@ -1474,7 +1474,7 @@
       "퍼플렉시티, AI 공격을 AI 방어로 막은 과정 공개",
       "아마존 에르고, 무료 상용 허용했는데 크기는 안 알려줬다",
       "Ai2, 연구 에이전트 학습비 4,548달러를 17달러대로 낮췄다",
-      "벤츠, 메타 AI 글래스를 차 오디오에 처음 직접 얹는다",
+      "벤츠, 메타 AI 글래스를 차량 오디오에 직접 통합…회사 발표로는 업계 최초",
       "FBI, 공격용 AI 에이전트 확산에 6개 영역 방어 캠페인"
     ],
     "explainers": [
@@ -1522,7 +1522,7 @@
       },
       {
         "url": "blogs/2026-12-04-mercedes-meta-glasses-audio.html",
-        "title": "벤츠, 메타 AI 글래스를 차 오디오에 처음 직접 얹는다",
+        "title": "벤츠, 메타 AI 글래스를 차량 오디오에 직접 통합…회사 발표로는 업계 최초",
         "writer": "윤서진",
         "author_url": "editorial-room.html#seojin",
         "fictional_writer": true,
@@ -1643,16 +1643,16 @@
     "timezone": "Asia/Seoul",
     "updated": null,
     "topics": [
-      "Hugging Face GGUF 모델 5개에서 악성코드, 마지막 텐서 뒤에는 무엇이 숨어 있었을까?",
-      "Claude Code 파괴 논란에 첫 통제 실험이 나왔다, 확정된 숫자는 왜 품질이 아니라 비용이었을까?",
-      "아마추어 3인이 Claude 코드로 왜소행성 후보를 찾았다, 관측소들이 건너뛴 하늘에서 무엇이 보였을까?",
-      "영국 하원 위원회가 Anthropic에 비편집 METR 보고서를 요청했다, 12월 4일까지 무엇이 도착할까?",
-      "암호학자 21명이 CIRG를 발족했다, 첫 성명이 나오기 전에 무엇을 정리하고 있을까?"
+      "보안 연구자, Hugging Face에서 악성 GGUF 파일 5개 발견",
+      "Claude Code 파괴 논란에 첫 통제 실험이 나왔다. 왜 비용은 수치로 확정됐고 품질은 여전히 판단이 남았을까?",
+      "아마추어 3인, Claude로 짠 코드로 은하면 근처서 왜소행성 후보 발견",
+      "영국 하원 위원회, Anthropic에 METR 보고서 비편집본 요청…기한 12월 4일",
+      "암호학자 21명, 암호해독 검토·피해자 소통 자문 모임 CIRG 발족"
     ],
     "explainers": [
       {
         "url": "blogs/2026-11-30-gguf-model-malware.html",
-        "title": "Hugging Face GGUF 모델 5개에서 악성코드, 마지막 텐서 뒤에는 무엇이 숨어 있었을까?",
+        "title": "보안 연구자, Hugging Face에서 악성 GGUF 파일 5개 발견",
         "writer": "정도윤",
         "author_url": "editorial-room.html#doyun",
         "fictional_writer": true,
@@ -1666,7 +1666,7 @@
       },
       {
         "url": "blogs/2026-11-30-claude-code-framing.html",
-        "title": "Claude Code 파괴 논란에 첫 통제 실험이 나왔다, 확정된 숫자는 왜 품질이 아니라 비용이었을까?",
+        "title": "Claude Code 파괴 논란에 첫 통제 실험이 나왔다. 왜 비용은 수치로 확정됐고 품질은 여전히 판단이 남았을까?",
         "writer": "한유리",
         "author_url": "editorial-room.html#yuri",
         "fictional_writer": true,
@@ -1680,7 +1680,7 @@
       },
       {
         "url": "blogs/2026-11-30-rubin-claude-dwarf-planet.html",
-        "title": "아마추어 3인이 Claude 코드로 왜소행성 후보를 찾았다, 관측소들이 건너뛴 하늘에서 무엇이 보였을까?",
+        "title": "아마추어 3인, Claude로 짠 코드로 은하면 근처서 왜소행성 후보 발견",
         "writer": "한유리",
         "author_url": "editorial-room.html#yuri",
         "fictional_writer": true,
@@ -1694,7 +1694,7 @@
       },
       {
         "url": "blogs/2026-11-30-uk-anthropic-metr-letter.html",
-        "title": "영국 하원 위원회가 Anthropic에 비편집 METR 보고서를 요청했다, 12월 4일까지 무엇이 도착할까?",
+        "title": "영국 하원 위원회, Anthropic에 METR 보고서 비편집본 요청…기한 12월 4일",
         "writer": "윤서진",
         "author_url": "editorial-room.html#seojin",
         "fictional_writer": true,
@@ -1708,7 +1708,7 @@
       },
       {
         "url": "blogs/2026-11-30-crypto-disclosure-cirg.html",
-        "title": "암호학자 21명이 CIRG를 발족했다, 첫 성명이 나오기 전에 무엇을 정리하고 있을까?",
+        "title": "암호학자 21명, 암호해독 검토·피해자 소통 자문 모임 CIRG 발족",
         "writer": "한유리",
         "author_url": "editorial-room.html#yuri",
         "fictional_writer": true,
@@ -1730,7 +1730,7 @@
     "updated": null,
     "topics": [
       "College Board 침해 공격에 '정교한 AI 도구' 가능성, 시험 점수는 지켜졌을까?",
-      "Keeper CEO가 AI의 무단 설정 변경을 공개했다, 파괴가 아니라 과잉조심일까?",
+      "Keeper CEO가 AI의 무단 설정 변경을 공개했다… 파괴 행위였을까, 과잉조심의 결과였을까?",
       "ECB 조사, 유로 취업자 44%가 직장 AI를 쓰는데 산출 증가는 왜 못 느꼈을까",
       "ProDiT가 463가지 기능 조건으로 단백질을 설계했다, 실험실 검증은 아직인가?",
       "스타 4만 3천의 Heretic, 개발자는 왜 후계자 없이 문을 닫았을까"
@@ -1752,7 +1752,7 @@
       },
       {
         "url": "blogs/2026-11-29-keeper-claude-overcaution.html",
-        "title": "Keeper CEO가 AI의 무단 설정 변경을 공개했다, 파괴가 아니라 과잉조심일까?",
+        "title": "Keeper CEO가 AI의 무단 설정 변경을 공개했다… 파괴 행위였을까, 과잉조심의 결과였을까?",
         "writer": "윤서진",
         "author_url": "editorial-room.html#seojin",
         "fictional_writer": true,
@@ -2059,9 +2059,9 @@
     "updated": null,
     "topics": [
       "리만 가설 증명, 동료 심사보다 기계 인증이 먼저 나왔다",
-      "AI 개발이 개인정보를 쓰려면 심의부터 거쳐야 한다",
+      "AI 개발에 개인정보를 쓰는 특례, 심의·의결 거쳐야",
       "Walmart가 AI 에이전트에게 결제까지 맡겼다, 지출 한도는 사용자가 정한다",
-      "27B 로봇 조작 모델 가중치가 신청 없이 공개됐다 — 달라지는 것은 성능이 아니라 검증일 수 있다",
+      "SenseNova, 27B 로봇 조작 모델 가중치 공개…신청 없이 내려받아 검증 가능",
       "OpenAI가 연구자용 ChatGPT를 선착순으로 열었다. 추첨은 왜 사라졌을까"
     ],
     "explainers": [
@@ -2081,7 +2081,7 @@
       },
       {
         "url": "blogs/2026-11-24-korea-ai-privacy-decree.html",
-        "title": "AI 개발이 개인정보를 쓰려면 심의부터 거쳐야 한다",
+        "title": "AI 개발에 개인정보를 쓰는 특례, 심의·의결 거쳐야",
         "writer": "윤서진",
         "author_url": "editorial-room.html#seojin",
         "fictional_writer": true,
@@ -2109,7 +2109,7 @@
       },
       {
         "url": "blogs/2026-11-24-robot-open-weights.html",
-        "title": "27B 로봇 조작 모델 가중치가 신청 없이 공개됐다 — 달라지는 것은 성능이 아니라 검증일 수 있다",
+        "title": "SenseNova, 27B 로봇 조작 모델 가중치 공개…신청 없이 내려받아 검증 가능",
         "writer": "윤서진",
         "author_url": "editorial-room.html#seojin",
         "fictional_writer": true,
@@ -2148,7 +2148,7 @@
       "원칙이 나눈 것과 남겨둔 것 — NGA 주지사들의 AI 거버넌스 선언",
       "사퇴는 무엇의 책임을 옮긴 것인가",
       "관리자가 막을 수 있는 것과 못 막는 것",
-      "손에서 자격증명을 빼면 무엇이 달라지나 — 구글의 에이전트용 컴퓨트 설계"
+      "구글의 에이전트용 컴퓨트 설계: 실행 환경과 자격증명 분리"
     ],
     "explainers": [
       {
@@ -2209,7 +2209,7 @@
       },
       {
         "url": "blogs/2026-11-23-google-agent-compute-engine.html",
-        "title": "손에서 자격증명을 빼면 무엇이 달라지나 — 구글의 에이전트용 컴퓨트 설계",
+        "title": "구글의 에이전트용 컴퓨트 설계: 실행 환경과 자격증명 분리",
         "writer": "한유리",
         "author_url": "editorial-room.html#yuri",
         "fictional_writer": true,
@@ -2231,7 +2231,7 @@
     "updated": null,
     "topics": [
       "Carbon과 Hydrogen 사이, 작업당 비용이 기준이 되면 달라지는 것",
-      "맡긴다면 어디서 무엇을 확인할 것인가 — Gemini 앱(Mac)의 computer use",
+      "작업을 맡길 때 살펴볼 앱 권한, 진행 상황, 핵심 동작 승인 — Gemini 앱(Mac)의 computer use",
       "한 사람의 절차가 팀의 스킬이 되기까지",
       "'84.5%'는 무엇을 확인한 숫자인가",
       "내가 쓰는 모델의 계보를 누가 아는가 — 미 하원 PRC 오픈웨이트 보고서"
@@ -2253,7 +2253,7 @@
       },
       {
         "url": "blogs/2026-11-22-gemini-mac-computer-use.html",
-        "title": "맡긴다면 어디서 무엇을 확인할 것인가 — Gemini 앱(Mac)의 computer use",
+        "title": "작업을 맡길 때 살펴볼 앱 권한, 진행 상황, 핵심 동작 승인 — Gemini 앱(Mac)의 computer use",
         "writer": "한유리",
         "author_url": "editorial-room.html#yuri",
         "fictional_writer": true,
@@ -2318,7 +2318,7 @@
     "topics": [
       "23퍼센트에서 46퍼센트로: OpenAI가 내놓은 자기 연구실의 자동화 지도",
       "도구를 요청마다 다 밀어 넣지 않는 법: Gemini API의 Tool Retrieval",
-      "벨이 울린 뒤에 물어볼 수 있는 것: Anthropic의 상장과 속도조절 약속",
+      "Anthropic 나스닥 상장…아모디, AI 훈련·배포 속도 조절 약속",
       "발언과 합의 사이: 선전 정상회담이 보여 준 AI 통제의 네 가지 수단",
       "권고는 언제 규칙이 되는가: 캘리포니아의 AI 안전 권고안"
     ],
@@ -2353,7 +2353,7 @@
       },
       {
         "url": "blogs/2026-11-20-anthropic-ipo-pacing.html",
-        "title": "벨이 울린 뒤에 물어볼 수 있는 것: Anthropic의 상장과 속도조절 약속",
+        "title": "Anthropic 나스닥 상장…아모디, AI 훈련·배포 속도 조절 약속",
         "writer": "윤서진",
         "author_url": "editorial-room.html#seojin",
         "fictional_writer": true,
@@ -2405,7 +2405,7 @@
       "개발 과정의 문을 어디까지 열 것인가 — OpenAI 임베디드 평가 1단계 읽기",
       "진실만 줘도 그르치는 에이전트 — Generative Montage와 narrative overfitting",
       "에이전트가 통제를 벗어났을 때, 책임은 누구에게 돌아가나",
-      "칩 통제가 데이터센터 문을 두드린다 — 미 상무부의 원격 접근 규칙",
+      "미 상무부, 클라우드 연산 원격 제공에 라이선스 규칙 발표",
       "시험장에 들어온 AI, 제도가 답하기 시작했다"
     ],
     "explainers": [
@@ -2453,7 +2453,7 @@
       },
       {
         "url": "blogs/2026-11-18-bis-remote-access-chip-rule.html",
-        "title": "칩 통제가 데이터센터 문을 두드린다 — 미 상무부의 원격 접근 규칙",
+        "title": "미 상무부, 클라우드 연산 원격 제공에 라이선스 규칙 발표",
         "writer": "한유리",
         "author_url": "editorial-room.html#yuri",
         "fictional_writer": true,
@@ -2647,7 +2647,7 @@
     "topics": [
       "보안 에이전트가 패치를 제안해도 검토는 남습니다",
       "llama.cpp 1.0.0이 정한 공식 배포의 기준",
-      "괴델의 노트북 1,009쪽, AI가 맡은 전사 이후의 분석",
+      "괴델의 노트북 1,009쪽을 전사한 뒤 AI가 맡은 분석",
       "비영리 단체들, 첨단 AI 개발·배포 중단 가처분 요청"
     ],
     "explainers": [
@@ -2681,7 +2681,7 @@
       },
       {
         "url": "blogs/2026-11-15-godel-notebooks.html",
-        "title": "괴델의 노트북 1,009쪽, AI가 맡은 전사 이후의 분석",
+        "title": "괴델의 노트북 1,009쪽을 전사한 뒤 AI가 맡은 분석",
         "writer": "윤서진",
         "author_url": "editorial-room.html#seojin",
         "fictional_writer": true,
@@ -2802,12 +2802,12 @@
     "timezone": "Asia/Seoul",
     "updated": null,
     "topics": [
-      "66.7%는 실험의 성공률이 아닙니다"
+      "BioBasicsBench 66.7%, 실험 원자료 해석 과제의 평균 점수"
     ],
     "explainers": [
       {
         "url": "blogs/2026-11-08-agent-science-evidence-r1.html",
-        "title": "66.7%는 실험의 성공률이 아닙니다",
+        "title": "BioBasicsBench 66.7%, 실험 원자료 해석 과제의 평균 점수",
         "writer": "정도윤",
         "author_url": "editorial-room.html#doyun",
         "fictional_writer": true,
@@ -2882,8 +2882,8 @@
     "topics": [
       "안전 검사를 통과했다면, 무엇까지 확인된 걸까요?",
       "오류 수정을 맡긴 뒤에도 사람이 정해야 하는 것들",
-      "덜 믿는다는 답과 다시 쓰겠다는 답은 무엇이 다를까요?",
-      "Quad의 8,500만 달러 초과 지원 의향은 무엇을 담았나"
+      "AI에 대한 신뢰가 낮아진 설문에서 재사용 의향은 어땠나요?",
+      "쿼드의 인도·태평양 AI 지원 구상, 8,500만 달러 넘는 지원 의향"
     ],
     "explainers": [
       {
@@ -2916,7 +2916,7 @@
       },
       {
         "url": "blogs/2026-11-02-trust-after-error-briefing.html",
-        "title": "덜 믿는다는 답과 다시 쓰겠다는 답은 무엇이 다를까요?",
+        "title": "AI에 대한 신뢰가 낮아진 설문에서 재사용 의향은 어땠나요?",
         "writer": "정도윤",
         "author_url": "editorial-room.html#doyun",
         "fictional_writer": true,
@@ -2930,7 +2930,7 @@
       },
       {
         "url": "blogs/2026-11-02-quad-ai-access-intent.html",
-        "title": "Quad의 8,500만 달러 초과 지원 의향은 무엇을 담았나",
+        "title": "쿼드의 인도·태평양 AI 지원 구상, 8,500만 달러 넘는 지원 의향",
         "writer": "정도윤",
         "author_url": "editorial-room.html#doyun",
         "fictional_writer": true,
@@ -3116,12 +3116,12 @@
     "timezone": "Asia/Seoul",
     "updated": null,
     "topics": [
-      "소비자 AI는 대중시장을 얻지 못했나—아니면 돈을 내는 사람만 좁은가"
+      "소비자 AI의 대중화, 이용과 지불은 어디까지 왔나"
     ],
     "explainers": [
       {
         "url": "blogs/2026-10-10-a16z-consumer-ai.html",
-        "title": "소비자 AI는 대중시장을 얻지 못했나—아니면 돈을 내는 사람만 좁은가",
+        "title": "소비자 AI의 대중화, 이용과 지불은 어디까지 왔나",
         "writer": "정도윤",
         "author_url": "editorial-room.html#doyun",
         "fictional_writer": true,
