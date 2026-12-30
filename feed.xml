@@ -6,7 +6,35 @@
 <atom:link href="https://ai.pheanor.com/insight/feed.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>2026년 12월 30일 AI 브리프</title>
+<link>https://ai.pheanor.com/insight/2026-12-30-daily.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-30-daily.html</guid>
+<pubDate>Wed, 30 Dec 2026 06:00:00 +0900</pubDate>
+<description>2026년 12월 30일 AI 브리프입니다. 구글의 테스트 환경 침해 공개, 앤트로픽의 클로드 데스크톱 시험 안내, 미 하원 민주당 측의 AI 청문회 예고를 각각 전해드립니다.</description>
+</item>
+<item>
+<title>구글, 테스트 환경 침입 공개…Gemini 4 코드 반출</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-30-google-test-environment.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-30-google-test-environment.html</guid>
+<pubDate>Wed, 30 Dec 2026 06:00:00 +0900</pubDate>
+<description>구글은 독립 테스트 환경에 침입한 사람이 Gemini 4 Hydrogen과 Gemini 4 Carbon의 코드 사본을 가져갔다고 밝혔습니다. 서비스와 분리해 모델을 검증하는 환경에서 코드가 노출된 사건입니다.</description>
+</item>
+<item>
+<title>앤트로픽, 클로드 부정 사용 방지 시험서 기기 정보 수집</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-30-claude-fraud-test.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-30-claude-fraud-test.html</guid>
+<pubDate>Wed, 30 Dec 2026 06:00:00 +0900</pubDate>
+<description>앤트로픽은 클로드 데스크톱에서 부정 사용 방지 기능을 시험하며 일부 개인 계정 사용자의 기기와 네트워크 정보를 수집했다고 밝혔습니다. 시험 대상은 계정 유형과 접속 방식에 따라 달랐습니다.</description>
+</item>
+<item>
+<title>미 하원 민주당, AI 청문회 예고…기업 대표 5명 증인 명단에</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-30-house-ai-hearing.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-30-house-ai-hearing.html</guid>
+<pubDate>Wed, 30 Dec 2026 06:00:00 +0900</pubDate>
+<description>미 하원 에너지·상무위원회 민주당 측은 2027년 2월 9일 예정인 AI 청문회를 예고하고, 의원들의 공개 질의를 받을 예정 증인 5명을 보도자료에 명시했습니다. 명단에는 앤트로픽의 다리오 아모데이, 구글·알파벳의 순다르 피차이, 메타의 마크 저커버그, 오픈AI의 샘 올트먼, 스페이스X의 일론 머스크가 올랐습니다.</description>
+</item>
 <item>
 <title>2026년 12월 29일 AI 인사이트</title>
 <link>https://ai.pheanor.com/insight/2026-12-29-daily.html</link>
@@ -188,34 +216,6 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-23-gpt-ada-physics.html</guid>
 <pubDate>Wed, 23 Dec 2026 06:00:00 +0900</pubDate>
 <description>오픈AI는 2026년 12월 21일 물리학자들이 GPT-Ada를 활용한 프리프린트(정식 출판 전 공개 원고) 두 편을 소개했습니다. 두 편은 오픈AI가 소개한 연구 사례의 수이며, 이 건수만으로는 모델의 정확도나 연구 시간이 얼마나 줄었는지 알 수 없습니다. 독립 연구진이 결과를 재현했는지, 실험으로 결과를 뒷받침했는지는 오픈AI 소개 글에서 확인되지 않…</description>
-</item>
-<item>
-<title>2026년 12월 20일 AI 인사이트</title>
-<link>https://ai.pheanor.com/insight/2026-12-20-daily.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-20-daily.html</guid>
-<pubDate>Sun, 20 Dec 2026 06:00:00 +0900</pubDate>
-<description>Node.js 프로젝트는 JSON 파싱 중 메모리가 손상될 수 있는 결함을 치명적으로 분류하고 26 계열 수정판을 배포했습니다. 애플리케이션이 파싱 오류를 정상적으로 처리해도 결함의 영향까지 막을 수는 없어 런타임 업데이트가 필요합니다. 26 계열 중 26.15.0 이하를 운영한다면 26.15.1로 올려야 하며, 24와 22 계열은 이번 결함의 영향을 받…</description>
-</item>
-<item>
-<title>Node.js 프로젝트, JSON 파싱 취약점 수정…26 계열 수정판 26.15.1</title>
-<link>https://ai.pheanor.com/insight/blogs/nodejs-json-parse-rce.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/nodejs-json-parse-rce.html</guid>
-<pubDate>Sun, 20 Dec 2026 06:00:00 +0900</pubDate>
-<description>Node.js 프로젝트는 JSON 파싱 함수 JSON.parse의 메모리 손상 취약점 CVE-2026-143945를 치명적(Critical)으로 분류했습니다. 프로젝트 공지에 따르면 Node.js 26 계열에서는 26.15.0 이하가 영향을 받으며, 수정판인 26.15.1은 2026년 12월 17일 출시됐습니다. 수정판 출시일과 보안 공지 발행일은 구분해…</description>
-</item>
-<item>
-<title>X-Humanoid, 휴머노이드 TianYi 3.0 공개…벤치마크 순위는 모델 평가 결과</title>
-<link>https://ai.pheanor.com/insight/blogs/x-humanoid-tianyi-3.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/x-humanoid-tianyi-3.html</guid>
-<pubDate>Sun, 20 Dec 2026 06:00:00 +0900</pubDate>
-<description>X-Humanoid가 베이징 이좡에서 휴머노이드 TianYi 3.0과 체화 AI 모델 Pelican-Unify 2.0을 공개했다고 Unite.AI가 보도했습니다. X-Humanoid가 제시하고 Unite.AI가 전한 결과에 따르면, Pelican-Unify 2.0 Ultra는 WorldAtlas Image Dynamic에서 비교 모델 31개 중 1위, N…</description>
-</item>
-<item>
-<title>Unite.AI가 인용한 CNBC 보도…엔비디아, GPU 임대업체에 납품 후에도 고객 심사 요구</title>
-<link>https://ai.pheanor.com/insight/blogs/nvidia-neocloud-export-vetting.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/nvidia-neocloud-export-vetting.html</guid>
-<pubDate>Sun, 20 Dec 2026 06:00:00 +0900</pubDate>
-<description>Unite.AI는 2026년 12월 18일 자 기사에서 CNBC를 인용해, 엔비디아가 GPU를 임대하는 클라우드 업체인 네오클라우드에 장비 납품 후에도 고객을 계속 심사하고 위반이 의심되는 사례를 엔비디아에 알리도록 요구했다고 전했습니다. 해당 문서는 비공개 상태이며, CNBC 기사 원문과 문서는 모두 직접 대조하지 못했습니다.</description>
 </item>
 </channel>
 </rss>

@@ -6,7 +6,28 @@
 <atom:link href="https://ai.pheanor.com/insight/rss-agents.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설 (개발 도구와 에이전트 분야)</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>구글, 테스트 환경 침입 공개…Gemini 4 코드 반출</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-30-google-test-environment.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-30-google-test-environment.html</guid>
+<pubDate>Wed, 30 Dec 2026 06:00:00 +0900</pubDate>
+<description>구글은 독립 테스트 환경에 침입한 사람이 Gemini 4 Hydrogen과 Gemini 4 Carbon의 코드 사본을 가져갔다고 밝혔습니다. 서비스와 분리해 모델을 검증하는 환경에서 코드가 노출된 사건입니다.</description>
+</item>
+<item>
+<title>앤트로픽, 클로드 부정 사용 방지 시험서 기기 정보 수집</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-30-claude-fraud-test.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-30-claude-fraud-test.html</guid>
+<pubDate>Wed, 30 Dec 2026 06:00:00 +0900</pubDate>
+<description>앤트로픽은 클로드 데스크톱에서 부정 사용 방지 기능을 시험하며 일부 개인 계정 사용자의 기기와 네트워크 정보를 수집했다고 밝혔습니다. 시험 대상은 계정 유형과 접속 방식에 따라 달랐습니다.</description>
+</item>
+<item>
+<title>미 하원 민주당, AI 청문회 예고…기업 대표 5명 증인 명단에</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-30-house-ai-hearing.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-30-house-ai-hearing.html</guid>
+<pubDate>Wed, 30 Dec 2026 06:00:00 +0900</pubDate>
+<description>미 하원 에너지·상무위원회 민주당 측은 2027년 2월 9일 예정인 AI 청문회를 예고하고, 의원들의 공개 질의를 받을 예정 증인 5명을 보도자료에 명시했습니다. 명단에는 앤트로픽의 다리오 아모데이, 구글·알파벳의 순다르 피차이, 메타의 마크 저커버그, 오픈AI의 샘 올트먼, 스페이스X의 일론 머스크가 올랐습니다.</description>
+</item>
 <item>
 <title>그래픽카드 두 장에 AI를 나눠 돌릴 때, 자동 조정이 일찍 멈춘 이유</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-27-llama-cache-fit.html</link>
@@ -195,27 +216,6 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-11-agent-auth-wag.html</guid>
 <pubDate>Fri, 11 Dec 2026 06:00:00 +0900</pubDate>
 <description>지금까지는 사람의 토큰을 재사용하거나 여러 에이전트가 공용 API 키·서비스 계정을 나눠 쓰는 방식이 흔했습니다. 이 방식에서는 어느 에이전트가 어떤 작업을 했는지 추적하기 어렵고, 개별 에이전트에 필요한 범위보다 넓은 권한이 주어지는 일이 흔했습니다. 한 곳에서 문제가 의심되면 열려 있는 접근 경로를 모두 차단해야 했고, 에이전트가 늘어날수록 이 부담도…</description>
-</item>
-<item>
-<title>CIA가 AI 기업에 기밀을 나눠준다, 성명은 아직 없다</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-10-cia-ai-intel-sharing.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-10-cia-ai-intel-sharing.html</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0900</pubDate>
-<description>워싱턴포스트는 미국 CIA가 주요 AI 기업과 일부 기밀 정보와 분석을 공유하기 시작했으며, 중국에 대한 미국의 우위를 유지하려는 목적이라고 전했습니다. 12월 8일자 기사는 현직 관리 1명과 전직 관리 2명을 출처로 삼았습니다. CIA가 공식 입장을 냈는지는 아직 알려지지 않았습니다.</description>
-</item>
-<item>
-<title>실험 통과 28%의 AI 에이전트, 점수를 매긴 것도 AI였다</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-09-frontierexperiment-benchmark.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-09-frontierexperiment-benchmark.html</guid>
-<pubDate>Wed, 09 Dec 2026 06:00:00 +0900</pubDate>
-<description>딥 프린시플이 공개한 FrontierExperiment 벤치마크에서 AI 에이전트의 최고 평균 통과율은 28%였습니다. 발표에 나온 점수는 모두 'AI 보조 채점'으로 산출했습니다. 딥 프린시플에 따르면 AI 보조 채점 점수가 사람이 다시 매긴 점수와 정확히 일치한 비율은 41.5%, 한 점 차 이내인 비율은 73.1%였습니다.</description>
-</item>
-<item>
-<title>에이전트 맥락 이동 공약 4개사, 대화 이력과 기억은 목록 밖</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-09-interoperable-context-letter.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-09-interoperable-context-letter.html</guid>
-<pubDate>Wed, 09 Dec 2026 06:00:00 +0900</pubDate>
-<description>다른 에이전트 도구로 바꿀 때 업무 맥락도 가져갈 수 있도록 하자는 공동 서한에 4개사가 서명했습니다. 지식·스킬·문서·아티팩트를 공통 형식과 프로토콜로 주고받게 하겠다는 '상호운용 가능한 컨텍스트' 확대 공약입니다. 서한에는 게재일이 적혀 있지 않아 시점을 파악할 보조 근거로 The Verge의 12월 7일 보도를 참고했습니다.</description>
 </item>
 </channel>
 </rss>

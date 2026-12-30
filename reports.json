@@ -1,5 +1,57 @@
 [
   {
+    "date": "2026-12-30",
+    "url": "2026-12-30-daily.html",
+    "title": "2026년 12월 30일 AI 브리프",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "구글, 테스트 환경 침입 공개…Gemini 4 코드 반출",
+      "앤트로픽, 클로드 부정 사용 방지 시험서 기기 정보 수집",
+      "미 하원 민주당, AI 청문회 예고…기업 대표 5명 증인 명단에"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-30-google-test-environment.html",
+        "title": "구글, 테스트 환경 침입 공개…Gemini 4 코드 반출",
+        "writer": "이서현",
+        "author_url": null,
+        "fictional_writer": false,
+        "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "source_label": "Google Security Blog 원문",
+        "source_published_at": "2026-12-29",
+        "content_kind": "news",
+        "visual": "c-security",
+        "cover_key": "c-security"
+      },
+      {
+        "url": "blogs/2026-12-30-claude-fraud-test.html",
+        "title": "앤트로픽, 클로드 부정 사용 방지 시험서 기기 정보 수집",
+        "writer": "한지민",
+        "author_url": null,
+        "fictional_writer": false,
+        "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "source_label": "Anthropic 안내",
+        "content_kind": "news",
+        "visual": "c-interface",
+        "cover_key": "c-interface"
+      },
+      {
+        "url": "blogs/2026-12-30-house-ai-hearing.html",
+        "title": "미 하원 민주당, AI 청문회 예고…기업 대표 5명 증인 명단에",
+        "writer": "정유진",
+        "author_url": null,
+        "fictional_writer": false,
+        "source_url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+        "source_label": "미 하원 에너지·상무위원회 민주당 측 발표",
+        "source_published_at": "2026-12-29",
+        "content_kind": "news",
+        "visual": "c-oversight",
+        "cover_key": "c-oversight"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "url": "2026-12-29-daily.html",
     "title": "2026년 12월 29일 AI 인사이트",
