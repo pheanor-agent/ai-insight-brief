@@ -1,5 +1,76 @@
 [
   {
+    "date": "2026-12-31",
+    "url": "2026-12-31-daily.html",
+    "title": "2026년 12월 31일 AI 브리프",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "행정안전부, AI 대리 전화 본인 확인 사안은 직접 문의 안내",
+      "GitHub, 미설정 조직 코드 리뷰 청구 기본값을 바꾸다",
+      "inclusionAI, 별도 초안 모델 없이 작동하는 LLaDA3 공개",
+      "Alpic, 클라우드 침입 공개…고객에 비밀값 교체 권고"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2026-12-31-mois-ai-agent-phone-guideline.html",
+        "title": "행정안전부, AI 대리 전화 본인 확인 사안은 직접 문의 안내",
+        "writer": "지우",
+        "author_url": null,
+        "fictional_writer": false,
+        "source_url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=132214",
+        "source_label": "행정안전부 보도자료",
+        "source_published_at": "2026-12-30",
+        "content_kind": "news",
+        "visual": "c-oversight",
+        "cover_key": "c-oversight",
+        "interest_group": "society-world"
+      },
+      {
+        "url": "blogs/2026-12-31-github-copilot-review-billing.html",
+        "title": "GitHub, 미설정 조직 코드 리뷰 청구 기본값을 바꾸다",
+        "writer": "서윤",
+        "author_url": null,
+        "fictional_writer": false,
+        "source_url": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
+        "source_label": "GitHub Changelog",
+        "source_published_at": "2026-11-25",
+        "content_kind": "news",
+        "visual": "c-interface",
+        "cover_key": "c-interface",
+        "interest_group": "people-ai"
+      },
+      {
+        "url": "blogs/2026-12-31-llada3-air-preview.html",
+        "title": "inclusionAI, 별도 초안 모델 없이 작동하는 LLaDA3 공개",
+        "writer": "민준",
+        "author_url": null,
+        "fictional_writer": false,
+        "source_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+        "source_label": "inclusionAI 공식 모델 카드",
+        "source_published_at": "2026-12-30",
+        "content_kind": "news",
+        "visual": "c-knowledge",
+        "cover_key": "c-knowledge",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2026-12-31-alpic-cloud-security-incident.html",
+        "title": "Alpic, 클라우드 침입 공개…고객에 비밀값 교체 권고",
+        "writer": "민준",
+        "author_url": null,
+        "fictional_writer": false,
+        "source_url": "https://alpic.ai/blog/security-incident-report-december-2026",
+        "source_label": "Alpic 사고 보고서",
+        "source_published_at": "2026-12-28",
+        "content_kind": "news",
+        "visual": "c-security",
+        "cover_key": "c-security",
+        "interest_group": "agents-execution"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "url": "2026-12-30-daily.html",
     "title": "2026년 12월 30일 AI 브리프",

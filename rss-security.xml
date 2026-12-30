@@ -6,7 +6,14 @@
 <atom:link href="https://ai.pheanor.com/insight/rss-security.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설 (보안 분야)</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>Alpic, 클라우드 침입 공개…고객에 비밀값 교체 권고</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-31-alpic-cloud-security-incident.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-31-alpic-cloud-security-incident.html</guid>
+<pubDate>Thu, 31 Dec 2026 06:00:00 +0900</pubDate>
+<description>Alpic은 2026년 12월 23일 발생한 클라우드 침입을 자체 조사한 결과, Alpic Cloud 전체 고객 팀 중 약 1.6%에서 환경변수가 읽혔고 한 고객의 소스 코드 일부가 복사됐다고 밝혔습니다. 회사는 고객에게 침입 당시 저장돼 있던 비밀값을 교체하라고 권고했습니다.</description>
+</item>
 <item>
 <title>싱가포르 경찰·CSA “기관 침해에 AI 지원 도구 사용”</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-29-singapore-agentic-cyber.html</link>

@@ -298,6 +298,11 @@
           "url": "blogs/2026-12-10-anthropic-crypto-safeguards.html",
           "relation": "follow_up",
           "reason": "앞 글인 2026-12-08-ai-labs-crypto-oversight가 12/5 공동 성명을 '약속 vs 이행 수단'으로 다뤘습니다. 12/8 changelog는 같은 약속에 판정·적용 장치가 붙은 단계라, 약속이 실제 시행으로 옮겨지는 과정을 나란히 읽을 수 있습니다."
+        },
+        {
+          "url": "blogs/2026-12-31-mois-ai-agent-phone-guideline.html",
+          "relation": "background",
+          "reason": "새 공공 AI 상담 지침이 약속의 표현과 실제 운영 권고를 어떻게 구분하는지 보여 주며, 법적 집행 근거는 제시하지 않습니다."
         }
       ]
     },

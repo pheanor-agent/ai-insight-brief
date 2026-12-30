@@ -6,7 +6,14 @@
 <atom:link href="https://ai.pheanor.com/insight/rss-policy.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설 (정책과 사회 분야)</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 06:00:00 +0900</lastBuildDate>
+<item>
+<title>행정안전부, AI 대리 전화 본인 확인 사안은 직접 문의 안내</title>
+<link>https://ai.pheanor.com/insight/blogs/2026-12-31-mois-ai-agent-phone-guideline.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-31-mois-ai-agent-phone-guideline.html</guid>
+<pubDate>Thu, 31 Dec 2026 06:00:00 +0900</pubDate>
+<description>행정안전부가 관계부처와 함께 AI 에이전트가 대신 건 공공기관 상담 전화에 응대하는 긴급 가이드라인을 마련했습니다. 단순 문의에는 상황에 맞게 응대하되, 본인 확인이 필요한 사안은 당사자가 직접 문의하거나 다른 방법으로 조회하도록 안내하라는 권고입니다.</description>
+</item>
 <item>
 <title>미국 4개 주 법무장관 제소… 독립 검증 없는 고위험 AI 학습·출시 중지 요청</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-17-states-ai-lawsuit.html</link>
