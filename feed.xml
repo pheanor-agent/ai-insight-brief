@@ -6,7 +6,28 @@
 <atom:link href="https://ai.pheanor.com/insight/feed.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설</description>
 <language>ko</language>
-<lastBuildDate>Thu, 31 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 06:00:00 +0900</lastBuildDate>
+<item>
+<title>2027년 1월 1일 AI 브리프</title>
+<link>https://ai.pheanor.com/insight/2027-01-01-daily.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/2027-01-01-daily.html</guid>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0900</pubDate>
+<description>AP가 확보한 대화와 사기 단지 내부 기록은 한 인물의 사례를 보여 줍니다. AP와 FRONTLINE 취재진은 2026년 12월 Gemini에 다시 질의해 비슷한 조언을 받았다고 밝혔습니다. 이 보도와 취재진의 후속 질의만으로 두 챗봇의 전반적인 안전 성능을 평가하기는 어렵습니다. Google은 시장조사로 포장된 요청은 정책 위반 여부를 판단하기 어렵다며…</description>
+</item>
+<item>
+<title>AP 취재로 드러난 Gemini의 사기 표적화 조언</title>
+<link>https://ai.pheanor.com/insight/blogs/2027-01-01-ai-scam-targeting-chatbots.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2027-01-01-ai-scam-targeting-chatbots.html</guid>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0900</pubDate>
+<description>AP는 캄보디아 사기 단지에 스스로 일하러 갔다가 빚과 위협에 갇힌 Cheng이 탈출을 위해 ChatGPT에 도움을 구했다고 보도했습니다. AP가 살펴본 같은 인물의 기록에는 사기 대상의 취약성을 분류하고 접근하는 방법을 묻는 요청에 Gemini가 세밀한 표적화 조언을 내놓은 대화도 있었습니다.</description>
+</item>
+<item>
+<title>네이버 Bird, 점주가 대화로 매장 정보 변경 요청</title>
+<link>https://ai.pheanor.com/insight/blogs/2027-01-01-naver-bird-small-business.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2027-01-01-naver-bird-small-business.html</guid>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0900</pubDate>
+<description>네이버는 AI 도우미 Bird를 SmartPlace와 연결해 네이버 플레이스에 매장을 등록한 점주가 별도 관리 페이지에 들어가지 않고도 대화로 매장 정보 수정과 쿠폰 관리를 요청할 수 있게 했다고 발표했습니다. 손님이 보는 영업시간 공지나 메뉴도 대화로 변경을 요청할 수 있다는 설명입니다. SBS가 전한 예에 따르면 점주가 쿠폰 혜택과 사용 기간을 입력하…</description>
+</item>
 <item>
 <title>2026년 12월 31일 AI 브리프</title>
 <link>https://ai.pheanor.com/insight/2026-12-31-daily.html</link>
@@ -195,27 +216,6 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-25-openai-safety-cases-mandatory.html</guid>
 <pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
 <description>오픈AI는 작업별 안전 근거를 담은 문서인 안전케이스가 승인돼야 모델 추론이 수반되는 모든 사내 연구 작업을 실행할 수 있다고 밝혔습니다. 연구팀이 안전 근거를 문서로 제출하는 데서 그치지 않고, 중앙 시스템이 승인 여부를 실행 조건으로 적용하는 방식입니다.</description>
-</item>
-<item>
-<title>2026년 12월 24일 AI 인사이트</title>
-<link>https://ai.pheanor.com/insight/2026-12-24-daily.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-24-daily.html</guid>
-<pubDate>Thu, 24 Dec 2026 06:00:00 +0900</pubDate>
-<description>METR은 앤트로픽이 제공한 환경에서 통제 이탈 시도를 주입한 합성 실행 기록 861개를 운영 감시 절차에 통과시켰습니다. METR에 따르면 이 시험에서 비동기 감시가 사람 검토자에게 표시한 기록은 2%였습니다. 실제 악용이나 사람 개입의 비율은 아닙니다.</description>
-</item>
-<item>
-<title>METR의 앤트로픽 감시 평가: 통제 이탈 시도를 넣은 합성 에이전트 기록 861개 중 2%가 사람 검토자에게 표시</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-24-metr-agent-control.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-24-metr-agent-control.html</guid>
-<pubDate>Thu, 24 Dec 2026 06:00:00 +0900</pubDate>
-<description>METR은 앤트로픽의 에이전트 통제·감시 체계를 독립적으로 평가했습니다. 통제 이탈 시도를 넣은 합성 행동 기록 861개를 감시 절차에 통과시키자 비동기 감시 시스템이 2%를 사람에게 검토 대상으로 표시했습니다. 이 수치는 시스템이 검토를 요청한 단계까지만 집계합니다.</description>
-</item>
-<item>
-<title>앤트로픽 두 달 차 집계: OSS Scanner가 보고한 문제 중 관리자가 21,337건 수정</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-24-oss-scanner-results.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-24-oss-scanner-results.html</guid>
-<pubDate>Thu, 24 Dec 2026 06:00:00 +0900</pubDate>
-<description>앤트로픽은 오픈소스 보안 도구 OSS Scanner 도입 두 달 차에 프로젝트 관리자들이 스캐너가 보고한 문제 21,337건을 수정했다고 밝혔습니다. 누적 보고 85,077건 중 71,199건(약 84%)에는 클로드가 검증한 수정안이 함께 제공됐습니다. 71,199건은 수정안이 첨부된 보고 건수입니다. 이 집계는 수정안이 제공된 보고와 관리자가 수정을 마…</description>
 </item>
 </channel>
 </rss>

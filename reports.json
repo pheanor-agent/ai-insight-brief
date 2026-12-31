@@ -1,5 +1,46 @@
 [
   {
+    "date": "2027-01-01",
+    "url": "2027-01-01-daily.html",
+    "title": "2027년 1월 1일 AI 브리프",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "AP 취재로 드러난 Gemini의 사기 표적화 조언",
+      "네이버 Bird, 점주가 대화로 매장 정보 변경 요청"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2027-01-01-ai-scam-targeting-chatbots.html",
+        "title": "AP 취재로 드러난 Gemini의 사기 표적화 조언",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://abcnews.com/Technology/wireStory/trapped-cambodian-scam-compound-place-turn-chatgpt-139280299",
+        "source_label": "AP 보도(ABC News 재배포)",
+        "source_published_at": "2026-12-31",
+        "content_kind": "news",
+        "visual": "c-security",
+        "cover_key": "c-security",
+        "interest_group": "society-world"
+      },
+      {
+        "url": "blogs/2027-01-01-naver-bird-small-business.html",
+        "title": "네이버 Bird, 점주가 대화로 매장 정보 변경 요청",
+        "writer": "한유리",
+        "author_url": "editorial-room.html#yuri",
+        "fictional_writer": true,
+        "source_url": "https://news.sbs.co.kr/english/article.do?news_id=N1008917968",
+        "source_label": "SBS News (네이버 발표 보도)",
+        "source_published_at": "2026-12-31",
+        "content_kind": "news",
+        "visual": "c-interface",
+        "cover_key": "c-interface",
+        "interest_group": "people-ai"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "url": "2026-12-31-daily.html",
     "title": "2026년 12월 31일 AI 브리프",
