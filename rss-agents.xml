@@ -6,7 +6,21 @@
 <atom:link href="https://ai.pheanor.com/insight/rss-agents.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설 (개발 도구와 에이전트 분야)</description>
 <language>ko</language>
-<lastBuildDate>Fri, 01 Jan 2027 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 06:00:00 +0900</lastBuildDate>
+<item>
+<title>중국 전인대 법제업무위, 에이전트 권한 범위·위험 고지 제안</title>
+<link>https://ai.pheanor.com/insight/blogs/2027-01-02-china-ai-law-draft.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2027-01-02-china-ai-law-draft.html</guid>
+<pubDate>Sat, 02 Jan 2027 06:00:00 +0900</pubDate>
+<description>차이신은 2026년 12월 31일 인공지능법 의견수렴용 초안이 중국 인대망에 공개됐다고 보도했습니다. 초안은 에이전트 서비스 제공자가 이용자에게 에이전트에 부여되는 권한의 범위와 그에 따른 위험을 알리도록 제안합니다. 의견수렴용 초안으로, 2027년 1월 2일 기준 법률로 제정되지 않았습니다.</description>
+</item>
+<item>
+<title>뉴욕 RAISE Act, 적용 대상 프런티어 개발자의 중대 안전사고 보고 기준</title>
+<link>https://ai.pheanor.com/insight/blogs/2027-01-02-ny-raise-act-effective.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2027-01-02-ny-raise-act-effective.html</guid>
+<pubDate>Sat, 02 Jan 2027 06:00:00 +0900</pubDate>
+<description>뉴욕주는 2027년 1월 1일부터 RAISE Act를 시행했습니다. 뉴욕에서 개발·배포·운영 중 하나가 전부 또는 일부 이뤄지는 법정 프런티어 모델의 개발자는 자사 모델 하나 이상에 관한 중대 안전사고의 발생을 판단하거나 사고가 발생했다고 합리적으로 믿을 충분한 사실을 알게 된 때부터 72시간 안에 주 담당 사무소에 보고해야 합니다. 사고가 임박한 사망·…</description>
+</item>
 <item>
 <title>AP 취재로 드러난 Gemini의 사기 표적화 조언</title>
 <link>https://ai.pheanor.com/insight/blogs/2027-01-01-ai-scam-targeting-chatbots.html</link>
@@ -202,20 +216,6 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-13-crush-terminal-1-0.html</guid>
 <pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
 <description>Charmbracelet이 터미널 코딩 에이전트 Crush의 1.0.0을 2026-12-10T15:43Z에 릴리스했습니다. 릴리스 태그에는 GPG로 검증된 서명이 붙어 있습니다. 오랫동안 0.x를 거친 도구에서 1.0은 흔히 유지보수에 대한 약속으로 읽힙니다. 다만 릴리스 노트는 1.0을 상징적 버전이라고 밝혔으므로, 이 숫자를 기능 변화의 기준으로 볼…</description>
-</item>
-<item>
-<title>미 하원 의원 두 사람, 오픈소스 AI 다운로드에 등록을 요구하는 법안을 냈다</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-12-trace-act-open-weights.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-12-trace-act-open-weights.html</guid>
-<pubDate>Sat, 12 Dec 2026 06:00:00 +0900</pubDate>
-<description>미국 하원의 Gottheimer(NJ-5)와 Moolenaar(MI-2) 의원이 12월 9일 TRACE Act를 공동 발의했습니다. 법안은 외국 적성권(중국 포함)이 개발한 AI 모델·AI 에이전트·해킹 도구를 허깅페이스·깃허브 같은 오픈소스 플랫폼에 올리거나 플랫폼에서 내려받는 사람에게 등록을 요구합니다. 두 의원은 발의 이유로 중국 해커의 AI 활용을…</description>
-</item>
-<item>
-<title>OpenAI가 GPT-6.3 Astra를 출시했다, 과제당 비용 4.40달러를 내세우다</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-12-gpt-6-3-astra.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-12-gpt-6-3-astra.html</guid>
-<pubDate>Sat, 12 Dec 2026 06:00:00 +0900</pubDate>
-<description>OpenAI가 12월 11일 플래그십 모델 GPT-6.3 Astra를 출시했습니다. ChatGPT와 Codex(Plus·Pro·Business·Edu·Enterprise)에서 쓸 수 있으며, API에서는 gpt-6.3-astra로 제공됩니다. 가격은 이전 모델 6.2와 같습니다. OpenAI는 이번 발표에서 과제당 비용을 4.40달러로 제시했습니다. 이…</description>
 </item>
 </channel>
 </rss>

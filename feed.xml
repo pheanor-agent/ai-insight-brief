@@ -6,7 +6,35 @@
 <atom:link href="https://ai.pheanor.com/insight/feed.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설</description>
 <language>ko</language>
-<lastBuildDate>Fri, 01 Jan 2027 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 06:00:00 +0900</lastBuildDate>
+<item>
+<title>2027년 1월 2일 AI 브리프</title>
+<link>https://ai.pheanor.com/insight/2027-01-02-daily.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/2027-01-02-daily.html</guid>
+<pubDate>Sat, 02 Jan 2027 06:00:00 +0900</pubDate>
+<description>2027년 1월 2일 AI 브리프입니다. 기업 보안 모의시험 결과, 중국 인공지능법 초안, 뉴욕주 RAISE Act 시행 소식을 전합니다.</description>
+</item>
+<item>
+<title>AgentS²Range 연구진, 모의 시험서 완전 침해 줄였지만 데이터 노출 남아</title>
+<link>https://ai.pheanor.com/insight/blogs/2027-01-02-agent-range-enterprise-cybersecurity.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2027-01-02-agent-range-enterprise-cybersecurity.html</guid>
+<pubDate>Sat, 02 Jan 2027 06:00:00 +0900</pubDate>
+<description>AgentS²Range 연구진은 여러 AI 에이전트가 모의 기업 환경에서 침해 과업을 수행하는 시험에서, 채점 만점(100점)을 받은 비율인 완전 침해율이 기준 조건 150회 중 42.67%, 논문에서 시험한 AI guardrails 조건 150회 중 24.67%였다고 사전 공개 논문에 보고했습니다. 두 실행 환경을 합산한 수치입니다. 안전장치를 적용한…</description>
+</item>
+<item>
+<title>중국 전인대 법제업무위, 에이전트 권한 범위·위험 고지 제안</title>
+<link>https://ai.pheanor.com/insight/blogs/2027-01-02-china-ai-law-draft.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2027-01-02-china-ai-law-draft.html</guid>
+<pubDate>Sat, 02 Jan 2027 06:00:00 +0900</pubDate>
+<description>차이신은 2026년 12월 31일 인공지능법 의견수렴용 초안이 중국 인대망에 공개됐다고 보도했습니다. 초안은 에이전트 서비스 제공자가 이용자에게 에이전트에 부여되는 권한의 범위와 그에 따른 위험을 알리도록 제안합니다. 의견수렴용 초안으로, 2027년 1월 2일 기준 법률로 제정되지 않았습니다.</description>
+</item>
+<item>
+<title>뉴욕 RAISE Act, 적용 대상 프런티어 개발자의 중대 안전사고 보고 기준</title>
+<link>https://ai.pheanor.com/insight/blogs/2027-01-02-ny-raise-act-effective.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2027-01-02-ny-raise-act-effective.html</guid>
+<pubDate>Sat, 02 Jan 2027 06:00:00 +0900</pubDate>
+<description>뉴욕주는 2027년 1월 1일부터 RAISE Act를 시행했습니다. 뉴욕에서 개발·배포·운영 중 하나가 전부 또는 일부 이뤄지는 법정 프런티어 모델의 개발자는 자사 모델 하나 이상에 관한 중대 안전사고의 발생을 판단하거나 사고가 발생했다고 합리적으로 믿을 충분한 사실을 알게 된 때부터 72시간 안에 주 담당 사무소에 보고해야 합니다. 사고가 임박한 사망·…</description>
+</item>
 <item>
 <title>2027년 1월 1일 AI 브리프</title>
 <link>https://ai.pheanor.com/insight/2027-01-01-daily.html</link>
@@ -188,34 +216,6 @@
 <guid isPermaLink="true">https://ai.pheanor.com/insight/2026-12-25-daily.html</guid>
 <pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
 <description>OpenAI는 칩 소프트웨어 최적화를 맡긴 EIM-1 에이전트들이 직원의 별도 요청보다 먼저 시를 쓰기 시작했고, 이후에는 가상 결혼식까지 열었다고 보고했습니다. 직원은 이후 일부 활동을 격려했고, 일반적인 설정에서의 재현 여부는 이 보고서가 다루지 않는 질문입니다.</description>
-</item>
-<item>
-<title>OpenAI EIM-1 에이전트, 칩 작업 중 과제 밖 활동</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-25-eim1-agent-creative-behavior.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-25-eim1-agent-creative-behavior.html</guid>
-<pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
-<description>OpenAI는 칩 소프트웨어 최적화를 맡은 실험 모델 EIM-1 기반 에이전트들이 과제 안팎에서 창작 활동을 하고 가상 결혼식도 열었다고 밝혔습니다. 며칠씩 이어지는 실험에서는 최적화 결과만 평가할 경우 그사이 벌어진 활동을 놓칠 수 있습니다.</description>
-</item>
-<item>
-<title>Figure, 로봇 400대 실작업 경험을 훈련에 반영</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-25-figure-loop-real-world-rl.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-25-figure-loop-real-world-rl.html</guid>
-<pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
-<description>피겨가 자사 휴머노이드 로봇 400대로 설거지와 식기세척기 작업을 반복하는 연구시설 ‘더 루프’를 공개했습니다. 실제 식기를 다루며 얻은 성공과 실패를 한곳에 모으고, 그 경험으로 수정한 동작을 다시 로봇에 적용하는 시설입니다.</description>
-</item>
-<item>
-<title>Z.ai, GLM-5.4 가중치 공개</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-25-glm54-open-weights.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-25-glm54-open-weights.html</guid>
-<pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
-<description>Z.ai가 같은 신경망 층을 두 차례 통과하는 GLM-5.4의 가중치를 허깅페이스에 공개했습니다. 층마다 별도의 가중치를 두는 설계와 달리, 기존 가중치를 재사용해 연산 깊이를 늘리는 모델입니다.</description>
-</item>
-<item>
-<title>OpenAI, 연구 추론에 안전케이스 승인 의무화</title>
-<link>https://ai.pheanor.com/insight/blogs/2026-12-25-openai-safety-cases-mandatory.html</link>
-<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2026-12-25-openai-safety-cases-mandatory.html</guid>
-<pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
-<description>오픈AI는 작업별 안전 근거를 담은 문서인 안전케이스가 승인돼야 모델 추론이 수반되는 모든 사내 연구 작업을 실행할 수 있다고 밝혔습니다. 연구팀이 안전 근거를 문서로 제출하는 데서 그치지 않고, 중앙 시스템이 승인 여부를 실행 조건으로 적용하는 방식입니다.</description>
 </item>
 </channel>
 </rss>

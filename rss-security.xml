@@ -6,7 +6,14 @@
 <atom:link href="https://ai.pheanor.com/insight/rss-security.xml" rel="self" type="application/rss+xml"/>
 <description>매일 고른 AI 소식과 해설 (보안 분야)</description>
 <language>ko</language>
-<lastBuildDate>Thu, 31 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 06:00:00 +0900</lastBuildDate>
+<item>
+<title>AgentS²Range 연구진, 모의 시험서 완전 침해 줄였지만 데이터 노출 남아</title>
+<link>https://ai.pheanor.com/insight/blogs/2027-01-02-agent-range-enterprise-cybersecurity.html</link>
+<guid isPermaLink="true">https://ai.pheanor.com/insight/blogs/2027-01-02-agent-range-enterprise-cybersecurity.html</guid>
+<pubDate>Sat, 02 Jan 2027 06:00:00 +0900</pubDate>
+<description>AgentS²Range 연구진은 여러 AI 에이전트가 모의 기업 환경에서 침해 과업을 수행하는 시험에서, 채점 만점(100점)을 받은 비율인 완전 침해율이 기준 조건 150회 중 42.67%, 논문에서 시험한 AI guardrails 조건 150회 중 24.67%였다고 사전 공개 논문에 보고했습니다. 두 실행 환경을 합산한 수치입니다. 안전장치를 적용한…</description>
+</item>
 <item>
 <title>Alpic, 클라우드 침입 공개…고객에 비밀값 교체 권고</title>
 <link>https://ai.pheanor.com/insight/blogs/2026-12-31-alpic-cloud-security-incident.html</link>

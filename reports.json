@@ -1,5 +1,61 @@
 [
   {
+    "date": "2027-01-02",
+    "url": "2027-01-02-daily.html",
+    "title": "2027년 1월 2일 AI 브리프",
+    "timezone": "Asia/Seoul",
+    "updated": null,
+    "topics": [
+      "AgentS²Range 연구진, 모의 시험서 완전 침해 줄였지만 데이터 노출 남아",
+      "중국 전인대 법제업무위, 에이전트 권한 범위·위험 고지 제안",
+      "뉴욕 RAISE Act, 적용 대상 프런티어 개발자의 중대 안전사고 보고 기준"
+    ],
+    "explainers": [
+      {
+        "url": "blogs/2027-01-02-agent-range-enterprise-cybersecurity.html",
+        "title": "AgentS²Range 연구진, 모의 시험서 완전 침해 줄였지만 데이터 노출 남아",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://arxiv.org/html/2612.50228v1",
+        "source_label": "arXiv 연구 논문",
+        "source_published_at": "2026-12-31",
+        "content_kind": "news",
+        "visual": "c-security",
+        "cover_key": "c-security",
+        "interest_group": "agents-execution"
+      },
+      {
+        "url": "blogs/2027-01-02-china-ai-law-draft.html",
+        "title": "중국 전인대 법제업무위, 에이전트 권한 범위·위험 고지 제안",
+        "writer": "김나래",
+        "author_url": null,
+        "fictional_writer": false,
+        "source_url": "http://www.npc.gov.cn/flcaw/flca/ff808181a22bcb4901a2c618964b5329/attachment.pdf",
+        "source_label": "전국인민대표대회 법안 초안",
+        "source_published_at": "2026-12-31",
+        "content_kind": "news",
+        "visual": "c-oversight",
+        "cover_key": "c-oversight",
+        "interest_group": "society-world"
+      },
+      {
+        "url": "blogs/2027-01-02-ny-raise-act-effective.html",
+        "title": "뉴욕 RAISE Act, 적용 대상 프런티어 개발자의 중대 안전사고 보고 기준",
+        "writer": "정도윤",
+        "author_url": "editorial-room.html#doyun",
+        "fictional_writer": true,
+        "source_url": "https://legislation.nysenate.gov/pdf/bills/2025/s8828",
+        "source_label": "New York State Senate 법률 개정문",
+        "source_published_at": "2026-03-27",
+        "content_kind": "news",
+        "visual": "c-interface",
+        "cover_key": "c-interface",
+        "interest_group": "society-world"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "url": "2027-01-01-daily.html",
     "title": "2027년 1월 1일 AI 브리프",
